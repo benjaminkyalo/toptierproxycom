@@ -2,7 +2,9 @@
 - [x] Add clearly disclosed Floppydata placements to the requested guide and best-proxies article.
 - [x] Feature NodeMaven first on the best-proxies article without presenting it as independently ranked.
 - [x] Refresh the AI scraping stack and LinkedIn data-collection articles with verified, responsible guidance.
-- [ ] Verify sponsor placements, article content, preview type errors and relevant tests.
+- [x] Verify sponsor placements, article content, preview type errors and relevant tests; typecheck passed, all 7 tests passed, and all 6 pages returned 200 with expected content.
+- [ ] Confirm visual styling in a standard browser; this sandbox serves the prerendered pages without the app stylesheet or client entry, so styling could not be verified here.
+- [ ] Review critical and high production dependency advisories reported by the latest dependency scan before production release.
 - [x] Import all 105 comparison briefs from the 425-page PDF without losing tables, sections or FAQs.
 - [x] Publish expanded content on every matching comparison URL, including reverse-order existing URLs.
 - [x] Include all comparisons in crawlable HTML, sitemap, search and related comparison links.
@@ -12,4 +14,4 @@
 - [x] Verify logo rendering, sponsor links and layout in the browser.
 - [x] Rewrite blogs 5 and 6 around evidenced search intent, preserving existing URLs.
 - [x] Verify updated article content, metadata, sources and internal links in the browser.
-- [ ] Deploy the updates and existing Nginx correction to the external VPS; blocked on the owner's server access.
+- [ ] Owner deploys the updates and existing Nginx correction to the external VPS; deployment is intentionally left to the owner.
