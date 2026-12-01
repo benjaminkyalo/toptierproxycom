@@ -20,6 +20,14 @@ import { guides } from "@/data/guides";
 import { useCases } from "@/data/use-cases";
 import { blogLinks as blogPosts } from "@/data/blog-links";
 import { popularMatchups } from "@/data/matchups";
+
+const LIVE_PROXIES_PARTNER = {
+  slug: "live-proxies",
+  name: "Live Proxies",
+  tagline: "Private residential IPs with US state targeting",
+  priceNote: "Plans from $45",
+  href: "https://liveproxies.io/",
+};
 import { cityToSlug } from "@/data/countries";
 
 export const Route = createFileRoute("/")({
@@ -177,7 +185,7 @@ const styleGuides: Record<string, { feature: { title: string; minRead: string; b
 
 function HomePage() {
   const [style, setStyle] = useState<keyof typeof styleGuides>("beginner");
-  const featured = providers.slice(0, 6);
+  const featured = [providers[0], LIVE_PROXIES_PARTNER, ...providers.slice(1, 5)];
   const reviewGrid = providers.slice(0, 8);
 
   return (
@@ -345,7 +353,25 @@ function HomePage() {
             <Link to="/reviews" className="font-semibold text-primary underline">Read all reviews.</Link>
           </p>
           <div className="mt-8 grid grid-cols-2 gap-5 md:grid-cols-4">
-            {reviewGrid.map((p) => (
+            {reviewGrid.slice(0, 1).map((p) => (
+              <Link
+                key={p.slug}
+                to="/reviews/$slug"
+                params={{ slug: p.slug }}
+                className="flex h-44 flex-col items-center justify-center gap-4 rounded-md bg-card px-4 py-6 text-center shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
+              >
+                <ProviderLogo provider={p} size="lg" className="!h-24 !w-24" />
+                <span className="text-sm font-semibold text-foreground">{p.name} Review</span>
+              </Link>
+            ))}
+            <Link
+              to="/live-proxies-review"
+              className="flex h-44 flex-col items-center justify-center gap-4 rounded-md bg-card px-4 py-6 text-center shadow-card transition-all hover:-translate-y-0.5 hover:shadow-card-hover"
+            >
+              <ProviderLogo provider={{ slug: "live-proxies", name: "Live Proxies" }} size="lg" className="!h-24 !w-24" />
+              <span className="text-sm font-semibold text-foreground">Live Proxies Review</span>
+            </Link>
+            {reviewGrid.slice(1, 7).map((p) => (
               <Link
                 key={p.slug}
                 to="/reviews/$slug"
@@ -436,7 +462,7 @@ function HomePage() {
           <h2 className="text-3xl font-bold">More trusted proxy partners</h2>
           <p className="mt-1 text-muted-foreground">Explore these featured providers to get started.</p>
           <div className="mt-8 grid gap-4 md:grid-cols-2">
-            {providers.slice(6, 12).map((p) => (
+            {[providers[6], LIVE_PROXIES_PARTNER, ...providers.slice(7, 11)].map((p) => (
               <PartnerRow key={p.slug} provider={p} />
             ))}
           </div>

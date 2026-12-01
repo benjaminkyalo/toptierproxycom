@@ -26,10 +26,22 @@ const PROXY_SELLER_PICK = {
   proxyTypes: ["residential", "isp", "mobile", "ipv4", "ipv6"],
 };
 
+const LIVE_PROXIES_PICK = {
+  slug: "live-proxies",
+  name: "Live Proxies",
+  rating: 4.4,
+  startingPriceGB: 0,
+  priceLabel: "From $45/plan",
+  poolSize: "Private residential IPs",
+  countries: 0,
+  bestFor: "Sponsored - private residential IPs, US state targeting",
+  proxyTypes: ["residential"],
+};
+
 export function TopPicks() {
   const [showAll, setShowAll] = useState(false);
   const ranked = [...providers].sort((a, b) => b.rating - a.rating);
-  const withThordata = [THORDATA_PICK, PROXY_SELLER_PICK, ...ranked];
+  const withThordata = [THORDATA_PICK, LIVE_PROXIES_PICK, PROXY_SELLER_PICK, ...ranked];
   const visible = showAll ? withThordata : withThordata.slice(0, 6);
 
   return (
@@ -69,9 +81,9 @@ export function TopPicks() {
                 <div className="hidden sm:block sm:text-center">
                   <div className="text-sm text-muted-foreground">{p.bestFor}</div>
                   <div className="mt-1 text-3xl font-extrabold text-foreground md:text-4xl">
-                    From ${p.startingPriceGB}/GB
+                    {"priceLabel" in p ? String(p.priceLabel) : `From $${p.startingPriceGB}/GB`}
                   </div>
-                  <div className="text-xs text-muted-foreground">{p.poolSize} - {p.countries}+ countries</div>
+                  <div className="text-xs text-muted-foreground">{p.countries ? `${p.poolSize} - ${p.countries}+ countries` : `${p.poolSize} - US state targeting`}</div>
                 </div>
 
                 <div className="flex items-center justify-start sm:justify-center">
@@ -103,7 +115,9 @@ export function TopPicks() {
                     href={
                       p.slug === "thordata"
                         ? "https://dashboard.thordata.com/register?invitation_code=FGOCHJZN"
-                        : p.slug === "proxy-seller"
+                        : p.slug === "live-proxies"
+                          ? "https://liveproxies.io/"
+                          : p.slug === "proxy-seller"
                           ? "https://proxy-seller.com/?partner=4PB3INBLBLHU1G"
                           : `/go/${p.slug}`
                     }
@@ -116,6 +130,13 @@ export function TopPicks() {
                   {p.slug === "thordata" ? (
                     <Link
                       to="/thordata-review"
+                      className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
+                    >
+                      Read Review
+                    </Link>
+                  ) : p.slug === "live-proxies" ? (
+                    <Link
+                      to="/live-proxies-review"
                       className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
                     >
                       Read Review
