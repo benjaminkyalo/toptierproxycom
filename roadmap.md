@@ -1,5 +1,5 @@
 # Tasks
-- [ ] Add Live Proxies across the site's shared partner surfaces and relevant editorial entry points without implying paid placement changes independent rankings.
+- [x] Add Live Proxies (position 2 in sponsor partners) across the site's shared partner surfaces and relevant editorial entry points without implying paid placement changes independent rankings.
 - [x] Add clearly disclosed Floppydata placements to the requested guide and best-proxies article.
 - [x] Feature NodeMaven first on the best-proxies article without presenting it as independently ranked.
 - [x] Refresh the AI scraping stack and LinkedIn data-collection articles with verified, responsible guidance.

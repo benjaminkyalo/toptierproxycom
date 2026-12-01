@@ -203,11 +203,13 @@ function BlogPostPage() {
           {post.sponsoredProviders?.length ? (
             <aside className="mb-8 border-y border-border bg-muted/40 px-4 py-5 sm:px-6">
               <p className="text-xs font-bold uppercase text-muted-foreground">Sponsored partners · separate from our tested ranking</p>
-              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+              <div className="mt-4 grid gap-4 sm:grid-cols-3">
                 {post.sponsoredProviders.map((slug) => {
                   const partner = slug === "nodemaven"
                     ? { name: "NodeMaven", url: "https://nodemaven.com/" }
-                    : { name: "Floppydata", url: "https://floppydata.com/" };
+                    : slug === "live-proxies"
+                      ? { name: "Live Proxies", url: "https://liveproxies.io/" }
+                      : { name: "Floppydata", url: "https://floppydata.com/" };
                   return (
                     <div key={slug} className="flex min-w-0 items-center gap-3 border-t border-border pt-4 first:border-0 first:pt-0 sm:first:border-t sm:first:pt-4">
                       <ProviderLogo provider={{ slug, name: partner.name }} size="md" />
