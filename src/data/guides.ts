@@ -10,6 +10,21 @@ export interface Guide {
   providerSlugs: string[];
   sponsoredProvider?: "floppydata";
   /** For standalone-page providers (not in providers.ts) that genuinely fit this guide's category. */
+  /** Partner card inserted into the ranked list at `position` (1-based). */
+  partnerCard?: {
+    position: number;
+    slug: string;
+    name: string;
+    description: string;
+    from: string;
+    pool: string;
+    bestFor: string;
+    rating: number;
+    visitUrl: string;
+    reviewUrl?: string;
+  };
+  /** Extra paragraph shown after the intro body; the partner card's name in it links to its visitUrl. */
+  contextParagraph?: string;
   extraProviders?: { name: string; url: string; rating: number; startingPrice: string; poolSize: string }[];
   related: { to: string; label: string }[];
   primaryKeywords?: string[];
@@ -40,8 +55,8 @@ export const guides: Guide[] = [
     providerSlugs: ["bright-data", "oxylabs", "decodo", "soax", "iproyal", "netnut", "webshare", "rayobyte"],
     sponsoredProvider: "floppydata",
     extraProviders: [
-      { name: "Live Proxies", url: "/live-proxies-review", rating: 4.4, startingPrice: "$45/plan", poolSize: "Private dedicated IPs" },
       { name: "Thordata", url: "/thordata-review", rating: 4.7, startingPrice: "$0.65/GB", poolSize: "125M+ IPs" },
+      { name: "Live Proxies", url: "/live-proxies-review", rating: 4.4, startingPrice: "$45/plan", poolSize: "Private dedicated IPs" },
       { name: "Proxy-Seller", url: "/proxy-seller-review", rating: 4.8, startingPrice: "$1.3/GB", poolSize: "47M+ IPs" },
     ],
     related: RELATED_DEFAULT,
@@ -59,6 +74,20 @@ export const guides: Guide[] = [
     body: "Residential proxies route traffic through real consumer devices, making them effectively indistinguishable from regular user traffic. They're the preferred choice for any workload that touches modern anti-bot systems — Cloudflare, DataDome, PerimeterX or Akamai. The trade-off is price: residential bandwidth typically costs $2–$15/GB.",
     providerSlugs: ["bright-data", "oxylabs", "decodo", "soax", "iproyal", "netnut", "infatica"],
     sponsoredProvider: "floppydata",
+    contextParagraph:
+      "For enterprise teams, Live Proxies offers rotating residential proxies with private IP allocation, unlimited concurrent threads and millions of IPs across 176 countries, with a strong presence in the USA, UK and Canada. Its enterprise allocations are designed to reduce IP overlap between customers accessing the same targets, making it particularly suitable for large-scale web data collection, SERP monitoring, AI data collection and ad verification.",
+    partnerCard: {
+      position: 2,
+      slug: "live-proxies",
+      name: "Live Proxies",
+      description: "Live Proxies offers millions of residential IPs across 176 countries, with private IP allocation, unlimited concurrent threads and strong coverage in the US, UK and Canada.",
+      from: "$2/GB (Enterprise), $70 (Individual)",
+      pool: "Millions of IPs",
+      bestFor: "Enterprise scraping & private IP allocation",
+      rating: 4.4,
+      visitUrl: "https://liveproxies.io/",
+      reviewUrl: "/live-proxies-review",
+    },
     related: RELATED_DEFAULT,
     primaryKeywords: ["best residential proxies","residential proxy","best residential proxy","residential proxies 2026","residential proxy providers","best residential proxy providers","us residential proxy","uk residential proxies","usa residential proxy"],
   },

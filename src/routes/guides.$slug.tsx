@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { speakablePage, benchmarkDataset } from "@/lib/schema";
 import { Star, Award } from "lucide-react";
@@ -109,7 +110,7 @@ export const Route = createFileRoute("/guides/$slug")({
     </PageShell>
   ),
   errorComponent: ({ error }) => (
-    <PageShell title="Something went wrong"><p>{error.message}</p></PageShell>
+    <PageShell title="Something went wrong"><p>{error instanceof Error ? (error instanceof Error ? error.message : String(error)) : String(error)}</p></PageShell>
   ),
   component: GuidePage,
 });
@@ -129,6 +130,19 @@ function GuidePage() {
     >
       <Prose>
         <LinkedParagraph text={guide.body} />
+        {guide.contextParagraph && (() => {
+          const pc = guide.partnerCard;
+          const text = guide.contextParagraph;
+          const i = pc ? text.indexOf(pc.name) : -1;
+          if (!pc || i < 0) return <p>{text}</p>;
+          return (
+            <p>
+              {text.slice(0, i)}
+              <a href={pc.visitUrl} target="_blank" rel="noopener noreferrer">{pc.name}</a>
+              {text.slice(i + pc.name.length)}
+            </p>
+          );
+        })()}
         <p>Below, our team's 2026 ranking — based on 1,000+ hours of hands-on testing across 35 vendors, with success rates measured on Cloudflare-, DataDome- and PerimeterX-protected targets.</p>
       </Prose>
 
@@ -155,8 +169,19 @@ function GuidePage() {
             </tr>
           </thead>
           <tbody className="divide-y divide-border">
-            {ranked.map((p) => (
-              <tr key={p.slug}>
+            {ranked.map((p, i) => (
+              <Fragment key={p.slug}>
+              {guide.partnerCard && i === Math.min(Math.max(guide.partnerCard.position, 1), ranked.length) - 1 && ((pc) => (
+                <tr key={pc.slug}>
+                  <td className="px-2 py-2 font-semibold sm:px-4 sm:py-3">
+                    {pc.reviewUrl ? <Link to={pc.reviewUrl} className="text-primary hover:underline">{pc.name}</Link> : pc.name}
+                  </td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.rating}/5</td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.from}</td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.pool}</td>
+                </tr>
+              ))(guide.partnerCard)}
+              <tr>
                 <td className="px-2 py-2 font-semibold sm:px-4 sm:py-3">
                   <Link to="/reviews/$slug" params={{ slug: p.slug }} className="text-primary hover:underline">{p.name}</Link>
                 </td>
@@ -164,6 +189,7 @@ function GuidePage() {
                 <td className="px-2 py-2 sm:px-4 sm:py-3">{p.startingPriceGB ? `$${p.startingPriceGB}/GB` : "-"}</td>
                 <td className="px-2 py-2 sm:px-4 sm:py-3">{p.poolSize ?? "-"}</td>
               </tr>
+              </Fragment>
             ))}
             {(guide.extraProviders ?? []).map((p) => (
               <tr key={p.name}>
@@ -180,11 +206,52 @@ function GuidePage() {
       </div>
 
       <Prose>
-        <h2>The {ranked.length} best picks for {guide.shortLabel}</h2>
+        <h2>The {ranked.length + (guide.partnerCard ? 1 : 0)} best picks for {guide.shortLabel}</h2>
       </Prose>
 
       <ol className="mt-6 space-y-4">
-        {ranked.map((p, idx) => (
+        {ranked.flatMap((p, i) => {
+          const pc = guide.partnerCard;
+          const pos = pc ? Math.min(Math.max(pc.position, 1), ranked.length + 1) : 0;
+          const items: ({ kind: "ranked"; p: typeof p } | { kind: "partner" })[] = [];
+          if (pc && i === pos - 1) items.push({ kind: "partner" });
+          items.push({ kind: "ranked", p });
+          if (pc && i === ranked.length - 1 && pos === ranked.length + 1) items.push({ kind: "partner" });
+          return items;
+        }).map((item, idx) => item.kind === "partner" && guide.partnerCard ? (
+          <li key={guide.partnerCard.slug} className="rounded-md border border-border bg-card p-6 shadow-card">
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <div className="flex items-center gap-3">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{idx + 1}</span>
+                  <span className="text-xl font-bold">{guide.partnerCard.name}</span>
+                </div>
+                <p className="mt-2 text-sm text-foreground/80">{guide.partnerCard.description}</p>
+              </div>
+              <div className="flex items-center gap-1">
+                {Array.from({ length: 5 }).map((_, i) => (
+                  <Star key={i} className={`h-4 w-4 ${i < Math.round(guide.partnerCard!.rating) ? "fill-warning text-warning" : "text-muted-foreground"}`} />
+                ))}
+                <span className="ml-1 text-sm font-bold">{guide.partnerCard.rating}</span>
+              </div>
+            </div>
+            <div className="mt-4 grid gap-2 text-xs text-muted-foreground sm:grid-cols-3">
+              <div><strong className="text-foreground">From:</strong> {guide.partnerCard.from}</div>
+              <div><strong className="text-foreground">Pool:</strong> {guide.partnerCard.pool}</div>
+              <div><strong className="text-foreground">Best for:</strong> {guide.partnerCard.bestFor}</div>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-3">
+              {guide.partnerCard.reviewUrl && (
+                <Link to={guide.partnerCard.reviewUrl} className="inline-flex h-9 items-center justify-center rounded-md border border-primary px-4 text-sm font-bold text-primary hover:bg-primary/10">
+                  Read full {guide.partnerCard.name} review
+                </Link>
+              )}
+              <a href={guide.partnerCard.visitUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover">
+                Visit {guide.partnerCard.name}
+              </a>
+            </div>
+          </li>
+        ) : item.kind === "ranked" ? ((p) => (
           <li key={p.slug} className="rounded-md border border-border bg-card p-6 shadow-card">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
@@ -234,7 +301,7 @@ function GuidePage() {
               </a>
             </div>
           </li>
-        ))}
+        ))(item.p) : null)}
       </ol>
 
       <Prose>

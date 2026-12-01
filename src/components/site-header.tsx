@@ -8,13 +8,16 @@ import { useCases } from "@/data/use-cases";
 
 type DropItem = { to: string; label: string; params?: Record<string, string> };
 
+const providerReviewItems = providers
+  .slice(0, 12)
+  .map((p): DropItem => ({ to: "/reviews/$slug", params: { slug: p.slug }, label: `${p.name} Review` }));
+
 const reviewItems: DropItem[] = [
-  ...providers
-    .slice(0, 12)
-    .map((p): DropItem => ({ to: "/reviews/$slug", params: { slug: p.slug }, label: `${p.name} Review` })),
+  ...providerReviewItems.slice(0, 1),
+  { to: "/live-proxies-review", label: "Live Proxies Review" },
+  ...providerReviewItems.slice(1),
   { to: "/thordata-review", label: "Thordata Review" },
   { to: "/proxy-seller-review", label: "Proxy-Seller Review" },
-  { to: "/live-proxies-review", label: "Live Proxies Review" },
   { to: "/proxys-io-review", label: "PROXYS.IO Review" },
 
 ];
