@@ -1,14 +1,12 @@
 import type { Provider } from "@/data/providers";
-import floppydataLogo from "@/assets/floppydata-logo.svg.asset.json";
-import nodemavenLogo from "@/assets/nodemaven-logo.svg.asset.json";
 
 // Real provider logos hosted on Cloudinary. We pipe each URL through
 // Cloudinary's `f_auto,q_auto` transform so the CDN serves AVIF/WebP at
 // the smallest weight the browser supports, plus a width cap matching the
 // rendered tile size for ultra-fast loading.
 const RAW_LOGO_URL: Record<string, string> = {
-  "floppydata": floppydataLogo.url,
-  "nodemaven": nodemavenLogo.url,
+  "floppydata": "/assets/partner-logos/floppydata-logo.svg",
+  "nodemaven": "/assets/partner-logos/nodemaven-logo.svg",
   "thordata":
     "https://res.cloudinary.com/dkcqakosa/image/upload/v1785274640/thordata_logo_e7qs2t.jpg",
   "live-proxies":
