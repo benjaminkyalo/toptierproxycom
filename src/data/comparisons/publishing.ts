@@ -1,15 +1,15 @@
-import { getComparisonProvider, comparisonHeadingId, relatedComparisons } from "./catalog";
-import type { ComparisonArticle } from "./types";
+import { getComparisonProvider, comparisonHeadingId, relatedComparisons } from ".__YEAR2027_KEEP_0__";
+import type { ComparisonArticle } from ".__YEAR2027_KEEP_1__";
 
-const SITE = "https://www.toptierproxy.com";
-const escapeHtml = (value: string) => value.replace(/[&<>"']/g, (char) =>
+const SITE = "__YEAR2027_KEEP_2__";
+const escapeHtml = (value: string) => value.replace(__YEAR2027_KEEP_3__<>"']__YEAR2027_KEEP_4__, (char) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char] ?? char);
 
-export function comparisonSchema(article: ComparisonArticle, path = `/vs/${article.slug}`) {
+export function comparisonSchema(article: ComparisonArticle, path = `__YEAR2027_KEEP_5__`) {
   const url = `${SITE}${path}`;
   return [
     {
-      "@context": "https://schema.org", "@type": "Article", "@id": `${url}#article`,
+      "@context": "__YEAR2027_KEEP_6__", "@type": "Article", "@id": `${url}#article`,
       headline: article.title, description: article.description, dateModified: article.dateModified,
       mainEntityOfPage: url, inLanguage: "en", wordCount: article.wordCount,
       author: { "@type": "Organization", name: "ToptierProxy Editorial Team" },
@@ -17,20 +17,20 @@ export function comparisonSchema(article: ComparisonArticle, path = `/vs/${artic
       citation: article.providerSlugs.map((slug) => getComparisonProvider(slug)?.visitUrl).filter(Boolean),
     },
     {
-      "@context": "https://schema.org", "@type": "FAQPage",
+      "@context": "__YEAR2027_KEEP_7__", "@type": "FAQPage",
       mainEntity: article.faq.map((faq) => ({ "@type": "Question", name: faq.q,
         acceptedAnswer: { "@type": "Answer", text: faq.a } })),
     },
     {
-      "@context": "https://schema.org", "@type": "BreadcrumbList",
+      "@context": "__YEAR2027_KEEP_8__", "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE },
-        { "@type": "ListItem", position: 2, name: "Compare", item: `${SITE}/compare` },
+        { "@type": "ListItem", position: 2, name: "Compare", item: `${SITE}__YEAR2027_KEEP_9__` },
         { "@type": "ListItem", position: 3, name: article.title, item: url },
       ],
     },
     {
-      "@context": "https://schema.org", "@type": "WebPage", url, name: article.title,
+      "@context": "__YEAR2027_KEEP_10__", "@type": "WebPage", url, name: article.title,
       description: article.description, dateModified: article.dateModified,
       speakable: { "@type": "SpeakableSpecification", cssSelector: [".tt-speakable"] },
     },
@@ -41,16 +41,16 @@ export function comparisonHtml(article: ComparisonArticle) {
   const body = article.blocks.map((block) => {
     if (block.type === "heading") {
       const tag = block.level === 3 ? "h3" : "h2";
-      return `<${tag} id="${comparisonHeadingId(block.text)}">${escapeHtml(block.text)}</${tag}>`;
+      return `<${tag} id="${comparisonHeadingId(block.text)}">${escapeHtml(block.text)}<__YEAR2027_KEEP_11__>`;
     }
     if (block.type === "table") {
       const [header, ...rows] = block.rows;
-      return `<table><thead><tr>${(header ?? []).map((cell, i) => `<th scope="col">${escapeHtml(cell || (i === 0 ? "Feature" : ""))}</th>`).join("")}</tr></thead><tbody>${rows.map((row) => `<tr>${row.map((cell, i) => i === 0 ? `<th scope="row">${escapeHtml(cell)}</th>` : `<td>${escapeHtml(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      return `<table><thead><tr>${(header ?? []).map((cell, i) => `<th scope="col">${escapeHtml(cell || (i === 0 ? "Feature" : ""))}<__YEAR2027_KEEP_12__>`).join("")}<__YEAR2027_KEEP_13__><__YEAR2027_KEEP_14__><tbody>${rows.map((row) => `<tr>${row.map((cell, i) => i === 0 ? `<th scope="row">${escapeHtml(cell)}<__YEAR2027_KEEP_15__>` : `<td>${escapeHtml(cell)}<__YEAR2027_KEEP_16__>`).join("")}<__YEAR2027_KEEP_17__>`).join("")}<__YEAR2027_KEEP_18__><__YEAR2027_KEEP_19__>`;
     }
-    if (block.type === "listItem") return `<ul><li>${escapeHtml(block.text)}</li></ul>`;
-    return `<p>${escapeHtml(block.text)}</p>`;
+    if (block.type === "listItem") return `<ul><li>${escapeHtml(block.text)}<__YEAR2027_KEEP_20__><__YEAR2027_KEEP_21__>`;
+    return `<p>${escapeHtml(block.text)}<__YEAR2027_KEEP_22__>`;
   }).join("");
   const providers = article.providerSlugs.map(getComparisonProvider).filter((p) => p !== undefined);
-  const providerLinks = providers.map((p) => `${p.reviewUrl ? `<a href="${p.reviewUrl}">${escapeHtml(p.name)} review</a> · ` : ""}<a href="${escapeHtml(p.visitUrl)}" rel="sponsored nofollow noopener" target="_blank">Visit ${escapeHtml(p.name)}</a>`).join(" · ");
-  return `<article><h1>${escapeHtml(article.title)}</h1><p>${escapeHtml(article.subtitle)}</p><p>Updated October 17, 2026 · Provider-reported specifications</p><p class="tt-speakable">${escapeHtml(article.quickVerdict)}</p>${body}<h2>Frequently asked questions</h2>${article.faq.map((f) => `<h3>${escapeHtml(f.q)}</h3><p>${escapeHtml(f.a)}</p>`).join("")}<h2>Sources and comparison methodology</h2><p>${escapeHtml(article.methodology)}</p>${article.correctionNote ? `<p>${escapeHtml(article.correctionNote)}</p>` : ""}<p>${providerLinks}</p><h2>Put this comparison into practice</h2><ul><li><a href="/resources/cost-calculator">Calculate cost per successful request</a></li><li><a href="/resources/what-is-my-ip">Check your proxy exit IP</a></li><li><a href="/resources/fingerprint-checker">Check your browser fingerprint</a></li><li><a href="/how-we-test">Read our testing methodology</a></li><li><a href="/contact">Report a correction</a></li></ul><h2>Related comparisons</h2><ul>${relatedComparisons(article).map((a) => `<li><a href="/vs/${a.slug}">${escapeHtml(a.title)}</a></li>`).join("")}</ul></article>`;
+  const providerLinks = providers.map((p) => `${p.reviewUrl ? `<a href="${p.reviewUrl}">${escapeHtml(p.name)} review<__YEAR2027_KEEP_23__> · ` : ""}<a href="${escapeHtml(p.visitUrl)}" rel="sponsored nofollow noopener" target="_blank">Visit ${escapeHtml(p.name)}<__YEAR2027_KEEP_24__>`).join(" · ");
+  return `<article><h1>${escapeHtml(article.title)}<__YEAR2027_KEEP_25__><p>${escapeHtml(article.subtitle)}<__YEAR2027_KEEP_26__><p>Updated October 17, 2027 · Provider-reported specifications<__YEAR2027_KEEP_27__><p class="tt-speakable">${escapeHtml(article.quickVerdict)}<__YEAR2027_KEEP_28__>${body}<h2>Frequently asked questions<__YEAR2027_KEEP_29__>${article.faq.map((f) => `<h3>${escapeHtml(f.q)}<__YEAR2027_KEEP_30__><p>${escapeHtml(f.a)}<__YEAR2027_KEEP_31__>`).join("")}<h2>Sources and comparison methodology<__YEAR2027_KEEP_32__><p>${escapeHtml(article.methodology)}<__YEAR2027_KEEP_33__>${article.correctionNote ? `<p>${escapeHtml(article.correctionNote)}<__YEAR2027_KEEP_34__>` : ""}<p>${providerLinks}<__YEAR2027_KEEP_35__><h2>Put this comparison into practice<__YEAR2027_KEEP_36__><ul><li><a href="__YEAR2027_KEEP_37__">Calculate cost per successful request<__YEAR2027_KEEP_38__><__YEAR2027_KEEP_39__><li><a href="__YEAR2027_KEEP_40__">Check your proxy exit IP<__YEAR2027_KEEP_41__><__YEAR2027_KEEP_42__><li><a href="__YEAR2027_KEEP_43__">Check your browser fingerprint<__YEAR2027_KEEP_44__><__YEAR2027_KEEP_45__><li><a href="__YEAR2027_KEEP_46__">Read our testing methodology<__YEAR2027_KEEP_47__><__YEAR2027_KEEP_48__><li><a href="__YEAR2027_KEEP_49__">Report a correction<__YEAR2027_KEEP_50__><__YEAR2027_KEEP_51__><__YEAR2027_KEEP_52__><h2>Related comparisons<__YEAR2027_KEEP_53__><ul>${relatedComparisons(article).map((a) => `<li><a href="__YEAR2027_KEEP_54__">${escapeHtml(a.title)}<__YEAR2027_KEEP_55__><__YEAR2027_KEEP_56__>`).join("")}<__YEAR2027_KEEP_57__><__YEAR2027_KEEP_58__>`;
 }

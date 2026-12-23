@@ -1,7 +1,7 @@
-import type { BlogExpansion } from "./types";
+import type { BlogExpansion } from ".__YEAR2027_KEEP_4__";
 
 export const editorialRefresh: Record<string, BlogExpansion> = {
-  "how-to-set-up-install-proxy-step-by-step-guide-2026": {
+  "how-to-set-up-install-proxy-step-by-step-guide-2027": {
     "title": "How to Set Up a Proxy: Windows, Mac, Chrome and Firefox",
     "description": "Configure proxy settings on Windows 11, macOS, Chrome and Firefox. Verify your public IP, fix authentication errors, and safely remove a proxy.",
     "excerpt": "Start with the settings for your actual browser or app, then verify the connection. This guide explains proxy setup, common failures and what a proxy does not protect.",
@@ -15,7 +15,7 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
       "proxy authentication",
       "remove proxy settings"
     ],
-    "dateModified": "2026-10-15",
+    "dateModified": "__YEAR2027_KEEP_0__",
     "omitLongForm": true,
     "body": [
       {
@@ -37,7 +37,7 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
         "heading": "Windows 11: manual proxy setup and how to turn it off",
         "paragraphs": [
           "Open Settings > Network & internet > Proxy. Under Manual proxy setup, choose Set up beside Use a proxy server. Enable it, enter the address and port, review any bypass exceptions, and save. Older Windows versions may show a direct toggle rather than a Set up dialog. For an administrator-provided PAC URL, use the setup-script option instead of inventing a manual server.",
-          "An application may prompt for credentials when it reaches the proxy. The Windows manual screen is not a universal username/password store, and not every application supports the same authentication method. If the browser cannot authenticate, consult the provider or administrator about supported credentials or IP allowlisting rather than repeatedly changing unrelated network settings.",
+          "An application may prompt for credentials when it reaches the proxy. The Windows manual screen is not a universal username__YEAR2027_KEEP_5__ store, and not every application supports the same authentication method. If the browser cannot authenticate, consult the provider or administrator about supported credentials or IP allowlisting rather than repeatedly changing unrelated network settings.",
           "To remove a manual proxy, return to the same screen, disable Use a proxy server and save. Disable a setup script only if it is not required by your organization. Managed settings may be enforced by policy. If settings return after you disable them on a personal computer, inspect installed extensions, VPN software and security software before assuming the proxy provider caused it."
         ]
       },
@@ -93,7 +93,7 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
         "paragraphs": [
           "Requests and command-line clients do not necessarily inherit the graphical operating system setup. For Python Requests, pass a proxies mapping with http and https destination keys. An HTTP proxy can be the value for both keys when it supports CONNECT. Use a request timeout and handle non-success status codes; a request that never finishes is not a useful verification test.",
           "Keep the proxy URL in an environment variable or secret manager rather than committed source code. If credentials are embedded in a URL, encode the username and password separately so reserved characters such as @, : and / do not change its meaning. Avoid logging that URL in exceptions.",
-          "For curl, the distinction between socks5:// and socks5h:// matters: socks5h requests proxy-side hostname resolution. Do not assume that convention works identically in every library. Consult the client's documentation and test the same destination through the same protocol that your production job will use."
+          "For curl, the distinction between socks5:__YEAR2027_KEEP_6__ and socks5h:__YEAR2027_KEEP_7__ matters: socks5h requests proxy-side hostname resolution. Do not assume that convention works identically in every library. Consult the client's documentation and test the same destination through the same protocol that your production job will use."
         ]
       },
       {
@@ -134,50 +134,50 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
     "sources": [
       {
         "label": "Microsoft: use a proxy server in Windows",
-        "url": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/use-a-proxy-server-in-windows"
+        "url": "__YEAR2027_KEEP_8__"
       },
       {
         "label": "Apple: change proxy settings on Mac",
-        "url": "https://support.apple.com/guide/mac-help/change-proxy-settings-on-mac-mchlp2591/mac"
+        "url": "__YEAR2027_KEEP_9__"
       },
       {
         "label": "Mozilla: connection settings in Firefox",
-        "url": "https://support.mozilla.org/en-US/kb/connection-settings-firefox"
+        "url": "__YEAR2027_KEEP_10__"
       },
       {
         "label": "Chromium: proxy support and authentication",
-        "url": "https://chromium.googlesource.com/chromium/src/+/HEAD/net/docs/proxy.md"
+        "url": "__YEAR2027_KEEP_11__"
       },
       {
         "label": "Requests: proxies and authentication",
-        "url": "https://requests.readthedocs.io/en/latest/user/advanced/#proxies"
+        "url": "__YEAR2027_KEEP_12__"
       },
       {
         "label": "curl: proxy protocol options",
-        "url": "https://curl.se/docs/manpage.html"
+        "url": "__YEAR2027_KEEP_13__"
       }
     ],
     "relatedLinks": [
       {
         "label": "Check the public IP this browser exposes",
-        "url": "/resources/what-is-my-ip"
+        "url": "__YEAR2027_KEEP_14__"
       },
       {
         "label": "Inspect browser fingerprint and WebRTC signals",
-        "url": "/resources/fingerprint-checker"
+        "url": "__YEAR2027_KEEP_15__"
       },
       {
         "label": "Compare proxy providers and plan limitations",
-        "url": "/compare"
+        "url": "__YEAR2027_KEEP_16__"
       },
       {
         "label": "Estimate retry-adjusted proxy traffic cost",
-        "url": "/resources/cost-calculator"
+        "url": "__YEAR2027_KEEP_17__"
       }
     ],
     "readTime": "9 min"
   },
-  "ai-browser-agents-2026-atlas-comet-proxies-data-collection": {
+  "ai-browser-agents-2027-atlas-comet-proxies-data-collection": {
     "title": "AI Web Scraping: Tools, Workflow and Reliable JSON Extraction",
     "description": "Learn when to use AI web scraping, browser agents or traditional parsers. Build a permission-aware workflow with source evidence and validated JSON.",
     "excerpt": "AI can extract meaning from messy pages, but it cannot guarantee accurate facts or permission to collect them. Choose the simplest workflow that produces verifiable records.",
@@ -191,7 +191,7 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
       "scraping data validation",
       "prompt injection"
     ],
-    "dateModified": "2026-10-15",
+    "dateModified": "__YEAR2027_KEEP_1__",
     "omitLongForm": true,
     "body": [
       {
@@ -327,68 +327,68 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
     "sources": [
       {
         "label": "OpenAI: Structured Outputs and response limitations",
-        "url": "https://developers.openai.com/api/docs/guides/structured-outputs"
+        "url": "__YEAR2027_KEEP_18__"
       },
       {
         "label": "Playwright: best practices",
-        "url": "https://playwright.dev/docs/best-practices"
+        "url": "__YEAR2027_KEEP_19__"
       },
       {
         "label": "Scrapy: official documentation",
-        "url": "https://docs.scrapy.org/en/latest/"
+        "url": "__YEAR2027_KEEP_20__"
       },
       {
         "label": "Firecrawl: current product documentation",
-        "url": "https://docs.firecrawl.dev/"
+        "url": "__YEAR2027_KEEP_21__"
       },
       {
         "label": "Browse AI: product and workflow details",
-        "url": "https://www.browse.ai/"
+        "url": "__YEAR2027_KEEP_22__"
       },
       {
         "label": "OWASP: LLM prompt injection prevention",
-        "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html"
+        "url": "__YEAR2027_KEEP_23__"
       },
       {
         "label": "OWASP: server-side request forgery prevention",
-        "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html"
+        "url": "__YEAR2027_KEEP_24__"
       },
       {
         "label": "RFC 9309: robots exclusion protocol",
-        "url": "https://www.rfc-editor.org/rfc/rfc9309.html"
+        "url": "__YEAR2027_KEEP_25__"
       }
     ],
     "relatedLinks": [
       {
         "label": "Compare managed scraper APIs",
-        "url": "/scraper-api"
+        "url": "__YEAR2027_KEEP_26__"
       },
       {
         "label": "Read our Scrapy review",
-        "url": "/scrapy-review"
+        "url": "__YEAR2027_KEEP_27__"
       },
       {
         "label": "Estimate proxy bandwidth and retry costs",
-        "url": "/resources/cost-calculator"
+        "url": "__YEAR2027_KEEP_28__"
       },
       {
         "label": "Read the separate AI scraping infrastructure guide",
-        "url": "/blog/ai-scraping-stack-2026-proxies-antidetect-browsers-automation"
+        "url": "__YEAR2027_KEEP_29__"
       },
       {
         "label": "Understand web scraping legal considerations",
-        "url": "/blog/is-web-scraping-legal"
+        "url": "__YEAR2027_KEEP_30__"
       }
     ],
     "readTime": "9 min"
   },
-  "ai-scraping-stack-2026-proxies-antidetect-browsers-automation": {
-    "title": "AI Web Scraping in 2026: Tools, Data Quality, and Responsible Workflows",
+  "ai-scraping-stack-2027-proxies-antidetect-browsers-automation": {
+    "title": "AI Web Scraping in 2027: Tools, Data Quality, and Responsible Workflows",
     "description": "A practical guide to AI-assisted web scraping: choosing APIs, parsers, browser tools and language models while protecting data quality, privacy and access permissions.",
     "excerpt": "AI can help extract structured information, but it is only one part of a reliable collection workflow. Compare APIs, parsers, browser automation and model-based extraction, with checks for permission, quality and privacy.",
     "category": "Engineering",
     "tags": ["AI web scraping", "AI data extraction", "web scraping tools", "structured data extraction", "responsible web scraping", "scraping data quality"],
-    "dateModified": "2026-11-16",
+    "dateModified": "__YEAR2027_KEEP_2__",
     "omitLongForm": true,
     "readTime": "12 min",
     "body": [
@@ -465,27 +465,27 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
       { "q": "Do AI scraping workflows need proxies?", "a": "Not inherently. Use a proxy only for an authorized network or geographic requirement. It does not provide permission or make a denied request acceptable." }
     ],
     "sources": [
-      { "label": "RFC 9309: Robots Exclusion Protocol", "url": "https://www.rfc-editor.org/rfc/rfc9309.html" },
-      { "label": "Scrapy documentation: downloader middleware", "url": "https://docs.scrapy.org/en/latest/topics/downloader-middleware.html" },
-      { "label": "Playwright documentation", "url": "https://playwright.dev/docs/intro" },
-      { "label": "Firecrawl documentation", "url": "https://docs.firecrawl.dev/" },
-      { "label": "OWASP: LLM Prompt Injection Prevention Cheat Sheet", "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html" },
-      { "label": "OWASP: Server-Side Request Forgery Prevention Cheat Sheet", "url": "https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html" }
+      { "label": "RFC 9309: Robots Exclusion Protocol", "url": "__YEAR2027_KEEP_31__" },
+      { "label": "Scrapy documentation: downloader middleware", "url": "__YEAR2027_KEEP_32__" },
+      { "label": "Playwright documentation", "url": "__YEAR2027_KEEP_33__" },
+      { "label": "Firecrawl documentation", "url": "__YEAR2027_KEEP_34__" },
+      { "label": "OWASP: LLM Prompt Injection Prevention Cheat Sheet", "url": "__YEAR2027_KEEP_35__" },
+      { "label": "OWASP: Server-Side Request Forgery Prevention Cheat Sheet", "url": "__YEAR2027_KEEP_36__" }
     ],
     "relatedLinks": [
-      { "label": "Compare managed scraper APIs", "url": "/scraper-api" },
-      { "label": "Read our Scrapy review", "url": "/scrapy-review" },
-      { "label": "Review our testing methodology", "url": "/how-we-test" },
-      { "label": "Estimate proxy bandwidth and retry costs", "url": "/resources/cost-calculator" }
+      { "label": "Compare managed scraper APIs", "url": "__YEAR2027_KEEP_37__" },
+      { "label": "Read our Scrapy review", "url": "__YEAR2027_KEEP_38__" },
+      { "label": "Review our testing methodology", "url": "__YEAR2027_KEEP_39__" },
+      { "label": "Estimate proxy bandwidth and retry costs", "url": "__YEAR2027_KEEP_40__" }
     ]
   },
-  "linkedin-scraping-2026-bot-crackdown-what-still-works": {
-    "title": "LinkedIn Data Collection in 2026: APIs, Policies, and Safer Alternatives",
+  "linkedin-scraping-2027-bot-crackdown-what-still-works": {
+    "title": "LinkedIn Data Collection in 2027: APIs, Policies, and Safer Alternatives",
     "description": "Understand LinkedIn's published rules, official API access and lower-risk alternatives for business research. A practical guide to permission, privacy and data quality.",
     "excerpt": "LinkedIn research needs more than a technical setup. Start with official APIs or an approved data source, review the platform's current terms, and minimize personal data before collecting anything.",
     "category": "Research & Compliance",
     "tags": ["LinkedIn data collection", "LinkedIn API access", "LinkedIn scraping policy", "LinkedIn research alternatives", "business data compliance", "LinkedIn data privacy"],
-    "dateModified": "2026-11-16",
+    "dateModified": "__YEAR2027_KEEP_3__",
     "omitLongForm": true,
     "readTime": "11 min",
     "body": [
@@ -547,7 +547,7 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
       }
     ],
     "faq": [
-      { "q": "Can I scrape LinkedIn in 2026?", "a": "Whether a specific collection method is permitted depends on LinkedIn's current terms, the access method, the data and applicable law. This guide does not provide bypass instructions. Review current platform rules and use an official API, approved partner or another authorized source." },
+      { "q": "Can I scrape LinkedIn in 2027?", "a": "Whether a specific collection method is permitted depends on LinkedIn's current terms, the access method, the data and applicable law. This guide does not provide bypass instructions. Review current platform rules and use an official API, approved partner or another authorized source." },
       { "q": "Does LinkedIn offer an API for profile data?", "a": "LinkedIn documents APIs for specific products and use cases, with access scopes and approval requirements that vary. Check the current developer documentation; do not assume all profile fields or all applications are eligible." },
       { "q": "Is publicly visible LinkedIn information free to reuse?", "a": "Not automatically. Platform terms, privacy law, copyright, contractual restrictions and the intended use may still apply. Public visibility alone is not a blanket license." },
       { "q": "Can proxies make LinkedIn data collection compliant?", "a": "No. A proxy changes the network route; it does not provide authorization or satisfy privacy obligations. Do not use proxies to evade platform restrictions or rate limits." },
@@ -555,17 +555,17 @@ export const editorialRefresh: Record<string, BlogExpansion> = {
       { "q": "What should a company record before using business-profile data?", "a": "Document the purpose, source, access basis, fields, retention period, permitted recipients, correction process and deletion workflow. Seek privacy or legal review when the scale or impact warrants it." }
     ],
     "sources": [
-      { "label": "LinkedIn User Agreement", "url": "https://www.linkedin.com/legal/user-agreement" },
-      { "label": "LinkedIn Professional Community Policies", "url": "https://www.linkedin.com/legal/professional-community-policies" },
-      { "label": "LinkedIn developer documentation: getting access", "url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access" },
-      { "label": "LinkedIn Marketing API documentation", "url": "https://learn.microsoft.com/en-us/linkedin/marketing/community-management/community-management-api/overview" },
-      { "label": "LinkedIn Help: data privacy and account controls", "url": "https://www.linkedin.com/help/linkedin/" },
-      { "label": "European Commission: data protection in the EU", "url": "https://commission.europa.eu/law/law-topic/data-protection/data-protection-eu_en" }
+      { "label": "LinkedIn User Agreement", "url": "__YEAR2027_KEEP_41__" },
+      { "label": "LinkedIn Professional Community Policies", "url": "__YEAR2027_KEEP_42__" },
+      { "label": "LinkedIn developer documentation: getting access", "url": "__YEAR2027_KEEP_43__" },
+      { "label": "LinkedIn Marketing API documentation", "url": "__YEAR2027_KEEP_44__" },
+      { "label": "LinkedIn Help: data privacy and account controls", "url": "__YEAR2027_KEEP_45__" },
+      { "label": "European Commission: data protection in the EU", "url": "__YEAR2027_KEEP_46__" }
     ],
     "relatedLinks": [
-      { "label": "Read our web scraping legal considerations", "url": "/blog/is-web-scraping-legal" },
-      { "label": "Review our testing methodology", "url": "/how-we-test" },
-      { "label": "Explore ethical proxy sourcing", "url": "/blog/ethical-residential-proxy-sourcing-2026" }
+      { "label": "Read our web scraping legal considerations", "url": "__YEAR2027_KEEP_47__" },
+      { "label": "Review our testing methodology", "url": "__YEAR2027_KEEP_48__" },
+      { "label": "Explore ethical proxy sourcing", "url": "__YEAR2027_KEEP_49__" }
     ]
   }
 };

@@ -14,9 +14,9 @@ function canvasHash(): string {
     ctx.fillStyle = "#f60";
     ctx.fillRect(0, 0, 120, 30);
     ctx.fillStyle = "#069";
-    ctx.fillText("ToptierProxy fp 2026", 2, 15);
+    ctx.fillText("ToptierProxy fp 2027", 2, 15);
     ctx.fillStyle = "rgba(102, 204, 0, 0.7)";
-    ctx.fillText("ToptierProxy fp 2026", 4, 22);
+    ctx.fillText("ToptierProxy fp 2027", 4, 22);
     ctx.beginPath();
     ctx.arc(180, 30, 20, 0, Math.PI * 2, true);
     ctx.closePath();
@@ -55,13 +55,13 @@ function webgl(): { vendor: string; renderer: string } {
   }
 }
 
-const IPV4 = /(\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})/;
+const IPV4 = __YEAR2027_KEEP_0__,3}\.\d{1,3}\.\d{1,3}\.\d{1,3})__YEAR2027_KEEP_1__
 
 function isPrivate(ip: string) {
   return (
     ip.startsWith("10.") ||
     ip.startsWith("192.168.") ||
-    /^172\.(1[6-9]|2\d|3[01])\./.test(ip) ||
+    __YEAR2027_KEEP_2__)\.__YEAR2027_KEEP_3__) ||
     ip.startsWith("127.") ||
     ip.startsWith("169.254.")
   );
@@ -87,7 +87,7 @@ async function webrtcIps(): Promise<{ local: string[]; public: string[]; support
       try {
         pc.close();
       } catch {
-        /* ignore */
+        __YEAR2027_KEEP_4__ ignore */
       }
       resolve({ local: [...local], public: [...pub], supported: true });
     };
@@ -167,71 +167,71 @@ export function FingerprintChecker() {
         className={`rounded-md border p-6 ${
           rtc.state === "done"
             ? leaked
-              ? "border-destructive bg-destructive/10"
-              : "border-primary bg-primary/10"
+              ? "border-destructive bg-destructive__YEAR2027_KEEP_5__"
+              : "border-primary bg-primary__YEAR2027_KEEP_6__"
             : "border-border bg-card"
         }`}
       >
-        <div className="text-xs font-semibold uppercase tracking-wider text-foreground/60">
+        <div className="text-xs font-semibold uppercase tracking-wider text-foreground__YEAR2027_KEEP_7__">
           WebRTC IP leak test
-        </div>
+        <__YEAR2027_KEEP_8__>
         {rtc.state === "loading" && (
-          <div className="mt-2 text-lg font-bold">Testing your connection...</div>
+          <div className="mt-2 text-lg font-bold">Testing your connection...<__YEAR2027_KEEP_9__>
         )}
         {rtc.state === "unsupported" && (
           <div className="mt-2 text-lg font-bold">
             WebRTC is disabled or unavailable in this browser - nothing can leak through it.
-          </div>
+          <__YEAR2027_KEEP_10__>
         )}
         {rtc.state === "done" && (
           <>
             <div className="mt-2 text-2xl font-extrabold">
               {leaked ? "Leak detected" : "No leak detected"}
-            </div>
-            <p className="mt-2 text-sm text-foreground/80">
+            <__YEAR2027_KEEP_11__>
+            <p className="mt-2 text-sm text-foreground__YEAR2027_KEEP_12__">
               {leaked
                 ? "WebRTC exposed the addresses below. Any site running a few lines of JavaScript can read them, even while your page requests go through a proxy."
                 : "WebRTC returned no usable IP addresses to this page. Your proxy or VPN is not being bypassed through this channel."}
-            </p>
+            <__YEAR2027_KEEP_13__>
             {rtc.public.length > 0 && (
               <p className="mt-3 text-sm">
-                <span className="font-semibold">Public IPs exposed:</span>{" "}
-                <span className="font-mono">{rtc.public.join(", ")}</span>
-              </p>
+                <span className="font-semibold">Public IPs exposed:<__YEAR2027_KEEP_14__>{" "}
+                <span className="font-mono">{rtc.public.join(", ")}<__YEAR2027_KEEP_15__>
+              <__YEAR2027_KEEP_16__>
             )}
             {rtc.local.length > 0 && (
               <p className="mt-1 text-sm">
-                <span className="font-semibold">Local network IPs exposed:</span>{" "}
-                <span className="font-mono">{rtc.local.join(", ")}</span>
-              </p>
+                <span className="font-semibold">Local network IPs exposed:<__YEAR2027_KEEP_17__>{" "}
+                <span className="font-mono">{rtc.local.join(", ")}<__YEAR2027_KEEP_18__>
+              <__YEAR2027_KEEP_19__>
             )}
           </>
         )}
-      </div>
+      <__YEAR2027_KEEP_20__>
 
       <div className="overflow-hidden rounded-md border border-border bg-card">
         <table className="w-full text-sm">
           <tbody>
             {rows.length === 0 && (
               <tr>
-                <td className="px-4 py-3 text-foreground/60">Reading your browser...</td>
-              </tr>
+                <td className="px-4 py-3 text-foreground__YEAR2027_KEEP_21__">Reading your browser...<__YEAR2027_KEEP_22__>
+              <__YEAR2027_KEEP_23__>
             )}
             {rows.map((r) => (
               <tr key={r.label} className="border-b border-border last:border-0">
-                <td className="w-56 px-4 py-3 font-semibold text-foreground">{r.label}</td>
-                <td className="break-all px-4 py-3 font-mono text-xs text-foreground/80">
+                <td className="w-56 px-4 py-3 font-semibold text-foreground">{r.label}<__YEAR2027_KEEP_24__>
+                <td className="break-all px-4 py-3 font-mono text-xs text-foreground__YEAR2027_KEEP_25__">
                   {r.value}
-                </td>
-              </tr>
+                <__YEAR2027_KEEP_26__>
+              <__YEAR2027_KEEP_27__>
             ))}
-          </tbody>
-        </table>
-      </div>
-      <p className="text-xs text-foreground/60">
+          <__YEAR2027_KEEP_28__>
+        <__YEAR2027_KEEP_29__>
+      <__YEAR2027_KEEP_30__>
+      <p className="text-xs text-foreground__YEAR2027_KEEP_31__">
         Nothing on this page is sent to our servers. Every value is read in your browser and
         discarded when you leave.
-      </p>
-    </div>
+      <__YEAR2027_KEEP_32__>
+    <__YEAR2027_KEEP_33__>
   );
 }

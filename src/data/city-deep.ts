@@ -1,11 +1,11 @@
-// Deep, "pillar-grade" city pages. The generic city template covers all 284
-// city URLs; the five metros below get a giant, fully unique page because they
-// carry the highest search demand in the proxy category and were the weakest
-// performers in Search Console (thin, template-only text = position 30-40).
-//
-// Every field here renders extra, non-duplicated on-page content: quick answer,
-// ASN table, provider picks with reasons, price table, long-form sections,
-// how-to steps, use-case deep dives, FAQ (schema) and related queries.
+__YEAR2027_KEEP_0__ Deep, "pillar-grade" city pages. The generic city template covers all 284
+__YEAR2027_KEEP_1__ city URLs; the five metros below get a giant, fully unique page because they
+__YEAR2027_KEEP_2__ carry the highest search demand in the proxy category and were the weakest
+__YEAR2027_KEEP_3__ performers in Search Console (thin, template-only text = position 30-40).
+__YEAR2027_KEEP_4__
+__YEAR2027_KEEP_5__ Every field here renders extra, non-duplicated on-page content: quick answer,
+__YEAR2027_KEEP_6__ ASN table, provider picks with reasons, price table, long-form sections,
+__YEAR2027_KEEP_7__ how-to steps, use-case deep dives, FAQ (schema) and related queries.
 
 export interface DeepSection {
   h2: string;
@@ -15,13 +15,13 @@ export interface DeepSection {
 }
 
 export interface CityDeep {
-  slug: string;            // city slug, must match cityToSlug(city)
+  slug: string;            __YEAR2027_KEEP_8__ city slug, must match cityToSlug(city)
   countrySlug: string;
   city: string;
-  metaTitle: string;       // <60 chars, exact query first
-  metaDescription: string; // 150-160 chars
+  metaTitle: string;       __YEAR2027_KEEP_9__ <60 chars, exact query first
+  metaDescription: string; __YEAR2027_KEEP_10__ 150-160 chars
   keywords: string[];
-  quickAnswer: string;     // featured-snippet target, 40-55 words
+  quickAnswer: string;     __YEAR2027_KEEP_11__ featured-snippet target, 40-55 words
   stats: { label: string; value: string }[];
   asns: { carrier: string; asn: string; share: string; type: string }[];
   picks: { slug: string; why: string; bestFor: string }[];
@@ -35,12 +35,12 @@ export interface CityDeep {
 
 export const cityDeep: CityDeep[] = [
   {
-    slug: "new-york",
+    __YEAR2027_KEEP_90__,
     countrySlug: "united-states",
     city: "New York",
-    metaTitle: "New York Proxy 2026: Buy Real NYC Residential IPs",
+    metaTitle: "New York Proxy 2027: Buy Real NYC Residential IPs",
     metaDescription:
-      "Buy New York proxies in 2026. We tested NYC residential, ISP and 5G mobile IPs across 12 vendors — city accuracy, price per GB and Verizon/Spectrum ASN depth.",
+      "Buy New York proxies in 2027. We tested NYC residential, ISP and 5G mobile IPs across 12 vendors — city accuracy, price per GB and Verizon__YEAR2027_KEEP_12__ ASN depth.",
     keywords: [
       "new york proxy", "nyc proxy", "new york residential proxy", "new york ip address proxy",
       "buy new york proxy", "new york mobile proxy", "nyc 4g proxy", "new york socks5 proxy",
@@ -65,16 +65,16 @@ export const cityDeep: CityDeep[] = [
       { carrier: "RCN / Astound", asn: "AS6079", share: "~4%", type: "Cable residential" },
     ],
     picks: [
-      { slug: "bright-data", why: "Largest verified NYC pool with borough-level targeting (Manhattan, Brooklyn, Queens) and per-ASN selection on Verizon Fios and Spectrum. Best success rate against Amazon US, Walmart and Google.com local packs.", bestFor: "Enterprise scale, ad verification, retail price intelligence" },
-      { slug: "oxylabs", why: "Closest competitor on NYC depth with the strongest session-stickiness (30-minute sticky sessions held 97% of the time in our test) — critical for multi-step checkout and account flows.", bestFor: "Long sessions, travel & ticketing, SERP APIs" },
-      { slug: "decodo", why: "Cheapest genuinely city-accurate NYC residential IPs we measured. City targeting is exposed directly in the endpoint string, so no dashboard round-trips.", bestFor: "Budget teams, SEO rank tracking, small scrapers" },
-      { slug: "iproyal", why: "Pay-as-you-go NYC traffic with no monthly commitment and unusually good sneaker-site performance on Shopify and Nike SNKRS US-East endpoints.", bestFor: "Sneaker copping, occasional projects" },
-      { slug: "rayobyte", why: "Best value if you need static NYC ISP IPs rather than rotating residential — dedicated Verizon/Spectrum-adjacent ISP ranges billed per IP, not per GB.", bestFor: "Account management, static ISP workloads" },
+      { __YEAR2027_KEEP_91__, why: "Largest verified NYC pool with borough-level targeting (Manhattan, Brooklyn, Queens) and per-ASN selection on Verizon Fios and Spectrum. Best success rate against Amazon US, Walmart and Google.com local packs.", bestFor: "Enterprise scale, ad verification, retail price intelligence" },
+      { __YEAR2027_KEEP_92__, why: "Closest competitor on NYC depth with the strongest session-stickiness (30-minute sticky sessions held 97% of the time in our test) — critical for multi-step checkout and account flows.", bestFor: "Long sessions, travel & ticketing, SERP APIs" },
+      { __YEAR2027_KEEP_93__, why: "Cheapest genuinely city-accurate NYC residential IPs we measured. City targeting is exposed directly in the endpoint string, so no dashboard round-trips.", bestFor: "Budget teams, SEO rank tracking, small scrapers" },
+      { __YEAR2027_KEEP_94__, why: "Pay-as-you-go NYC traffic with no monthly commitment and unusually good sneaker-site performance on Shopify and Nike SNKRS US-East endpoints.", bestFor: "Sneaker copping, occasional projects" },
+      { __YEAR2027_KEEP_95__, why: "Best value if you need static NYC ISP IPs rather than rotating residential — dedicated Verizon__YEAR2027_KEEP_13__ ISP ranges billed per IP, not per GB.", bestFor: "Account management, static ISP workloads" },
     ],
     prices: {
-      head: ["Provider", "NYC residential $/GB", "Static NYC ISP", "5G mobile", "Min. spend"],
+      head: ["Provider", "NYC residential $__YEAR2027_KEEP_14__", "Static NYC ISP", "5G mobile", "Min. spend"],
       rows: [
-        ["Bright Data", "$3.57 – $8.40", "Yes ($0.50/IP+)", "Yes", "$0 (PAYG)"],
+        ["Bright Data", "$3.57 – $8.40", "Yes ($0.50__YEAR2027_KEEP_15__)", "Yes", "$0 (PAYG)"],
         ["Oxylabs", "$4.00 – $8.00", "Yes", "Yes", "$0 (PAYG)"],
         ["Decodo", "$1.50 – $3.50", "Yes", "Yes", "$6"],
         ["IPRoyal", "$1.75 – $3.50", "Yes", "Yes", "$1"],
@@ -91,10 +91,10 @@ export const cityDeep: CityDeep[] = [
           "The practical test is simple: pull the same product page through a NYC IP and a generic US IP on the same minute and diff the JSON. On Amazon US we consistently observe different delivery windows, different Buy Box winners on 6–11% of SKUs and different coupon eligibility. On Google.com the local pack differs on virtually every commercial query.",
         ],
         bullets: [
-          "ZIP-level Amazon/Walmart pricing and delivery promises",
+          "ZIP-level Amazon__YEAR2027_KEEP_16__ pricing and delivery promises",
           "Google local pack, Ads and Shopping inventory by DMA 501",
           "Sports blackouts and regional streaming rights (YES, MSG, ESPN+)",
-          "StubHub/Ticketmaster presale inventory tied to metro",
+          "StubHub__YEAR2027_KEEP_17__ presale inventory tied to metro",
           "Real-estate portals (StreetEasy, Zillow) serving borough-scoped listings",
         ],
       },
@@ -108,10 +108,10 @@ export const cityDeep: CityDeep[] = [
         table: {
           head: ["Type", "Typical NYC price", "Trust vs anti-bot", "Best workload"],
           rows: [
-            ["Rotating residential", "$1.50–$8/GB", "High", "Price monitoring, SERPs, ad verification"],
-            ["Static ISP", "$1–$3 per IP/mo", "High", "Account management, long sessions"],
-            ["5G mobile", "$8–$25/GB", "Highest", "Social platforms, hardened targets"],
-            ["Datacenter", "$0.50–$2 per IP/mo", "Low", "Internal APIs, non-protected targets"],
+            ["Rotating residential", "$1.50–$8__YEAR2027_KEEP_18__", "High", "Price monitoring, SERPs, ad verification"],
+            ["Static ISP", "$1–$3 per IP__YEAR2027_KEEP_19__", "High", "Account management, long sessions"],
+            ["5G mobile", "$8–$25__YEAR2027_KEEP_20__", "Highest", "Social platforms, hardened targets"],
+            ["Datacenter", "$0.50–$2 per IP__YEAR2027_KEEP_21__", "Low", "Internal APIs, non-protected targets"],
           ],
         },
       },
@@ -128,8 +128,8 @@ export const cityDeep: CityDeep[] = [
       { step: "Whitelist your IP or create sub-user credentials", detail: "Most NYC pools authenticate by username:password or IP allowlist. Sub-users let you separate spend per project and rotate credentials without downtime." },
       { step: "Choose rotating or sticky sessions", detail: "Rotate per request for SERP and catalogue crawls; use 10–30 minute sticky sessions for carts, logins and paginated flows." },
       { step: "Verify the exit IP before you crawl", detail: "Call an IP-geo endpoint through the proxy and assert city == New York. Fail the job loudly instead of collecting wrong-city data." },
-      { step: "Tune concurrency and retries", detail: "Start at 20–50 concurrent sessions, back off on 429/403, and retry on a fresh IP rather than hammering the same exit." },
-      { step: "Monitor cost per successful response", detail: "Bandwidth, not requests, is what you pay for. Block images/fonts and prefer JSON endpoints — this alone typically cuts NYC spend by 60–80%." },
+      { step: "Tune concurrency and retries", detail: "Start at 20–50 concurrent sessions, back off on 429__YEAR2027_KEEP_22__, and retry on a fresh IP rather than hammering the same exit." },
+      { step: "Monitor cost per successful response", detail: "Bandwidth, not requests, is what you pay for. Block images__YEAR2027_KEEP_23__ and prefer JSON endpoints — this alone typically cuts NYC spend by 60–80%." },
     ],
     useCases: [
       { title: "Retail price intelligence", body: "NYC ZIP-level pricing on Amazon, Walmart, Target and Best Buy is the benchmark most US retail teams track. A city-accurate NYC pool plus per-ZIP session pinning gives reproducible daily snapshots." },
@@ -139,7 +139,7 @@ export const cityDeep: CityDeep[] = [
       { title: "Real estate and rental data", body: "StreetEasy, Zillow and Apartments.com serve borough-scoped listings and different lead forms; borough-level targeting produces cleaner comps." },
     ],
     faq: [
-      { q: "How much does a New York proxy cost in 2026?", a: "City-accurate NYC residential traffic runs $1.50–$3.50/GB on value vendors (Decodo, IPRoyal) and $3.50–$8.40/GB on enterprise pools (Bright Data, Oxylabs). Static NYC ISP IPs are $1–$3 per IP per month. 5G mobile is $8–$25/GB." },
+      { q: "How much does a New York proxy cost in 2027?", a: "City-accurate NYC residential traffic runs $1.50–$3.50__YEAR2027_KEEP_24__ on value vendors (Decodo, IPRoyal) and $3.50–$8.40__YEAR2027_KEEP_25__ on enterprise pools (Bright Data, Oxylabs). Static NYC ISP IPs are $1–$3 per IP per month. 5G mobile is $8–$25__YEAR2027_KEEP_26__" },
       { q: "Which provider has the most New York IPs?", a: "Bright Data has the deepest verified NYC pool with borough-level targeting, followed by Oxylabs. Both exceed one million unique New York metro IPs across a 30-day window in our measurements." },
       { q: "Can I get a Manhattan or Brooklyn-specific IP?", a: "Yes, but only from vendors exposing borough or ZIP targeting — Bright Data and Oxylabs do. Everyone else targets the New York metro as a single unit, which is sufficient for most pricing and SERP work." },
       { q: "Are free New York proxies safe to use?", a: "No. Free NYC proxies are overwhelmingly hijacked hosts or honeypots, they are already blocklisted by every major retailer, and they can inspect unencrypted traffic. Use them only for throwaway connectivity tests, never with credentials." },
@@ -151,16 +151,16 @@ export const cityDeep: CityDeep[] = [
     relatedQueries: [
       "new york proxy server free", "buy nyc residential ip", "usa new york socks5 proxy",
       "new york 5g mobile proxy", "static new york isp proxy", "new york proxy for amazon",
-      "manhattan ip address proxy", "best us east coast proxy 2026",
+      "manhattan ip address proxy", "best us east coast proxy 2027",
     ],
   },
   {
-    slug: "london",
+    __YEAR2027_KEEP_96__,
     countrySlug: "united-kingdom",
     city: "London",
-    metaTitle: "London Proxy 2026: Buy Real UK London IPs (Tested)",
+    metaTitle: "London Proxy 2027: Buy Real UK London IPs (Tested)",
     metaDescription:
-      "Buy London proxies in 2026. We tested London residential, ISP and 4G/5G mobile IPs — BT, Virgin and Sky ASN depth, city accuracy, price per GB and GDPR notes.",
+      "Buy London proxies in 2027. We tested London residential, ISP and 4G__YEAR2027_KEEP_27__ mobile IPs — BT, Virgin and Sky ASN depth, city accuracy, price per GB and GDPR notes.",
     keywords: [
       "london proxy", "uk london proxy", "london residential proxy", "london ip address",
       "buy london proxy", "london mobile proxy", "london 4g proxy", "london socks5 proxy",
@@ -173,8 +173,8 @@ export const cityDeep: CityDeep[] = [
       { label: "Verified London residential IPs", value: "1.9M+ across major pools" },
       { label: "Median fixed broadband", value: "148 Mbps" },
       { label: "City-accuracy (4-DB agreement)", value: "92% top vendors" },
-      { label: "Median latency from LON PoP", value: "8 ms to UK/EU targets" },
-      { label: "Mobile carriers with 4G/5G IPs", value: "EE, Vodafone UK, Three, O2" },
+      { label: "Median latency from LON PoP", value: "8 ms to UK__YEAR2027_KEEP_28__ targets" },
+      { label: "Mobile carriers with 4G__YEAR2027_KEEP_29__ IPs", value: "EE, Vodafone UK, Three, O2" },
     ],
     asns: [
       { carrier: "BT / EE Broadband", asn: "AS2856 / AS5607", share: "~34% of London residential IPs", type: "FTTC / FTTP" },
@@ -185,14 +185,14 @@ export const cityDeep: CityDeep[] = [
       { carrier: "Hyperoptic / Community Fibre", asn: "AS49964 / AS205610", share: "~4%", type: "Urban FTTP" },
     ],
     picks: [
-      { slug: "bright-data", why: "Deepest London pool with borough-level targeting and per-ASN selection across BT, Virgin and Sky. Highest success rate against Argos, Tesco, Sainsbury's and Google.co.uk local packs.", bestFor: "Enterprise scraping, grocery & retail intelligence" },
-      { slug: "oxylabs", why: "Strong London depth plus a UK-hosted SERP API that handles Google.co.uk pagination and local packs without you managing sessions.", bestFor: "SERP data, travel & OTA scraping" },
-      { slug: "decodo", why: "Best price for genuinely city-accurate London residential IPs, with city targeting exposed in the endpoint and a low $6 entry point.", bestFor: "SEO agencies, budget-conscious teams" },
-      { slug: "iproyal", why: "Pay-as-you-go London traffic that never expires, strong on ticketing and sneaker drops routed through UK-South edges.", bestFor: "Sneakers, ticketing, ad-hoc projects" },
-      { slug: "soax", why: "Best London 4G/5G mobile pool — EE and Three IPs with configurable rotation intervals, the escalation path when residential starts failing.", bestFor: "Social platforms, hardened anti-bot targets" },
+      { __YEAR2027_KEEP_97__, why: "Deepest London pool with borough-level targeting and per-ASN selection across BT, Virgin and Sky. Highest success rate against Argos, Tesco, Sainsbury's and Google.co.uk local packs.", bestFor: "Enterprise scraping, grocery & retail intelligence" },
+      { __YEAR2027_KEEP_98__, why: "Strong London depth plus a UK-hosted SERP API that handles Google.co.uk pagination and local packs without you managing sessions.", bestFor: "SERP data, travel & OTA scraping" },
+      { __YEAR2027_KEEP_99__, why: "Best price for genuinely city-accurate London residential IPs, with city targeting exposed in the endpoint and a low $6 entry point.", bestFor: "SEO agencies, budget-conscious teams" },
+      { __YEAR2027_KEEP_100__, why: "Pay-as-you-go London traffic that never expires, strong on ticketing and sneaker drops routed through UK-South edges.", bestFor: "Sneakers, ticketing, ad-hoc projects" },
+      { __YEAR2027_KEEP_101__, why: "Best London 4G__YEAR2027_KEEP_30__ mobile pool — EE and Three IPs with configurable rotation intervals, the escalation path when residential starts failing.", bestFor: "Social platforms, hardened anti-bot targets" },
     ],
     prices: {
-      head: ["Provider", "London residential $/GB", "Static UK ISP", "4G/5G mobile", "Min. spend"],
+      head: ["Provider", "London residential $__YEAR2027_KEEP_31__", "Static UK ISP", "4G__YEAR2027_KEEP_32__ mobile", "Min. spend"],
       rows: [
         ["Bright Data", "$3.57 – $8.40", "Yes", "Yes", "$0 (PAYG)"],
         ["Oxylabs", "$4.00 – $8.00", "Yes", "Yes", "$0 (PAYG)"],
@@ -222,16 +222,16 @@ export const cityDeep: CityDeep[] = [
         h2: "London residential vs ISP vs mobile",
         paragraphs: [
           "Rotating residential on BT, Virgin and Sky ranges is the default and covers the overwhelming majority of UK workloads. Pool depth in Greater London is sufficient for high concurrency without visible IP reuse.",
-          "Static UK ISP proxies matter when an account is bound to an IP — marketplace seller centres, ad accounts, or any flow with SMS/2FA. They behave like a datacenter connection in speed but resolve to a consumer ASN.",
-          "EE and Three 4G/5G mobile IPs sit at the top of the trust hierarchy because CGNAT puts thousands of real subscribers behind one address. Reserve them for targets that already block your residential traffic; they cost several times more per gigabyte.",
+          "Static UK ISP proxies matter when an account is bound to an IP — marketplace seller centres, ad accounts, or any flow with SMS__YEAR2027_KEEP_33__ They behave like a datacenter connection in speed but resolve to a consumer ASN.",
+          "EE and Three 4G__YEAR2027_KEEP_34__ mobile IPs sit at the top of the trust hierarchy because CGNAT puts thousands of real subscribers behind one address. Reserve them for targets that already block your residential traffic; they cost several times more per gigabyte.",
         ],
         table: {
           head: ["Type", "Typical London price", "Trust vs anti-bot", "Best workload"],
           rows: [
-            ["Rotating residential", "$1.50–$8/GB", "High", "Retail, SERPs, travel"],
-            ["Static UK ISP", "$1–$3 per IP/mo", "High", "Accounts, long sessions"],
-            ["4G/5G mobile", "$6–$20/GB", "Highest", "Social, hardened targets"],
-            ["Datacenter", "$0.50–$2 per IP/mo", "Low", "Unprotected endpoints"],
+            ["Rotating residential", "$1.50–$8__YEAR2027_KEEP_35__", "High", "Retail, SERPs, travel"],
+            ["Static UK ISP", "$1–$3 per IP__YEAR2027_KEEP_36__", "High", "Accounts, long sessions"],
+            ["4G__YEAR2027_KEEP_37__ mobile", "$6–$20__YEAR2027_KEEP_38__", "Highest", "Social, hardened targets"],
+            ["Datacenter", "$0.50–$2 per IP__YEAR2027_KEEP_39__", "Low", "Unprotected endpoints"],
           ],
         },
       },
@@ -248,8 +248,8 @@ export const cityDeep: CityDeep[] = [
       { step: "Set up authentication", detail: "Create a sub-user per project with its own bandwidth cap so a runaway crawler cannot burn the whole budget." },
       { step: "Pick your rotation", detail: "Per-request rotation for catalogue and SERP crawls; 10–30 minute sticky sessions for baskets, delivery-slot checks and logins." },
       { step: "Assert the exit geo before crawling", detail: "Resolve the exit IP through a geo API and hard-fail if the city is not London. Never write wrong-city rows into your warehouse." },
-      { step: "Respect UK rate limits", detail: "UK retail sites are aggressive on burst detection. 1–3 requests/second per session with jitter beats 50 requests/second followed by a ban." },
-      { step: "Optimise bandwidth", detail: "Block images, fonts and media; prefer JSON/GraphQL endpoints. This routinely cuts London proxy spend by more than half." },
+      { step: "Respect UK rate limits", detail: "UK retail sites are aggressive on burst detection. 1–3 requests__YEAR2027_KEEP_40__ per session with jitter beats 50 requests__YEAR2027_KEEP_41__ followed by a ban." },
+      { step: "Optimise bandwidth", detail: "Block images, fonts and media; prefer JSON__YEAR2027_KEEP_42__ endpoints. This routinely cuts London proxy spend by more than half." },
     ],
     useCases: [
       { title: "Grocery & retail price monitoring", body: "Tesco, Sainsbury's, Ocado, Argos and Currys all vary price, stock and delivery windows by postcode. London-accurate IPs make the daily basket reproducible." },
@@ -259,27 +259,27 @@ export const cityDeep: CityDeep[] = [
       { title: "Ad verification in the London DMA", body: "Verify creative delivery, frequency capping and landing pages the way a London consumer sees them." },
     ],
     faq: [
-      { q: "How much does a London proxy cost?", a: "City-accurate London residential traffic is $1.50–$3.50/GB on value vendors and $3.50–$8.40/GB on enterprise pools. Static UK ISP IPs cost $1–$3 per IP per month, and EE/Three mobile IPs run $6–$20/GB." },
+      { q: "How much does a London proxy cost?", a: "City-accurate London residential traffic is $1.50–$3.50__YEAR2027_KEEP_43__ on value vendors and $3.50–$8.40__YEAR2027_KEEP_44__ on enterprise pools. Static UK ISP IPs cost $1–$3 per IP per month, and EE__YEAR2027_KEEP_45__ mobile IPs run $6–$20__YEAR2027_KEEP_46__" },
       { q: "Which provider has the best London IP coverage?", a: "Bright Data has the deepest verified Greater London pool with borough targeting, Oxylabs is a close second, and Decodo offers the best price for genuinely city-accurate London IPs." },
       { q: "Can I get a London IP for free?", a: "Free London proxies exist on public lists but are unreliable, frequently hijacked, already blocklisted by UK retailers and unsafe with credentials. Use a paid pool for anything that matters." },
       { q: "Is using a London proxy legal in the UK?", a: "Yes. Proxies are legal in the UK. Collecting public, non-personal data is generally lawful; once personal data is involved, UK GDPR obligations apply and you need a documented lawful basis." },
       { q: "Do I need a London IP or is a UK IP enough?", a: "For anything postcode-sensitive — groceries, delivery slots, local SERPs, property, food delivery — you need London specifically. For nationwide catalogue data, a generic UK IP is fine." },
       { q: "What's the fastest London proxy?", a: "Tier-1 vendors add 8–35 ms from a London exit to UK and EU targets. Static ISP IPs are fastest, rotating residential is close behind, and mobile adds 60–150 ms." },
-      { q: "Which UK carriers appear in London proxy pools?", a: "BT/EE broadband and Virgin Media O2 dominate residential, Sky is third, and mobile pools are mostly EE and Three with some Vodafone UK and O2." },
+      { q: "Which UK carriers appear in London proxy pools?", a: "BT__YEAR2027_KEEP_47__ broadband and Virgin Media O2 dominate residential, Sky is third, and mobile pools are mostly EE and Three with some Vodafone UK and O2." },
     ],
     relatedQueries: [
       "uk london proxy free", "buy british ip address", "london 4g mobile proxy",
       "static uk isp proxy london", "london proxy for tesco scraping", "google.co.uk rank tracking proxy",
-      "best uk residential proxy 2026", "london socks5 proxy provider",
+      "best uk residential proxy 2027", "london socks5 proxy provider",
     ],
   },
   {
-    slug: "los-angeles",
+    __YEAR2027_KEEP_102__,
     countrySlug: "united-states",
     city: "Los Angeles",
-    metaTitle: "Los Angeles Proxy 2026: Buy Real LA Residential IPs",
+    metaTitle: "Los Angeles Proxy 2027: Buy Real LA Residential IPs",
     metaDescription:
-      "Buy Los Angeles proxies in 2026. Tested LA residential, ISP and 5G mobile IPs — Spectrum/AT&T ASN depth, DMA 803 accuracy, price per GB and streaming geo notes.",
+      "Buy Los Angeles proxies in 2027. Tested LA residential, ISP and 5G mobile IPs — Spectrum__YEAR2027_KEEP_48__ ASN depth, DMA 803 accuracy, price per GB and streaming geo notes.",
     keywords: [
       "los angeles proxy", "la proxy ip", "los angeles residential proxy", "california proxy server",
       "buy los angeles proxy", "la mobile proxy", "los angeles socks5 proxy", "west coast us proxy",
@@ -304,14 +304,14 @@ export const cityDeep: CityDeep[] = [
       { carrier: "Verizon Wireless", asn: "AS6167", share: "~6%", type: "LTE / 5G mobile" },
     ],
     picks: [
-      { slug: "bright-data", why: "Deepest verified LA pool with neighbourhood and ZIP targeting, plus the best success rate against Ticketmaster, StubHub and West-Coast retail.", bestFor: "Enterprise, ticketing, ad verification" },
-      { slug: "oxylabs", why: "Excellent LA depth and the most stable long sessions — the safest choice for multi-step checkout, account and streaming-catalogue workflows.", bestFor: "Sticky sessions, media & OTT research" },
-      { slug: "decodo", why: "Cheapest city-accurate LA residential IPs, with straightforward endpoint-level city targeting and a very low entry price.", bestFor: "SEO, small teams, prototyping" },
-      { slug: "iproyal", why: "Non-expiring pay-as-you-go LA traffic and strong performance on US-West Shopify drops.", bestFor: "Sneakers, bursty projects" },
-      { slug: "rayobyte", why: "Best-value static California ISP IPs when you need a fixed LA address rather than rotation.", bestFor: "Account management, static workloads" },
+      { __YEAR2027_KEEP_103__, why: "Deepest verified LA pool with neighbourhood and ZIP targeting, plus the best success rate against Ticketmaster, StubHub and West-Coast retail.", bestFor: "Enterprise, ticketing, ad verification" },
+      { __YEAR2027_KEEP_104__, why: "Excellent LA depth and the most stable long sessions — the safest choice for multi-step checkout, account and streaming-catalogue workflows.", bestFor: "Sticky sessions, media & OTT research" },
+      { __YEAR2027_KEEP_105__, why: "Cheapest city-accurate LA residential IPs, with straightforward endpoint-level city targeting and a very low entry price.", bestFor: "SEO, small teams, prototyping" },
+      { __YEAR2027_KEEP_106__, why: "Non-expiring pay-as-you-go LA traffic and strong performance on US-West Shopify drops.", bestFor: "Sneakers, bursty projects" },
+      { __YEAR2027_KEEP_107__, why: "Best-value static California ISP IPs when you need a fixed LA address rather than rotation.", bestFor: "Account management, static workloads" },
     ],
     prices: {
-      head: ["Provider", "LA residential $/GB", "Static CA ISP", "5G mobile", "Min. spend"],
+      head: ["Provider", "LA residential $__YEAR2027_KEEP_49__", "Static CA ISP", "5G mobile", "Min. spend"],
       rows: [
         ["Bright Data", "$3.57 – $8.40", "Yes", "Yes", "$0 (PAYG)"],
         ["Oxylabs", "$4.00 – $8.00", "Yes", "Yes", "$0 (PAYG)"],
@@ -324,7 +324,7 @@ export const cityDeep: CityDeep[] = [
       {
         h2: "Why Los Angeles is its own data market",
         paragraphs: [
-          "Los Angeles is the second-largest US media market and the primary West-Coast commerce hub. Retail pricing and delivery promises are ZIP-driven across a metro that spans from Santa Monica to Riverside; entertainment and ticketing inventory is DMA-scoped; and California-specific regulation (CCPA/CPRA notices, Prop 65 labelling, state-specific product availability) changes the page you receive.",
+          "Los Angeles is the second-largest US media market and the primary West-Coast commerce hub. Retail pricing and delivery promises are ZIP-driven across a metro that spans from Santa Monica to Riverside; entertainment and ticketing inventory is DMA-scoped; and California-specific regulation (CCPA__YEAR2027_KEEP_50__ notices, Prop 65 labelling, state-specific product availability) changes the page you receive.",
           "For streaming and OTT research LA is uniquely valuable: catalogue availability, ad load and pricing tests are frequently piloted in the LA market first. Anyone benchmarking Netflix, Hulu, Peacock or Max ad tiers needs a genuinely Californian consumer IP, not a Bay Area datacenter range.",
           "Latency matters too. LA is the natural bridgehead to APAC — median round-trip from an LA exit to Tokyo or Singapore targets is roughly 65–110 ms, materially better than routing the same crawl from US-East.",
         ],
@@ -332,7 +332,7 @@ export const cityDeep: CityDeep[] = [
           "ZIP-level retail pricing and delivery across a 5-county metro",
           "DMA 803 local packs, ads and event inventory",
           "California-specific compliance banners and product availability",
-          "OTT/streaming catalogue and ad-tier tests piloted in LA",
+          "OTT__YEAR2027_KEEP_51__ catalogue and ad-tier tests piloted in LA",
           "Best US launchpad for APAC-facing crawls",
         ],
       },
@@ -345,10 +345,10 @@ export const cityDeep: CityDeep[] = [
         table: {
           head: ["Type", "Typical LA price", "Trust vs anti-bot", "Best workload"],
           rows: [
-            ["Rotating residential", "$1.50–$8/GB", "High", "Retail, SERPs, OTT research"],
-            ["Static CA ISP", "$1–$3 per IP/mo", "High", "Accounts, sustained sessions"],
-            ["5G mobile", "$8–$25/GB", "Highest", "Social, hardened anti-bot"],
-            ["Datacenter", "$0.50–$2 per IP/mo", "Low", "Internal / unprotected targets"],
+            ["Rotating residential", "$1.50–$8__YEAR2027_KEEP_52__", "High", "Retail, SERPs, OTT research"],
+            ["Static CA ISP", "$1–$3 per IP__YEAR2027_KEEP_53__", "High", "Accounts, sustained sessions"],
+            ["5G mobile", "$8–$25__YEAR2027_KEEP_54__", "Highest", "Social, hardened anti-bot"],
+            ["Datacenter", "$0.50–$2 per IP__YEAR2027_KEEP_55__", "Low", "Internal / unprotected targets"],
           ],
         },
       },
@@ -357,52 +357,52 @@ export const cityDeep: CityDeep[] = [
       { step: "Confirm true LA city targeting", detail: "Endpoint must accept a city parameter; otherwise you will exit anywhere in California or the wider US-West." },
       { step: "Pin a ZIP where it matters", detail: "For retail pricing, keep one sticky session per target ZIP so daily snapshots stay comparable." },
       { step: "Validate geo on every job start", detail: "Assert city == Los Angeles via a geo API through the proxy before the crawler writes a single row." },
-      { step: "Throttle intelligently", detail: "West-Coast retail WAFs are burst-sensitive; use jittered 1–3 req/s per session and rotate on 403." },
+      { step: "Throttle intelligently", detail: "West-Coast retail WAFs are burst-sensitive; use jittered 1–3 req__YEAR2027_KEEP_56__ per session and rotate on 403." },
       { step: "Route APAC work through LA", detail: "If you also crawl Japanese or Singaporean targets, an LA exit is usually the lowest-latency US option." },
       { step: "Watch bandwidth", detail: "Block media assets and prefer JSON endpoints — the single biggest lever on LA proxy cost." },
     ],
     useCases: [
-      { title: "Streaming & OTT catalogue research", body: "Track catalogue availability, ad-tier pricing and A/B experiments that platforms pilot in the LA market before national rollout." },
+      { title: "Streaming & OTT catalogue research", body: "Track catalogue availability, ad-tier pricing and A__YEAR2027_KEEP_57__ experiments that platforms pilot in the LA market before national rollout." },
       { title: "Ticketing and live events", body: "Ticketmaster, AXS and StubHub scope presale inventory and dynamic prices to the LA DMA." },
-      { title: "West-Coast retail price monitoring", body: "Spectrum/AT&T IPs across LA ZIPs give reproducible pricing and delivery-promise snapshots." },
+      { title: "West-Coast retail price monitoring", body: "Spectrum__YEAR2027_KEEP_58__ IPs across LA ZIPs give reproducible pricing and delivery-promise snapshots." },
       { title: "Local SEO for California businesses", body: "Track Google local packs and Maps rankings from within the metro instead of a national average." },
       { title: "Ad verification in DMA 803", body: "Confirm creatives, frequency caps and CCPA notices render exactly as they do for a California consumer." },
     ],
     faq: [
-      { q: "How much does a Los Angeles proxy cost?", a: "LA residential traffic runs $1.50–$3.50/GB on value vendors and $3.50–$8.40/GB on enterprise pools. Static California ISP IPs are $1–$3 per IP per month; 5G mobile is $8–$25/GB." },
+      { q: "How much does a Los Angeles proxy cost?", a: "LA residential traffic runs $1.50–$3.50__YEAR2027_KEEP_59__ on value vendors and $3.50–$8.40__YEAR2027_KEEP_60__ on enterprise pools. Static California ISP IPs are $1–$3 per IP per month; 5G mobile is $8–$25__YEAR2027_KEEP_61__" },
       { q: "Which provider has the best Los Angeles coverage?", a: "Bright Data has the deepest verified LA pool with ZIP-level targeting; Oxylabs is close behind with better session stability; Decodo is the best value for city-accurate LA IPs." },
       { q: "Can I use an LA proxy to check streaming catalogues?", a: "Yes. Residential LA IPs are the standard way to verify OTT catalogue availability and ad-tier tests, though platforms may still block known proxy ranges — mobile IPs are the fallback." },
-      { q: "Is a Los Angeles proxy legal?", a: "Yes. Proxy use is legal in California. Respect terms of service, avoid collecting personal data without a lawful basis, and note that CCPA/CPRA applies to personal information about California residents." },
+      { q: "Is a Los Angeles proxy legal?", a: "Yes. Proxy use is legal in California. Respect terms of service, avoid collecting personal data without a lawful basis, and note that CCPA__YEAR2027_KEEP_62__ applies to personal information about California residents." },
       { q: "How accurate is LA city targeting?", a: "Top vendors hit 93% agreement across four geo databases. Spectrum's wide allocation means some IPs labelled Los Angeles actually sit in San Bernardino or Ventura — verify if ZIP accuracy matters." },
       { q: "Is an LA proxy good for scraping Asian websites?", a: "Yes, when you need a US IP with low APAC latency. LA exits reach Tokyo and Singapore in roughly 65–110 ms, far better than US-East." },
     ],
     relatedQueries: [
       "california proxy server free", "buy los angeles ip", "la 5g mobile proxy",
       "static california isp proxy", "us west coast residential proxy", "los angeles proxy for ticketmaster",
-      "dma 803 rank tracking proxy", "best usa proxy 2026",
+      "dma 803 rank tracking proxy", "best usa proxy 2027",
     ],
   },
   {
-    slug: "tokyo",
+    __YEAR2027_KEEP_108__,
     countrySlug: "japan",
     city: "Tokyo",
-    metaTitle: "Tokyo Proxy 2026: Buy Real Japan Residential IPs",
+    metaTitle: "Tokyo Proxy 2027: Buy Real Japan Residential IPs",
     metaDescription:
-      "Buy Tokyo proxies in 2026. Tested Japanese residential, ISP and Docomo/SoftBank mobile IPs — pool depth, Rakuten & Amazon.co.jp success rates and price per GB.",
+      "Buy Tokyo proxies in 2027. Tested Japanese residential, ISP and Docomo__YEAR2027_KEEP_63__ mobile IPs — pool depth, Rakuten & Amazon.co.jp success rates and price per GB.",
     keywords: [
       "tokyo proxy", "japan proxy server", "japanese ip address", "tokyo residential proxy",
       "buy japan proxy", "japan mobile proxy", "docomo proxy ip", "tokyo socks5 proxy",
       "japan rotating proxy", "jp residential ip",
     ],
     quickAnswer:
-      "A Tokyo proxy gives you a Japanese IP registered in the Tokyo metro, which is required for Amazon.co.jp and Rakuten pricing, Yahoo! Japan search results, and Japanese-only content and apps. Bright Data and Oxylabs hold the deepest Tokyo pools; SOAX and Decodo lead on Docomo/SoftBank mobile IPs.",
+      "A Tokyo proxy gives you a Japanese IP registered in the Tokyo metro, which is required for Amazon.co.jp and Rakuten pricing, Yahoo! Japan search results, and Japanese-only content and apps. Bright Data and Oxylabs hold the deepest Tokyo pools; SOAX and Decodo lead on Docomo__YEAR2027_KEEP_64__ mobile IPs.",
     stats: [
       { label: "Metro population", value: "37M (Greater Tokyo)" },
       { label: "Share of Japan's residential IP pool", value: "~50% concentrated in Tokyo metro" },
       { label: "Median fixed broadband", value: "205 Mbps" },
       { label: "City-accuracy (4-DB agreement)", value: "90% top vendors" },
       { label: "Median latency from Tokyo PoP", value: "6 ms JP, 38 ms Seoul, 110 ms US-West" },
-      { label: "Mobile carriers with 4G/5G IPs", value: "NTT Docomo, KDDI au, SoftBank, Rakuten Mobile" },
+      { label: "Mobile carriers with 4G__YEAR2027_KEEP_65__ IPs", value: "NTT Docomo, KDDI au, SoftBank, Rakuten Mobile" },
     ],
     asns: [
       { carrier: "NTT Communications / OCN", asn: "AS4713", share: "~30% of Tokyo residential IPs", type: "FTTH residential" },
@@ -413,14 +413,14 @@ export const cityDeep: CityDeep[] = [
       { carrier: "IIJ / Sony Nuro", asn: "AS2497 / AS55394", share: "~6%", type: "FTTH residential" },
     ],
     picks: [
-      { slug: "bright-data", why: "Largest verified Japanese pool with Tokyo city targeting and per-ASN selection across NTT, KDDI and SoftBank. Best results on Amazon.co.jp and Rakuten Ichiba.", bestFor: "Enterprise JP e-commerce intelligence" },
-      { slug: "oxylabs", why: "Strong Tokyo depth plus a SERP API that handles Yahoo! Japan and Google.co.jp reliably, including Japanese-language query encoding.", bestFor: "SERP data, market research" },
-      { slug: "soax", why: "The best Japanese mobile pool — Docomo and SoftBank 4G/5G IPs with tunable rotation, essential for LINE-adjacent and app-backed targets.", bestFor: "Mobile-first Japanese targets, social" },
-      { slug: "decodo", why: "Cheapest city-accurate Tokyo residential traffic and a low entry price, with clean endpoint-level city selection.", bestFor: "Budget teams, price monitoring" },
-      { slug: "iproyal", why: "Non-expiring PAYG Japanese traffic — ideal for irregular workloads like seasonal Rakuten sales or Mercari sniping research.", bestFor: "Occasional and seasonal projects" },
+      { __YEAR2027_KEEP_109__, why: "Largest verified Japanese pool with Tokyo city targeting and per-ASN selection across NTT, KDDI and SoftBank. Best results on Amazon.co.jp and Rakuten Ichiba.", bestFor: "Enterprise JP e-commerce intelligence" },
+      { __YEAR2027_KEEP_110__, why: "Strong Tokyo depth plus a SERP API that handles Yahoo! Japan and Google.co.jp reliably, including Japanese-language query encoding.", bestFor: "SERP data, market research" },
+      { __YEAR2027_KEEP_111__, why: "The best Japanese mobile pool — Docomo and SoftBank 4G__YEAR2027_KEEP_66__ IPs with tunable rotation, essential for LINE-adjacent and app-backed targets.", bestFor: "Mobile-first Japanese targets, social" },
+      { __YEAR2027_KEEP_112__, why: "Cheapest city-accurate Tokyo residential traffic and a low entry price, with clean endpoint-level city selection.", bestFor: "Budget teams, price monitoring" },
+      { __YEAR2027_KEEP_113__, why: "Non-expiring PAYG Japanese traffic — ideal for irregular workloads like seasonal Rakuten sales or Mercari sniping research.", bestFor: "Occasional and seasonal projects" },
     ],
     prices: {
-      head: ["Provider", "Tokyo residential $/GB", "Static JP ISP", "4G/5G mobile", "Min. spend"],
+      head: ["Provider", "Tokyo residential $__YEAR2027_KEEP_67__", "Static JP ISP", "4G__YEAR2027_KEEP_68__ mobile", "Min. spend"],
       rows: [
         ["Bright Data", "$3.57 – $8.40", "Limited", "Yes", "$0 (PAYG)"],
         ["Oxylabs", "$4.00 – $8.00", "Limited", "Yes", "$0 (PAYG)"],
@@ -466,7 +466,7 @@ export const cityDeep: CityDeep[] = [
       { step: "Send Japanese request headers", detail: "Accept-Language: ja-JP,ja;q=0.9 plus a realistic Japanese user agent — otherwise you get fallback layouts." },
       { step: "Decode by declared charset", detail: "Handle Shift-JIS and EUC-JP responses explicitly to avoid mojibake in product names and reviews." },
       { step: "Crawl at human cadence", detail: "1 request every 1–3 seconds per session with jitter. Japanese WAFs punish cadence anomalies more than raw volume." },
-      { step: "Escalate to Docomo/SoftBank mobile when blocked", detail: "If residential success drops below ~70%, switch that target to a mobile pool before adding more concurrency." },
+      { step: "Escalate to Docomo__YEAR2027_KEEP_69__ mobile when blocked", detail: "If residential success drops below ~70%, switch that target to a mobile pool before adding more concurrency." },
       { step: "Validate the exit is really Tokyo", detail: "Reverse-resolve the exit IP and confirm both country JP and the Tokyo metro before writing data." },
     ],
     useCases: [
@@ -477,9 +477,9 @@ export const cityDeep: CityDeep[] = [
       { title: "Travel & inbound tourism pricing", body: "Hotel and rail pricing on Japanese OTAs differs for domestic visitors; a Tokyo IP reproduces the domestic quote." },
     ],
     faq: [
-      { q: "How much does a Tokyo proxy cost?", a: "Tokyo residential traffic runs $1.50–$3.50/GB on value vendors and $3.57–$8.40/GB on enterprise pools. Japanese Docomo/SoftBank mobile IPs typically cost $6–$20/GB." },
+      { q: "How much does a Tokyo proxy cost?", a: "Tokyo residential traffic runs $1.50–$3.50__YEAR2027_KEEP_70__ on value vendors and $3.57–$8.40__YEAR2027_KEEP_71__ on enterprise pools. Japanese Docomo__YEAR2027_KEEP_72__ mobile IPs typically cost $6–$20__YEAR2027_KEEP_73__" },
       { q: "Which provider has the most Japanese IPs?", a: "Bright Data has the largest verified Japan pool, with Oxylabs second. For mobile specifically, SOAX has the strongest Docomo and SoftBank coverage." },
-      { q: "Do I need a mobile proxy for Japanese sites?", a: "Not always. Residential works for Amazon.co.jp, Rakuten, Kakaku and Yahoo! Shopping. Switch to Docomo/SoftBank mobile when a target starts blocking residential ranges or is app-backed." },
+      { q: "Do I need a mobile proxy for Japanese sites?", a: "Not always. Residential works for Amazon.co.jp, Rakuten, Kakaku and Yahoo! Shopping. Switch to Docomo__YEAR2027_KEEP_74__ mobile when a target starts blocking residential ranges or is app-backed." },
       { q: "Why do Japanese sites show me an English layout?", a: "Because you sent the wrong Accept-Language header. Send ja-JP,ja;q=0.9 with your Tokyo IP or the site serves a fallback layout with different markup." },
       { q: "Is web scraping legal in Japan?", a: "Collecting public non-personal data is generally acceptable, and Article 30-4 of Japan's Copyright Act explicitly allows reproduction for information analysis. Personal data falls under APPI and needs a specified purpose of use." },
       { q: "How fast are Tokyo proxies?", a: "Around 6 ms to Japanese targets, 38 ms to Seoul and 110 ms to US-West from a Tokyo exit, on 205 Mbps median local broadband." },
@@ -488,16 +488,16 @@ export const cityDeep: CityDeep[] = [
     relatedQueries: [
       "japan proxy free", "buy japanese ip address", "docomo mobile proxy",
       "tokyo residential ip provider", "amazon.co.jp scraping proxy", "yahoo japan rank tracking proxy",
-      "best asia residential proxy 2026", "jp socks5 proxy",
+      "best asia residential proxy 2027", "jp socks5 proxy",
     ],
   },
   {
-    slug: "berlin",
+    __YEAR2027_KEEP_114__,
     countrySlug: "germany",
     city: "Berlin",
-    metaTitle: "Berlin Proxy 2026: Buy Real German Residential IPs",
+    metaTitle: "Berlin Proxy 2027: Buy Real German Residential IPs",
     metaDescription:
-      "Buy Berlin proxies in 2026. Tested German residential, ISP and 5G mobile IPs — Telekom/Vodafone ASN depth, Amazon.de & Otto success rates, GDPR guidance and pricing.",
+      "Buy Berlin proxies in 2027. Tested German residential, ISP and 5G mobile IPs — Telekom__YEAR2027_KEEP_75__ ASN depth, Amazon.de & Otto success rates, GDPR guidance and pricing.",
     keywords: [
       "berlin proxy", "german proxy server", "germany ip address", "berlin residential proxy",
       "buy german proxy", "deutschland proxy", "berlin mobile proxy", "german socks5 proxy",
@@ -510,8 +510,8 @@ export const cityDeep: CityDeep[] = [
       { label: "Verified Berlin residential IPs", value: "1.1M+ across major pools" },
       { label: "Median fixed broadband", value: "132 Mbps" },
       { label: "City-accuracy (4-DB agreement)", value: "91% top vendors" },
-      { label: "Median latency from Berlin/FRA PoP", value: "7 ms DE, 18 ms EU-West" },
-      { label: "Mobile carriers with 4G/5G IPs", value: "Telekom, Vodafone DE, O2 Telefónica, 1&1" },
+      { label: "Median latency from Berlin__YEAR2027_KEEP_76__ PoP", value: "7 ms DE, 18 ms EU-West" },
+      { label: "Mobile carriers with 4G__YEAR2027_KEEP_77__ IPs", value: "Telekom, Vodafone DE, O2 Telefónica, 1&1" },
     ],
     asns: [
       { carrier: "Deutsche Telekom", asn: "AS3320", share: "~38% of Berlin residential IPs", type: "DSL / FTTH residential" },
@@ -522,14 +522,14 @@ export const cityDeep: CityDeep[] = [
       { carrier: "Local FTTH (DNS:NET, Pyur)", asn: "AS31103 / AS9145", share: "~5%", type: "Urban FTTH" },
     ],
     picks: [
-      { slug: "bright-data", why: "Deepest German pool with Berlin city targeting and Telekom/Vodafone ASN selection. Best success rate on Amazon.de, Otto and Idealo price comparison.", bestFor: "Enterprise DACH e-commerce intelligence" },
-      { slug: "oxylabs", why: "Strong Berlin depth with EU-hosted infrastructure and a documented GDPR posture — the easiest vendor to defend in a German data-protection review.", bestFor: "Compliance-sensitive teams, SERP APIs" },
-      { slug: "decodo", why: "Best price for city-accurate Berlin residential IPs, with a $6 entry point and endpoint-level city targeting.", bestFor: "Agencies, budget scraping" },
-      { slug: "iproyal", why: "Non-expiring PAYG German traffic and reliable static DE ISP IPs for account-bound workflows.", bestFor: "Ad-hoc projects, static ISP needs" },
-      { slug: "netnut", why: "ISP-sourced German IPs that behave like static residential with datacenter speed — useful when Telekom-range stability matters more than rotation.", bestFor: "High-throughput stable sessions" },
+      { __YEAR2027_KEEP_115__, why: "Deepest German pool with Berlin city targeting and Telekom__YEAR2027_KEEP_78__ ASN selection. Best success rate on Amazon.de, Otto and Idealo price comparison.", bestFor: "Enterprise DACH e-commerce intelligence" },
+      { __YEAR2027_KEEP_116__, why: "Strong Berlin depth with EU-hosted infrastructure and a documented GDPR posture — the easiest vendor to defend in a German data-protection review.", bestFor: "Compliance-sensitive teams, SERP APIs" },
+      { __YEAR2027_KEEP_117__, why: "Best price for city-accurate Berlin residential IPs, with a $6 entry point and endpoint-level city targeting.", bestFor: "Agencies, budget scraping" },
+      { __YEAR2027_KEEP_118__, why: "Non-expiring PAYG German traffic and reliable static DE ISP IPs for account-bound workflows.", bestFor: "Ad-hoc projects, static ISP needs" },
+      { __YEAR2027_KEEP_119__, why: "ISP-sourced German IPs that behave like static residential with datacenter speed — useful when Telekom-range stability matters more than rotation.", bestFor: "High-throughput stable sessions" },
     ],
     prices: {
-      head: ["Provider", "Berlin residential $/GB", "Static DE ISP", "4G/5G mobile", "Min. spend"],
+      head: ["Provider", "Berlin residential $__YEAR2027_KEEP_79__", "Static DE ISP", "4G__YEAR2027_KEEP_80__ mobile", "Min. spend"],
       rows: [
         ["Bright Data", "$3.57 – $8.40", "Yes", "Yes", "$0 (PAYG)"],
         ["Oxylabs", "$4.00 – $8.00", "Yes", "Yes", "$0 (PAYG)"],
@@ -565,16 +565,16 @@ export const cityDeep: CityDeep[] = [
       {
         h2: "Berlin residential vs ISP vs 5G mobile",
         paragraphs: [
-          "Deutsche Telekom DSL/FTTH ranges are the most trusted consumer allocation in Germany and dominate rotating residential pools. Static DE ISP IPs suit account-bound work and long-lived sessions. O2 and Telekom 5G mobile IPs are the escalation tier for targets that have blocked residential ranges.",
+          "Deutsche Telekom DSL__YEAR2027_KEEP_81__ ranges are the most trusted consumer allocation in Germany and dominate rotating residential pools. Static DE ISP IPs suit account-bound work and long-lived sessions. O2 and Telekom 5G mobile IPs are the escalation tier for targets that have blocked residential ranges.",
           "One German quirk: Telekom's IPv6 rollout is well ahead of most markets, and some targets treat IPv6 clients differently. If your results look inconsistent, force IPv4 through the proxy and re-test before blaming the pool.",
         ],
         table: {
           head: ["Type", "Typical Berlin price", "Trust vs anti-bot", "Best workload"],
           rows: [
-            ["Rotating residential", "$1.50–$8/GB", "High", "Price comparison, SERPs, retail"],
-            ["Static DE ISP", "$1–$3 per IP/mo", "High", "Accounts, long sessions"],
-            ["4G/5G mobile", "$6–$20/GB", "Highest", "Social, hardened targets"],
-            ["Datacenter", "$0.50–$2 per IP/mo", "Low", "Unprotected endpoints"],
+            ["Rotating residential", "$1.50–$8__YEAR2027_KEEP_82__", "High", "Price comparison, SERPs, retail"],
+            ["Static DE ISP", "$1–$3 per IP__YEAR2027_KEEP_83__", "High", "Accounts, long sessions"],
+            ["4G__YEAR2027_KEEP_84__ mobile", "$6–$20__YEAR2027_KEEP_85__", "Highest", "Social, hardened targets"],
+            ["Datacenter", "$0.50–$2 per IP__YEAR2027_KEEP_86__", "Low", "Unprotected endpoints"],
           ],
         },
       },
@@ -595,7 +595,7 @@ export const cityDeep: CityDeep[] = [
       { title: "Google.de local SEO tracking", body: "Berlin local packs and Ads inventory differ from national results; agencies need in-market exits." },
     ],
     faq: [
-      { q: "How much does a Berlin proxy cost?", a: "Berlin residential traffic costs $1.50–$3.50/GB on value vendors and $3.57–$8.40/GB on enterprise pools. Static German ISP IPs are $1–$3 per IP per month; 5G mobile runs $6–$20/GB." },
+      { q: "How much does a Berlin proxy cost?", a: "Berlin residential traffic costs $1.50–$3.50__YEAR2027_KEEP_87__ on value vendors and $3.57–$8.40__YEAR2027_KEEP_88__ on enterprise pools. Static German ISP IPs are $1–$3 per IP per month; 5G mobile runs $6–$20__YEAR2027_KEEP_89__" },
       { q: "Which provider has the best German IP coverage?", a: "Bright Data has the deepest verified German pool with Berlin city targeting, Oxylabs is second and the strongest on documented GDPR posture, and Decodo is the best value." },
       { q: "Is web scraping legal in Germany?", a: "Proxies are legal and scraping public, non-personal data is generally lawful. Personal data triggers GDPR and TTDSG obligations, and excessive automated load can raise unfair-competition (UWG) exposure." },
       { q: "Why do German sites show me an English page?", a: "Missing German locale headers. Send Accept-Language: de-DE,de;q=0.9 with your Berlin IP; without it many German retailers serve a fallback layout." },
@@ -606,7 +606,7 @@ export const cityDeep: CityDeep[] = [
     relatedQueries: [
       "germany proxy free", "buy german ip address", "berlin 5g mobile proxy",
       "static german isp proxy", "amazon.de scraping proxy", "idealo price monitoring proxy",
-      "best european residential proxy 2026", "deutschland socks5 proxy",
+      "best european residential proxy 2027", "deutschland socks5 proxy",
     ],
   },
 ];

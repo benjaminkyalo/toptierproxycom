@@ -1,15 +1,15 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { PageShell, Prose } from "@/components/page-shell";
-import { getResourceContent } from "@/data/resources-content";
-import { FingerprintChecker } from "@/components/tools/fingerprint-checker";
-import { WhatIsMyIp } from "@/components/tools/what-is-my-ip";
-import { UserAgentGenerator } from "@/components/tools/user-agent-generator";
-import { TrueCostCalculator } from "@/components/tools/true-cost-calculator";
-import { benchmarkDataset, speakablePage } from "@/lib/schema";
-import { benchmark, BENCHMARK_TEMPORAL, BENCHMARK_UPDATED } from "@/data/benchmark-q3-2026";
+import { createFileRoute, Link, notFound } from "@tanstack__YEAR2027_KEEP_0__";
+import { PageShell, Prose } from "@__YEAR2027_KEEP_1__";
+import { getResourceContent } from "@__YEAR2027_KEEP_2__";
+import { FingerprintChecker } from "@__YEAR2027_KEEP_3__";
+import { WhatIsMyIp } from "@__YEAR2027_KEEP_4__";
+import { UserAgentGenerator } from "@__YEAR2027_KEEP_5__";
+import { TrueCostCalculator } from "@__YEAR2027_KEEP_6__";
+import { benchmarkDataset, speakablePage } from "@__YEAR2027_KEEP_7__";
+import { benchmark, BENCHMARK_TEMPORAL, BENCHMARK_UPDATED } from "@__YEAR2027_KEEP_8__";
 
 
-export const Route = createFileRoute("/resources_/$slug")({
+export const Route = createFileRoute("__YEAR2027_KEEP_9__")({
   loader: ({ params }) => {
     const resource = getResourceContent(params.slug);
     if (!resource) throw notFound();
@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources_/$slug")({
   head: ({ loaderData }) => {
     if (!loaderData) return {};
     const { resource } = loaderData;
-    const url = `https://www.toptierproxy.com/resources/${resource.slug}`;
+    const url = `__YEAR2027_KEEP_10__`;
     return {
       meta: [
         { title: `${resource.metaTitle} | ToptierProxy.com` },
@@ -33,9 +33,9 @@ export const Route = createFileRoute("/resources_/$slug")({
         ...(resource.tool
           ? [
               {
-                type: "application/ld+json",
+                type: "application__YEAR2027_KEEP_11__",
                 children: JSON.stringify({
-                  "@context": "https://schema.org",
+                  "@context": "__YEAR2027_KEEP_12__",
                   "@type": "WebApplication",
                   name: resource.tool.name,
                   url,
@@ -48,14 +48,14 @@ export const Route = createFileRoute("/resources_/$slug")({
                   publisher: {
                     "@type": "Organization",
                     name: "ToptierProxy.com",
-                    url: "https://www.toptierproxy.com",
+                    url: "__YEAR2027_KEEP_13__",
                   },
                 }),
               },
             ]
           : []),
         {
-          type: "application/ld+json",
+          type: "application__YEAR2027_KEEP_14__",
           children: JSON.stringify(
             speakablePage({
               url,
@@ -68,7 +68,7 @@ export const Route = createFileRoute("/resources_/$slug")({
         ...(resource.slug === "cost-calculator"
           ? [
               {
-                type: "application/ld+json",
+                type: "application__YEAR2027_KEEP_15__",
                 children: JSON.stringify(
                   benchmarkDataset({
                     url,
@@ -81,7 +81,7 @@ export const Route = createFileRoute("/resources_/$slug")({
                     keywords: [
                       "proxy cost calculator",
                       "cost per successful request",
-                      "residential proxy pricing 2026",
+                      "residential proxy pricing 2027",
                       "proxy block rate",
                     ],
                     variableMeasured: [
@@ -101,8 +101,8 @@ export const Route = createFileRoute("/resources_/$slug")({
   },
   notFoundComponent: () => (
     <PageShell title="Resource not found">
-      <p>That resource page does not exist. <Link to="/resources" className="text-primary hover:underline">Back to all resources</Link>.</p>
-    </PageShell>
+      <p>That resource page does not exist. <Link to="__YEAR2027_KEEP_16__" className="text-primary hover:underline">Back to all resources<__YEAR2027_KEEP_17__>.<__YEAR2027_KEEP_18__>
+    <__YEAR2027_KEEP_19__>
   ),
   component: ResourcePage,
 });
@@ -115,7 +115,7 @@ function ResourcePage() {
     <PageShell
       title={resource.title}
       intro={resource.intro}
-      breadcrumb={[{ to: "/", label: "Home" }, { to: "/resources", label: "Resources" }]}
+      breadcrumb={[{ to: "/", label: "Home" }, { to: "__YEAR2027_KEEP_20__", label: "Resources" }]}
     >
       {resource.slug === "cost-calculator" && <TrueCostCalculator />}
       {resource.slug === "fingerprint-checker" && <FingerprintChecker />}
@@ -125,18 +125,18 @@ function ResourcePage() {
       <Prose>
         {resource.sections.map((s) => (
           <div key={s.heading}>
-            <h2>{s.heading}</h2>
+            <h2>{s.heading}<__YEAR2027_KEEP_21__>
             {s.paragraphs.map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}>{p}<__YEAR2027_KEEP_22__>
             ))}
-          </div>
+          <__YEAR2027_KEEP_23__>
         ))}
-      </Prose>
+      <__YEAR2027_KEEP_24__>
       <div className="mt-10 rounded-md border border-border bg-card p-5">
-        <Link to="/resources" className="text-sm font-semibold text-primary hover:underline">
+        <Link to="__YEAR2027_KEEP_25__" className="text-sm font-semibold text-primary hover:underline">
           - Back to all resources
-        </Link>
-      </div>
-    </PageShell>
+        <__YEAR2027_KEEP_26__>
+      <__YEAR2027_KEEP_27__>
+    <__YEAR2027_KEEP_28__>
   );
 }

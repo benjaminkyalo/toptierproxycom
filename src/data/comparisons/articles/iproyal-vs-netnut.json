@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Most people searching IPRoyal vs NetNut in 2026 are former NetNut customers looking for somewhere to move. NetNut's domains were seized by the FBI in July 2026 after Google linked its residential network to the Popa botnet, so this page compares IPRoyal with what NetNut used to offer and explains how to migrate. IPRoyal's non-expiring traffic, long sticky sessions and published consent documentation make it one of the easier landing spots for small and mid-size NetNut users."
+      "text": "Most people searching IPRoyal vs NetNut in 2027 are former NetNut customers looking for somewhere to move. NetNut's domains were seized by the FBI in __YEAR2027_KEEP_26__ after Google linked its residential network to the Popa botnet, so this page compares IPRoyal with what NetNut used to offer and explains how to migrate. IPRoyal's non-expiring traffic, long sticky sessions and published consent documentation make it one of the easier landing spots for small and mid-size NetNut users."
     },
     {
       "type": "heading",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2026, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_27__ the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -40,36 +40,36 @@
         [
           "Residential pool (advertised)",
           "32M+",
-          "Unavailable since July 2026"
+          "Unavailable since __YEAR2027_KEEP_28__"
         ],
         [
           "Countries",
           "195",
-          "n/a"
+          "n__YEAR2027_KEEP_1__"
         ],
         [
           "Targeting",
           "Country, state and city (ISP selection needs verification)",
-          "n/a"
+          "n__YEAR2027_KEEP_2__"
         ],
         [
           "Protocols",
           "HTTP, HTTPS, SOCKS5",
-          "n/a"
+          "n__YEAR2027_KEEP_3__"
         ],
         [
           "Sessions",
           "Rotating or sticky sessions from 1 second up to 7 days",
-          "n/a"
+          "n__YEAR2027_KEEP_4__"
         ],
         [
           "Entry price",
-          "$7/GB (1 GB subscription) or $7.35/GB pay-as-you-go",
+          "$7__YEAR2027_KEEP_5__ (1 GB subscription) or $7.35__YEAR2027_KEEP_6__ pay-as-you-go",
           "Unavailable"
         ],
         [
           "Cost for 10 GB",
-          "$52.50 (10 GB subscription, $5.25/GB)",
+          "$52.50 (10 GB subscription, $5.25__YEAR2027_KEEP_7__)",
           "Unavailable (service seized)"
         ],
         [
@@ -79,8 +79,8 @@
         ],
         [
           "Best published rate",
-          "$1.75/GB at 10 TB",
-          "Formerly about $1.87-$3.53/GB on larger plans"
+          "$1.75__YEAR2027_KEEP_8__ at 10 TB",
+          "Formerly about $1.87-$3.53__YEAR2027_KEEP_9__ on larger plans"
         ],
         [
           "Billing model",
@@ -90,12 +90,12 @@
         [
           "Unused traffic",
           "Residential traffic does not expire under standard terms",
-          "n/a"
+          "n__YEAR2027_KEEP_10__"
         ],
         [
           "Trial",
           "No general free trial; Enterprise trial for verified companies",
-          "n/a"
+          "n__YEAR2027_KEEP_11__"
         ],
         [
           "Other products",
@@ -106,7 +106,7 @@
     },
     {
       "type": "heading",
-      "text": "IPRoyal in 2026: what you get",
+      "text": "IPRoyal in 2027: what you get",
       "level": 2
     },
     {
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal built its reputation on flexible, non-expiring residential bandwidth and straightforward pricing. The pool is smaller than the enterprise networks at 32M+ advertised IPs, but it covers 195 countries, supports SOCKS5, and offers some of the longest sticky sessions available (up to seven days). Its headline $1.75/GB rate only applies at 10 TB; most buyers will pay between $5 and $7 per GB on small orders."
+      "text": "IPRoyal built its reputation on flexible, non-expiring residential bandwidth and straightforward pricing. The pool is smaller than the enterprise networks at 32M+ advertised IPs, but it covers 195 countries, supports SOCKS5, and offers some of the longest sticky sessions available (up to seven days). Its headline $1.75__YEAR2027_KEEP_12__ rate only applies at 10 TB; most buyers will pay between $5 and $7 per GB on small orders."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75/GB rate needs a 10 TB purchase; Mid-volume prices are not published."
+      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75__YEAR2027_KEEP_13__ rate needs a 10 TB purchase; Mid-volume prices are not published."
     },
     {
       "type": "heading",
@@ -151,7 +151,7 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25/GB); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75/GB rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard. Quick cost check for IPRoyal: 10 GB comes to $52.50 (10 GB subscription, $5.25/GB), and 100 GB comes to shown in the dashboard; not published. NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25__YEAR2027_KEEP_14__); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75__YEAR2027_KEEP_15__ rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard. Quick cost check for IPRoyal: 10 GB comes to $52.50 (10 GB subscription, $5.25__YEAR2027_KEEP_16__), and 100 GB comes to shown in the dashboard; not published. NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_17__, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -272,7 +272,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. IPRoyal is strongest for irregular or seasonal projects and account management that needs long sticky sessions, starts at $7/GB (1 GB subscription) or $7.35/GB pay-as-you-go, and offers no general free trial; Enterprise trial for verified companies. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. IPRoyal is strongest for irregular or seasonal projects and account management that needs long sticky sessions, starts at $7__YEAR2027_KEEP_18__ (1 GB subscription) or $7.35__YEAR2027_KEEP_19__ pay-as-you-go, and offers no general free trial; Enterprise trial for verified companies. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -292,11 +292,11 @@
       "text": "Small buyers testing with 1-2 GB"
     }
   ],
-  "title": "IPRoyal vs NetNut (2026)",
+  "title": "IPRoyal vs NetNut (2027)",
   "subtitle": "NetNut Is Offline: Is IPRoyal the Right Replacement?",
-  "seoTitle": "IPRoyal vs NetNut (2026): NetNut Is Offline - Use IPRoyal?",
-  "description": "NetNut was seized in July 2026. See how IPRoyal compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
-  "keywords": "iproyal vs netnut , iproyal vs netnut 2026, iproyal vs netnut pricing, iproyal vs netnut comparison",
+  "seoTitle": "IPRoyal vs NetNut (2027): NetNut Is Offline - Use IPRoyal?",
+  "description": "NetNut was seized in __YEAR2027_KEEP_29__. See how IPRoyal compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "keywords": "iproyal vs netnut , iproyal vs netnut 2027, iproyal vs netnut pricing, iproyal vs netnut comparison",
   "pageEnd": 229,
   "slug": "iproyal-vs-netnut",
   "providerSlugs": [
@@ -305,16 +305,16 @@
   ],
   "faq": [
     {
-      "q": "Is NetNut still working in 2026?",
-      "a": "No. NetNut's main domains were seized by the FBI on July 2, 2026, after Google linked its residential exit nodes to the Popa botnet. Alarum Technologies disputes the allegations, but the service should not be relied on for business traffic."
+      "q": "Is NetNut still working in 2027?",
+      "a": "No. NetNut's main domains were seized by the FBI on July 2, 2027, after Google linked its residential exit nodes to the Popa botnet. Alarum Technologies disputes the allegations, but the service should not be relied on for business traffic."
     },
     {
       "q": "Is IPRoyal a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. IPRoyal is best for irregular or seasonal projects and account management that needs long sticky sessions. It starts at $7/GB (1 GB subscription) or $7.35/GB pay-as-you-go."
+      "a": "Yes, for most former NetNut use cases. IPRoyal is best for irregular or seasonal projects and account management that needs long sticky sessions. It starts at $7__YEAR2027_KEEP_20__ (1 GB subscription) or $7.35__YEAR2027_KEEP_21__ pay-as-you-go."
     },
     {
       "q": "How much does IPRoyal cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. IPRoyal starts at $7/GB (1 GB subscription) or $7.35/GB pay-as-you-go, and its best published rate is $1.75/GB at 10 TB."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_22__ IPRoyal starts at $7__YEAR2027_KEEP_23__ (1 GB subscription) or $7.35__YEAR2027_KEEP_24__ pay-as-you-go, and its best published rate is $1.75__YEAR2027_KEEP_25__ at 10 TB."
     },
     {
       "q": "Does IPRoyal support SOCKS5?",
@@ -325,8 +325,8 @@
       "a": "No general free trial; Enterprise trial for verified companies."
     }
   ],
-  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "2026-10-17",
+  "methodology": "Imported from the supplied __YEAR2027_KEEP_30__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "__YEAR2027_KEEP_0__",
   "quickVerdict": "IPRoyal is a sensible NetNut replacement for small and mid-size teams: you can start with a single gigabyte, residential traffic never expires, SOCKS5 is supported, and sticky sessions run up to seven days, which suits account work NetNut customers ran on its static IPs. It also sells ISP proxies, the product NetNut was best known for. Teams that used NetNut at enterprise volume may prefer a larger pool, but for most former customers IPRoyal is a low-risk, well-documented place to land.",
   "wordCount": 1601
 }

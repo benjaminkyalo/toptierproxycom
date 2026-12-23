@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8/GB on PAYG plan cards; developer docs list $5.30/GB",
-          "$4/GB pay-as-you-go"
+          "$8__YEAR2027_KEEP_1__ on PAYG plan cards; developer docs list $5.30__YEAR2027_KEEP_2__",
+          "$4__YEAR2027_KEEP_3__ pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
-          "About $53 at the $5.30/GB docs rate ($80 at the $8 card rate)",
-          "$40 (PAYG at $4/GB)"
+          "About $53 at the $5.30__YEAR2027_KEEP_4__ docs rate ($80 at the $8 card rate)",
+          "$40 (PAYG at $4__YEAR2027_KEEP_5__)"
         ],
         [
           "Cost for 100 GB",
-          "About $530 at $5.30/GB",
-          "$360 (100 GB plan, $3.60/GB)"
+          "About $530 at $5.30__YEAR2027_KEEP_6__",
+          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_7__)"
         ],
         [
           "Best published rate",
-          "$5.30/GB (larger credit packages; annual billing saves 15%)",
-          "About $2.60/GB on 1 TB plans"
+          "$5.30__YEAR2027_KEEP_8__ (larger credit packages; annual billing saves 15%)",
+          "About $2.60__YEAR2027_KEEP_9__ on 1 TB plans"
         ],
         [
           "Billing model",
@@ -97,7 +97,7 @@
     },
     {
       "type": "heading",
-      "text": "Nimble in 2026: what you get",
+      "text": "Nimble in 2027: what you get",
       "level": 2
     },
     {
@@ -106,11 +106,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Strong managed APIs and an AI-driven browser; Unlimited concurrency on proxies; Credits shared across all Nimble products; Free 5,000-page API trial. Weak spots: No published pool size; HTTP/HTTPS only, no SOCKS5 on proxies; High per-GB price for raw residential traffic."
+      "text": "Strengths: Strong managed APIs and an AI-driven browser; Unlimited concurrency on proxies; Credits shared across all Nimble products; Free 5,000-page API trial. Weak spots: No published pool size; HTTP__YEAR2027_KEEP_10__ only, no SOCKS5 on proxies; High per-GB price for raw residential traffic."
     },
     {
       "type": "heading",
-      "text": "Infatica in 2026: what you get",
+      "text": "Infatica in 2027: what you get",
       "level": 2
     },
     {
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Nimble's plan cards list residential proxy traffic at $8/GB pay-as-you-go, falling through credit packages ($150 and $600 entry packages) toward $5.30/GB; its current developer documentation lists $5.30/GB for residential traffic without a commitment. Annual billing saves 15%. Its scraping APIs bill $0.90 to $1.45 per 1,000 URLs depending on rendering."
+      "text": "Nimble's plan cards list residential proxy traffic at $8__YEAR2027_KEEP_11__ pay-as-you-go, falling through credit packages ($150 and $600 entry packages) toward $5.30__YEAR2027_KEEP_12__ its current developer documentation lists $5.30__YEAR2027_KEEP_13__ for residential traffic without a commitment. Annual billing saves 15%. Its scraping APIs bill $0.90 to $1.45 per 1,000 URLs depending on rendering."
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
+      "text": "Infatica charges $4__YEAR2027_KEEP_14__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_15__ at 25 GB, $3.60__YEAR2027_KEEP_16__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_17__ at 500 GB and $2.60__YEAR2027_KEEP_18__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_19__"
     },
     {
       "type": "paragraph",
@@ -263,11 +263,11 @@
       "text": "Teams wanting IPv6 residential IPs"
     }
   ],
-  "title": "Nimble vs Infatica (2026)",
+  "title": "Nimble vs Infatica (2027)",
   "subtitle": "Managed Data Platform vs Ethical Proxy Network",
-  "seoTitle": "Nimble vs Infatica (2026): Pricing, Pool Size & Verdict",
-  "description": "Nimble vs Infatica (2026): prices at 10 GB and 100 GB, pool size, targeting, trials and which to pick for scraping, SERP and multi-account work.",
-  "keywords": "nimble vs infatica , nimble vs infatica 2026, nimble vs infatica pricing, nimble vs infatica comparison",
+  "seoTitle": "Nimble vs Infatica (2027): Pricing, Pool Size & Verdict",
+  "description": "Nimble vs Infatica (2027): prices at 10 GB and 100 GB, pool size, targeting, trials and which to pick for scraping, SERP and multi-account work.",
+  "keywords": "nimble vs infatica , nimble vs infatica 2027, nimble vs infatica pricing, nimble vs infatica comparison",
   "pageEnd": 85,
   "slug": "nimbleway-vs-infatica",
   "providerSlugs": [
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is Nimble or Infatica cheaper?",
-      "a": "For small volumes Infatica is cheaper: about $40 for 10 GB against $53. At scale, Nimble's best published rate is $5.30/GB (larger credit packages; annual billing saves 15%) and Infatica's is About $2.60/GB on 1 TB plans. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Infatica is cheaper: about $40 for 10 GB against $53. At scale, Nimble's best published rate is $5.30__YEAR2027_KEEP_20__ (larger credit packages; annual billing saves 15%) and Infatica's is About $2.60__YEAR2027_KEEP_21__ on 1 TB plans. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Nimble or Infatica?",
@@ -296,8 +296,8 @@
       "a": "Infatica is usually the easier starting point because of its entry pricing and self-service setup. Nimble is best for teams that want structured data rather than raw IPs; Infatica is best for compliance-conscious buyers."
     }
   ],
-  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "2026-10-17",
+  "methodology": "Imported from the supplied __YEAR2027_KEEP_22__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "__YEAR2027_KEEP_0__",
   "quickVerdict": "Infatica is the better choice for buying residential proxies: it is cheaper ($40 for 10 GB against about $53 at Nimble's docs rate), publishes its pool size, supports SOCKS5 and includes ZIP targeting on every plan, with a $4 seven-day trial. Nimble is the better choice only if you want managed extraction, such as an AI browser and structured SERP or e-commerce data, rather than IPs. Compliance-focused buyers will find Infatica's sourcing documentation more detailed.",
   "wordCount": 1691
 }
