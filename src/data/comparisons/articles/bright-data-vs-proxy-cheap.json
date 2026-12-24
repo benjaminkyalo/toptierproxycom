@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data and Proxy-Cheap sit at opposite ends of the residential proxy market. Bright Data is the premium enterprise platform with a 150M+ pool, ZIP and carrier targeting and managed unblocking products. Proxy-Cheap is a budget shop currently advertising rotating residential traffic at $0.78__YEAR2027_KEEP_1__ with no plan. The price gap at small volumes is roughly tenfold, so this comparison is about which workloads need Bright Data's capabilities and which are better served by cheap bandwidth."
+      "text": "Bright Data and Proxy-Cheap sit at opposite ends of the residential proxy market. Bright Data is the premium enterprise platform with a 150M+ pool, ZIP and carrier targeting and managed unblocking products. Proxy-Cheap is a budget shop currently advertising rotating residential traffic at $0.78/GB with no plan. The price gap at small volumes is roughly tenfold, so this comparison is about which workloads need Bright Data's capabilities and which are better served by cheap bandwidth."
     },
     {
       "type": "heading",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$0.78__YEAR2027_KEEP_3__ promotional price (list $2.60__YEAR2027_KEEP_4__)"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -65,13 +65,13 @@
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_5__)",
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
           "$78 at the promo rate ($260 at list)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_6__ on its largest public monthly plan",
-          "$0.78__YEAR2027_KEEP_7__ while the promotion runs"
+          "$2.50/GB on its largest public monthly plan",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -91,7 +91,7 @@
         [
           "Other products",
           "Datacenter, ISP, mobile, Web Unlocker, SERP API, Scraping Browser, datasets",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_8__, static and rotating mobile"
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_9__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_10__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_11__) and fall to around $2.50__YEAR2027_KEEP_12__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_13__ (a promotional price against a $2.60__YEAR2027_KEEP_14__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_15__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Bright Data or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_16__ on its largest public monthly plan and Proxy-Cheap's is $0.78__YEAR2027_KEEP_17__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or Proxy-Cheap?",
@@ -292,8 +292,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_18__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Proxy-Cheap is the better choice for low-cost work on easier targets: about $7.80 for 10 GB at its promotional rate against $80 at Bright Data's list price, with no subscription and SOCKS5 with UDP. Bright Data is the better choice for hardened targets, precise geo work and enterprise pipelines, where its pool depth, ZIP, ASN and carrier targeting, Web Unlocker and compliance processes prevent costly failures. Many teams route easy pages through a budget network and reserve Bright Data for the hard ones.",
   "wordCount": 1828
 }

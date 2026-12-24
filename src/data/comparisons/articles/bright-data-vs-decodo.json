@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Decodo is the better choice for most teams: $35 for 10 GB against $80 at Bright Data's list price, $275 for 100 GB against $499 for Bright Data's smallest monthly plan, and independent benchmarks close to the enterprise leaders. Bright Data is the better choice for the hardest targets and largest pipelines, where Web Unlocker, the Scraping Browser, carrier targeting and mature compliance processes save real engineering time, and its monthly rates fall to $2.50__YEAR2027_KEEP_1__ Check Bright Data's promotions, which often halve its PAYG price."
+      "text": "Decodo is the better choice for most teams: $35 for 10 GB against $80 at Bright Data's list price, $275 for 100 GB against $499 for Bright Data's smallest monthly plan, and independent benchmarks close to the enterprise leaders. Bright Data is the better choice for the hardest targets and largest pipelines, where Web Unlocker, the Scraping Browser, carrier targeting and mature compliance processes save real engineering time, and its monthly rates fall to $2.50/GB. Check Bright Data's promotions, which often halve its PAYG price."
     },
     {
       "type": "paragraph",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$4__YEAR2027_KEEP_3__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_4__ (3 GB for $11.25)"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25)"
         ],
         [
           "Cost for 10 GB",
           "$80 PAYG list (about $40 when the half-price promo runs)",
-          "$35 (10 GB plan, $3.50__YEAR2027_KEEP_5__)"
+          "$35 (10 GB plan, $3.50/GB)"
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_6__)",
-          "$275 (100 GB plan, $2.75__YEAR2027_KEEP_7__)"
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
+          "$275 (100 GB plan, $2.75/GB)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_8__ on its largest public monthly plan",
-          "$2.75__YEAR2027_KEEP_9__ published; larger volumes by quote"
+          "$2.50/GB on its largest public monthly plan",
+          "$2.75/GB published; larger volumes by quote"
         ],
         [
           "Billing model",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_10__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_11__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_12__) and fall to around $2.50__YEAR2027_KEEP_13__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "Decodo sells residential traffic at $4__YEAR2027_KEEP_14__ pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75__YEAR2027_KEEP_15__), 10 GB for $35, 25 GB at $3.25__YEAR2027_KEEP_16__, 50 GB for $150 and 100 GB for $275 ($2.75__YEAR2027_KEEP_17__). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
+      "text": "Decodo sells residential traffic at $4/GB pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75/GB), 10 GB for $35, 25 GB at $3.25/GB, 50 GB for $150 and 100 GB for $275 ($2.75/GB). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Bright Data or Decodo cheaper?",
-      "a": "For small volumes Decodo is cheaper: about $35 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_18__ on its largest public monthly plan and Decodo's is $2.75__YEAR2027_KEEP_19__ published; larger volumes by quote. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Decodo is cheaper: about $35 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and Decodo's is $2.75/GB published; larger volumes by quote. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or Decodo?",
@@ -292,8 +292,8 @@
       "a": "Decodo is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; Decodo is best for small and mid-size scraping teams."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_21__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Decodo is the better choice for most teams: $35 for 10 GB against $80 at Bright Data's list price, $275 for 100 GB against $499 for Bright Data's smallest monthly plan, and independent benchmarks close to the enterprise leaders. Bright Data is the better choice for the hardest targets and largest pipelines, where Web Unlocker, the Scraping Browser, carrier targeting and mature compliance processes save real engineering time, and its monthly rates fall to $2.50__YEAR2027_KEEP_20__ Check Bright Data's promotions, which often halve its PAYG price.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Decodo is the better choice for most teams: $35 for 10 GB against $80 at Bright Data's list price, $275 for 100 GB against $499 for Bright Data's smallest monthly plan, and independent benchmarks close to the enterprise leaders. Bright Data is the better choice for the hardest targets and largest pipelines, where Web Unlocker, the Scraping Browser, carrier targeting and mature compliance processes save real engineering time, and its monthly rates fall to $2.50/GB. Check Bright Data's promotions, which often halve its PAYG price.",
   "wordCount": 1820
 }

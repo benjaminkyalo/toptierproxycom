@@ -1,15 +1,15 @@
 import { Fragment } from "react";
-import { createFileRoute, Link, notFound } from "@tanstack__YEAR2027_KEEP_4__";
-import { speakablePage, benchmarkDataset } from "@__YEAR2027_KEEP_5__";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { speakablePage, benchmarkDataset } from "@/lib/schema";
 import { Star, Award } from "lucide-react";
-import { PageShell, Prose } from "@__YEAR2027_KEEP_6__";
-import { LongFormSection } from "@__YEAR2027_KEEP_7__";
-import { providers } from "@__YEAR2027_KEEP_8__";
-import { getGuide, guides } from "@__YEAR2027_KEEP_9__";
-import { LinkedParagraph } from "@__YEAR2027_KEEP_10__";
-import { ProviderLogo } from "@__YEAR2027_KEEP_11__";
+import { PageShell, Prose } from "@/components/page-shell";
+import { LongFormSection } from "@/components/long-form";
+import { providers } from "@/data/providers";
+import { getGuide, guides } from "@/data/guides";
+import { LinkedParagraph } from "@/components/linked-paragraph";
+import { ProviderLogo } from "@/components/provider-logo";
 
-export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
+export const Route = createFileRoute("/guides/$slug")({
   loader: ({ params }) => {
     const guide = getGuide(params.slug);
     if (!guide) throw notFound();
@@ -20,7 +20,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
     const { guide } = loaderData;
     const title = guide.metaTitle ?? `${guide.title} | ToptierProxy.com`;
     const description = guide.metaDescription ?? guide.description;
-    const url = `__YEAR2027_KEEP_13__`;
+    const url = `https://www.toptierproxy.com/guides/${guide.slug}`;
     const ranked = guide.providerSlugs
       .map((s) => providers.find((x) => x.slug === s))
       .filter((p): p is NonNullable<typeof p> => Boolean(p));
@@ -38,9 +38,9 @@ export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
       ],
       scripts: [
         {
-          type: "application__YEAR2027_KEEP_14__",
+          type: "application/ld+json",
           children: JSON.stringify({
-            "@context": "__YEAR2027_KEEP_15__",
+            "@context": "https://schema.org",
             "@graph": [
               {
                 "@type": "ItemList",
@@ -54,15 +54,15 @@ export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
                   item: {
                     "@type": "Product",
                     name: p.name,
-                    url: `__YEAR2027_KEEP_16__`,
+                    url: `https://www.toptierproxy.com/reviews/${p.slug}`,
                     description: p.shortDescription,
                     brand: { "@type": "Brand", name: p.name },
                     offers: {
                       "@type": "Offer",
                       price: String(p.startingPriceGB),
                       priceCurrency: "USD",
-                      availability: "__YEAR2027_KEEP_17__",
-                      url: `__YEAR2027_KEEP_18__`,
+                      availability: "https://schema.org/InStock",
+                      url: `https://www.toptierproxy.com/go/${p.slug}`,
                     },
                     aggregateRating: {
                       "@type": "AggregateRating",
@@ -78,16 +78,16 @@ export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
           }),
         },
         {
-          type: "application__YEAR2027_KEEP_19__",
+          type: "application/ld+json",
           children: JSON.stringify([
-            speakablePage({ url, name: title, description, dateModified: "__YEAR2027_KEEP_0__" }),
+            speakablePage({ url, name: title, description, dateModified: "2026-08-01" }),
             benchmarkDataset({
               url,
               name: `${guide.shortLabel} ranking dataset 2027 — price, pool size and score`,
-              description: `Ranked 2027 test dataset behind our ${guide.shortLabel} guide: ${ranked.length} providers tested on paid accounts, with entry price per GB, IP pool size, country coverage, editorial rating out of 5 and Trust Score out of 100.`,
+              description: `Ranked 2026 test dataset behind our ${guide.shortLabel} guide: ${ranked.length} providers tested on paid accounts, with entry price per GB, IP pool size, country coverage, editorial rating out of 5 and Trust Score out of 100.`,
               rowCount: ranked.length,
-              temporalCoverage: "__YEAR2027_KEEP_1____YEAR2027_KEEP_20__",
-              dateModified: "__YEAR2027_KEEP_3__",
+              temporalCoverage: "2026-01-01/2026-08-01",
+              dateModified: "2026-08-01",
               keywords: guide.primaryKeywords ?? [guide.shortLabel, `best ${guide.shortLabel} 2027`],
               variableMeasured: [
                 { name: "Entry price per GB", unitText: "USD" },
@@ -105,12 +105,12 @@ export const Route = createFileRoute("__YEAR2027_KEEP_12__")({
 
   notFoundComponent: () => (
     <PageShell title="Guide not found">
-      <p>That guide doesn't exist.<__YEAR2027_KEEP_21__>
-      <Link to="__YEAR2027_KEEP_22__" className="font-bold text-primary underline">Back to all guides<__YEAR2027_KEEP_23__>
-    <__YEAR2027_KEEP_24__>
+      <p>That guide doesn't exist.</p>
+      <Link to="/guides" className="font-bold text-primary underline">Back to all guides</Link>
+    </PageShell>
   ),
   errorComponent: ({ error }) => (
-    <PageShell title="Something went wrong"><p>{error instanceof Error ? (error instanceof Error ? error.message : String(error)) : String(error)}<__YEAR2027_KEEP_25__><__YEAR2027_KEEP_26__>
+    <PageShell title="Something went wrong"><p>{error instanceof Error ? (error instanceof Error ? error.message : String(error)) : String(error)}</p></PageShell>
   ),
   component: GuidePage,
 });
@@ -126,7 +126,7 @@ function GuidePage() {
     <PageShell
       title={guide.title}
       intro={guide.intro}
-      breadcrumb={[{ to: "/", label: "Home" }, { to: "__YEAR2027_KEEP_27__", label: "Guides" }]}
+      breadcrumb={[{ to: "/", label: "Home" }, { to: "/guides", label: "Guides" }]}
     >
       <Prose>
         <LinkedParagraph text={guide.body} />
@@ -134,80 +134,80 @@ function GuidePage() {
           const pc = guide.partnerCard;
           const text = guide.contextParagraph;
           const i = pc ? text.indexOf(pc.name) : -1;
-          if (!pc || i < 0) return <p>{text}<__YEAR2027_KEEP_28__>;
+          if (!pc || i < 0) return <p>{text}</p>;
           return (
             <p>
               {text.slice(0, i)}
-              <a href={pc.visitUrl} target="_blank" rel="noopener noreferrer">{pc.name}<__YEAR2027_KEEP_29__>
+              <a href={pc.visitUrl} target="_blank" rel="noopener noreferrer">{pc.name}</a>
               {text.slice(i + pc.name.length)}
-            <__YEAR2027_KEEP_30__>
+            </p>
           );
         })()}
-        <p>Below, our team's 2027 ranking — based on 1,000+ hours of hands-on testing across 35 vendors, with success rates measured on Cloudflare-, DataDome- and PerimeterX-protected targets.<__YEAR2027_KEEP_31__>
-      <__YEAR2027_KEEP_32__>
+        <p>Below, our team's 2027 ranking — based on 1,000+ hours of hands-on testing across 35 vendors, with success rates measured on Cloudflare-, DataDome- and PerimeterX-protected targets.</p>
+      </Prose>
 
       {guide.sponsoredProvider === "floppydata" && (
-        <aside className="mt-6 flex flex-col gap-4 border-y border-border bg-muted__YEAR2027_KEEP_33__ px-4 py-5 sm:flex-row sm:items-center sm:px-6">
-          <ProviderLogo provider={{ __YEAR2027_KEEP_151__, name: "Floppydata" }} size="lg" />
+        <aside className="mt-6 flex flex-col gap-4 border-y border-border bg-muted/40 px-4 py-5 sm:flex-row sm:items-center sm:px-6">
+          <ProviderLogo provider={{ slug: "floppydata", name: "Floppydata" }} size="lg" />
           <div className="flex-1">
-            <p className="text-xs font-bold uppercase text-muted-foreground">Sponsored provider<__YEAR2027_KEEP_34__>
-            <h2 className="mt-1 text-lg font-bold">Floppydata<__YEAR2027_KEEP_35__>
-            <p className="mt-1 text-sm text-muted-foreground">Explore Floppydata's proxy offerings. This sponsor feature is separate from the independently ordered provider ranking below.<__YEAR2027_KEEP_36__>
-          <__YEAR2027_KEEP_37__>
-          <a href="__YEAR2027_KEEP_38__" target="_blank" rel="noopener noreferrer sponsored nofollow" className="inline-flex h-10 shrink-0 items-center justify-center rounded-md bg-primary px-5 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover">Visit Floppydata<__YEAR2027_KEEP_39__>
-        <__YEAR2027_KEEP_40__>
+            <p className="text-xs font-bold uppercase text-muted-foreground">Sponsored provider</p>
+            <h2 className="mt-1 text-lg font-bold">Floppydata</h2>
+            <p className="mt-1 text-sm text-muted-foreground">Explore Floppydata's proxy offerings. This sponsor feature is separate from the independently ordered provider ranking below.</p>
+          </div>
+          <a href="https://floppydata.com/" target="_blank" rel="noopener noreferrer sponsored nofollow" className="inline-flex h-10 shrink-0 items-center justify-center rounded-md bg-primary px-5 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover">Visit Floppydata</a>
+        </aside>
       )}
 
       <div className="mt-6 w-full overflow-x-auto rounded-md border border-border [-webkit-overflow-scrolling:touch]">
         <table className="w-full min-w-[480px] text-xs sm:text-sm">
           <thead className="bg-muted">
             <tr>
-              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Provider<__YEAR2027_KEEP_41__>
-              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Rating<__YEAR2027_KEEP_42__>
-              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Starting Price<__YEAR2027_KEEP_43__>
-              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Pool Size<__YEAR2027_KEEP_44__>
-            <__YEAR2027_KEEP_45__>
-          <__YEAR2027_KEEP_46__>
+              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Provider</th>
+              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Rating</th>
+              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Starting Price</th>
+              <th className="px-2 py-2 text-left font-bold sm:px-4 sm:py-3">Pool Size</th>
+            </tr>
+          </thead>
           <tbody className="divide-y divide-border">
             {ranked.map((p, i) => (
               <Fragment key={p.slug}>
               {guide.partnerCard && i === Math.min(Math.max(guide.partnerCard.position, 1), ranked.length) - 1 && ((pc) => (
                 <tr key={pc.slug}>
                   <td className="px-2 py-2 font-semibold sm:px-4 sm:py-3">
-                    {pc.reviewUrl ? <Link to={pc.reviewUrl} className="text-primary hover:underline">{pc.name}<__YEAR2027_KEEP_47__> : pc.name}
-                  <__YEAR2027_KEEP_48__>
-                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.rating}__YEAR2027_KEEP_49__<__YEAR2027_KEEP_50__>
-                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.from}<__YEAR2027_KEEP_51__>
-                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.pool}<__YEAR2027_KEEP_52__>
-                <__YEAR2027_KEEP_53__>
+                    {pc.reviewUrl ? <Link to={pc.reviewUrl} className="text-primary hover:underline">{pc.name}</Link> : pc.name}
+                  </td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.rating}/5</td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.from}</td>
+                  <td className="px-2 py-2 sm:px-4 sm:py-3">{pc.pool}</td>
+                </tr>
               ))(guide.partnerCard)}
               <tr>
                 <td className="px-2 py-2 font-semibold sm:px-4 sm:py-3">
-                  <Link to="__YEAR2027_KEEP_54__" params={{ slug: p.slug }} className="text-primary hover:underline">{p.name}<__YEAR2027_KEEP_55__>
-                <__YEAR2027_KEEP_56__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.rating}__YEAR2027_KEEP_57__<__YEAR2027_KEEP_58__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.startingPriceGB ? `$${p.startingPriceGB}__YEAR2027_KEEP_59__` : "-"}<__YEAR2027_KEEP_60__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.poolSize ?? "-"}<__YEAR2027_KEEP_61__>
-              <__YEAR2027_KEEP_62__>
-              <__YEAR2027_KEEP_63__>
+                  <Link to="/reviews/$slug" params={{ slug: p.slug }} className="text-primary hover:underline">{p.name}</Link>
+                </td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.rating}/5</td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.startingPriceGB ? `$${p.startingPriceGB}/GB` : "-"}</td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.poolSize ?? "-"}</td>
+              </tr>
+              </Fragment>
             ))}
             {(guide.extraProviders ?? []).map((p) => (
               <tr key={p.name}>
                 <td className="px-2 py-2 font-semibold sm:px-4 sm:py-3">
-                  <Link to={p.url} className="text-primary hover:underline">{p.name}<__YEAR2027_KEEP_64__>
-                <__YEAR2027_KEEP_65__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.rating}__YEAR2027_KEEP_66__<__YEAR2027_KEEP_67__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.startingPrice}<__YEAR2027_KEEP_68__>
-                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.poolSize}<__YEAR2027_KEEP_69__>
-              <__YEAR2027_KEEP_70__>
+                  <Link to={p.url} className="text-primary hover:underline">{p.name}</Link>
+                </td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.rating}/5</td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.startingPrice}</td>
+                <td className="px-2 py-2 sm:px-4 sm:py-3">{p.poolSize}</td>
+              </tr>
             ))}
-          <__YEAR2027_KEEP_71__>
-        <__YEAR2027_KEEP_72__>
-      <__YEAR2027_KEEP_73__>
+          </tbody>
+        </table>
+      </div>
 
       <Prose>
-        <h2>The {ranked.length + (guide.partnerCard ? 1 : 0)} best picks for {guide.shortLabel}<__YEAR2027_KEEP_74__>
-      <__YEAR2027_KEEP_75__>
+        <h2>The {ranked.length + (guide.partnerCard ? 1 : 0)} best picks for {guide.shortLabel}</h2>
+      </Prose>
 
       <ol className="mt-6 space-y-4">
         {ranked.flatMap((p, i) => {
@@ -223,34 +223,34 @@ function GuidePage() {
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <div className="flex items-center gap-3">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{idx + 1}<__YEAR2027_KEEP_76__>
-                  <span className="text-xl font-bold">{guide.partnerCard.name}<__YEAR2027_KEEP_77__>
-                <__YEAR2027_KEEP_78__>
-                <p className="mt-2 text-sm text-foreground__YEAR2027_KEEP_79__">{guide.partnerCard.description}<__YEAR2027_KEEP_80__>
-              <__YEAR2027_KEEP_81__>
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{idx + 1}</span>
+                  <span className="text-xl font-bold">{guide.partnerCard.name}</span>
+                </div>
+                <p className="mt-2 text-sm text-foreground/80">{guide.partnerCard.description}</p>
+              </div>
               <div className="flex items-center gap-1">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} className={`h-4 w-4 ${i < Math.round(guide.partnerCard!.rating) ? "fill-warning text-warning" : "text-muted-foreground"}`} />
                 ))}
-                <span className="ml-1 text-sm font-bold">{guide.partnerCard.rating}<__YEAR2027_KEEP_82__>
-              <__YEAR2027_KEEP_83__>
-            <__YEAR2027_KEEP_84__>
+                <span className="ml-1 text-sm font-bold">{guide.partnerCard.rating}</span>
+              </div>
+            </div>
             <div className="mt-4 grid gap-2 text-xs text-muted-foreground sm:grid-cols-3">
-              <div><strong className="text-foreground">From:<__YEAR2027_KEEP_85__> {guide.partnerCard.from}<__YEAR2027_KEEP_86__>
-              <div><strong className="text-foreground">Pool:<__YEAR2027_KEEP_87__> {guide.partnerCard.pool}<__YEAR2027_KEEP_88__>
-              <div><strong className="text-foreground">Best for:<__YEAR2027_KEEP_89__> {guide.partnerCard.bestFor}<__YEAR2027_KEEP_90__>
-            <__YEAR2027_KEEP_91__>
+              <div><strong className="text-foreground">From:</strong> {guide.partnerCard.from}</div>
+              <div><strong className="text-foreground">Pool:</strong> {guide.partnerCard.pool}</div>
+              <div><strong className="text-foreground">Best for:</strong> {guide.partnerCard.bestFor}</div>
+            </div>
             <div className="mt-4 flex flex-wrap gap-3">
               {guide.partnerCard.reviewUrl && (
-                <Link to={guide.partnerCard.reviewUrl} className="inline-flex h-9 items-center justify-center rounded-md border border-primary px-4 text-sm font-bold text-primary hover:bg-primary__YEAR2027_KEEP_92__">
+                <Link to={guide.partnerCard.reviewUrl} className="inline-flex h-9 items-center justify-center rounded-md border border-primary px-4 text-sm font-bold text-primary hover:bg-primary/10">
                   Read full {guide.partnerCard.name} review
-                <__YEAR2027_KEEP_93__>
+                </Link>
               )}
               <a href={guide.partnerCard.visitUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover">
                 Visit {guide.partnerCard.name}
-              <__YEAR2027_KEEP_94__>
-            <__YEAR2027_KEEP_95__>
-          <__YEAR2027_KEEP_96__>
+              </a>
+            </div>
+          </li>
         ) : item.kind === "ranked" ? ((p) => (
           <li key={p.slug} className="rounded-md border border-border bg-card p-6 shadow-card">
             <div className="flex flex-wrap items-start justify-between gap-4">
@@ -258,38 +258,38 @@ function GuidePage() {
                 <div className="flex items-center gap-3">
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground">
                     {idx + 1}
-                  <__YEAR2027_KEEP_97__>
-                  <Link to="__YEAR2027_KEEP_98__" params={{ slug: p.slug }} className="text-xl font-bold hover:text-primary">
+                  </span>
+                  <Link to="/reviews/$slug" params={{ slug: p.slug }} className="text-xl font-bold hover:text-primary">
                     {p.name}
-                  <__YEAR2027_KEEP_99__>
+                  </Link>
                   {p.badge && (
-                    <span className="inline-flex items-center gap-1 rounded bg-primary__YEAR2027_KEEP_100__ px-2 py-0.5 text-xs font-bold text-primary">
+                    <span className="inline-flex items-center gap-1 rounded bg-primary/10 px-2 py-0.5 text-xs font-bold text-primary">
                       <Award className="h-3 w-3" /> {p.badge}
-                    <__YEAR2027_KEEP_101__>
+                    </span>
                   )}
-                <__YEAR2027_KEEP_102__>
-                <p className="mt-2 text-sm text-foreground__YEAR2027_KEEP_103__">{p.shortDescription}<__YEAR2027_KEEP_104__>
-              <__YEAR2027_KEEP_105__>
+                </div>
+                <p className="mt-2 text-sm text-foreground/80">{p.shortDescription}</p>
+              </div>
               <div className="flex items-center gap-1">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} className={`h-4 w-4 ${i < Math.round(p.rating) ? "fill-warning text-warning" : "text-muted-foreground"}`} />
                 ))}
-                <span className="ml-1 text-sm font-bold">{p.rating}<__YEAR2027_KEEP_106__>
-              <__YEAR2027_KEEP_107__>
-            <__YEAR2027_KEEP_108__>
+                <span className="ml-1 text-sm font-bold">{p.rating}</span>
+              </div>
+            </div>
             <div className="mt-4 grid gap-2 text-xs text-muted-foreground sm:grid-cols-3">
-              <div><strong className="text-foreground">From:<__YEAR2027_KEEP_109__> ${p.startingPriceGB}__YEAR2027_KEEP_110__<__YEAR2027_KEEP_111__>
-              <div><strong className="text-foreground">Pool:<__YEAR2027_KEEP_112__> {p.poolSize}<__YEAR2027_KEEP_113__>
-              <div><strong className="text-foreground">Best for:<__YEAR2027_KEEP_114__> {p.bestFor}<__YEAR2027_KEEP_115__>
-            <__YEAR2027_KEEP_116__>
+              <div><strong className="text-foreground">From:</strong> ${p.startingPriceGB}/GB</div>
+              <div><strong className="text-foreground">Pool:</strong> {p.poolSize}</div>
+              <div><strong className="text-foreground">Best for:</strong> {p.bestFor}</div>
+            </div>
             <div className="mt-4 flex flex-wrap gap-3">
               <Link
-                to="__YEAR2027_KEEP_117__"
+                to="/reviews/$slug"
                 params={{ slug: p.slug }}
-                className="inline-flex h-9 items-center justify-center rounded-md border border-primary px-4 text-sm font-bold text-primary hover:bg-primary__YEAR2027_KEEP_118__"
+                className="inline-flex h-9 items-center justify-center rounded-md border border-primary px-4 text-sm font-bold text-primary hover:bg-primary/10"
               >
                 Read full {p.name} review
-              <__YEAR2027_KEEP_119__>
+              </Link>
               
               <a
                 href={p.visitUrl}
@@ -298,39 +298,39 @@ function GuidePage() {
                 className="inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover"
               >
                 Visit {p.name} 
-              <__YEAR2027_KEEP_120__>
-            <__YEAR2027_KEEP_121__>
-          <__YEAR2027_KEEP_122__>
+              </a>
+            </div>
+          </li>
         ))(item.p) : null)}
-      <__YEAR2027_KEEP_123__>
+      </ol>
 
       <Prose>
-        <h2>How we picked<__YEAR2027_KEEP_124__>
+        <h2>How we picked</h2>
         <p>
           Every provider in this ranking was tested on the same workload: 10,000 requests across Cloudflare, DataDome and PerimeterX-protected targets, measured for success rate, median latency and total cost per successful response. Pool size, country coverage, sourcing ethics and dashboard UX were all factored into the final score.{" "}
-          <Link to="__YEAR2027_KEEP_125__">Read our full methodology.<__YEAR2027_KEEP_126__>
-        <__YEAR2027_KEEP_127__>
-        <h2>Frequently asked questions<__YEAR2027_KEEP_128__>
-        <h3>What is the best provider for {guide.shortLabel}?<__YEAR2027_KEEP_129__>
-        <p>Our #1 pick for {guide.shortLabel} is <Link to="__YEAR2027_KEEP_130__" params={{ slug: ranked[0].slug }}><strong>{ranked[0].name}<__YEAR2027_KEEP_131__><__YEAR2027_KEEP_132__> with a {ranked[0].rating}__YEAR2027_KEEP_133__ score. {ranked[0].shortDescription}<__YEAR2027_KEEP_134__>
-        <h3>What's the cheapest option in this list?<__YEAR2027_KEEP_135__>
-        <p>The most affordable pick here is <strong>{[...ranked].sort((a, b) => (a.startingPriceGB ?? 99) - (b.startingPriceGB ?? 99))[0].name}<__YEAR2027_KEEP_136__> starting at ${[...ranked].sort((a, b) => (a.startingPriceGB ?? 99) - (b.startingPriceGB ?? 99))[0].startingPriceGB}__YEAR2027_KEEP_137__<__YEAR2027_KEEP_138__>
-        <h3>Do these providers offer free trials?<__YEAR2027_KEEP_139__>
-        <p>Most of them do. See our <Link to="__YEAR2027_KEEP_140__" params={{ __YEAR2027_KEEP_152__ }}>best free proxy trials guide<__YEAR2027_KEEP_141__> for a full breakdown.<__YEAR2027_KEEP_142__>
-      <__YEAR2027_KEEP_143__>
+          <Link to="/how-we-test">Read our full methodology.</Link>
+        </p>
+        <h2>Frequently asked questions</h2>
+        <h3>What is the best provider for {guide.shortLabel}?</h3>
+        <p>Our #1 pick for {guide.shortLabel} is <Link to="/reviews/$slug" params={{ slug: ranked[0].slug }}><strong>{ranked[0].name}</strong></Link> with a {ranked[0].rating}/5 score. {ranked[0].shortDescription}</p>
+        <h3>What's the cheapest option in this list?</h3>
+        <p>The most affordable pick here is <strong>{[...ranked].sort((a, b) => (a.startingPriceGB ?? 99) - (b.startingPriceGB ?? 99))[0].name}</strong> starting at ${[...ranked].sort((a, b) => (a.startingPriceGB ?? 99) - (b.startingPriceGB ?? 99))[0].startingPriceGB}/GB.</p>
+        <h3>Do these providers offer free trials?</h3>
+        <p>Most of them do. See our <Link to="/guides/$slug" params={{ slug: "best-free-proxy-trials" }}>best free proxy trials guide</Link> for a full breakdown.</p>
+      </Prose>
 
       <LongFormSection variant="guide" topic={guide.shortLabel} />
 
       <Prose>
-        <h2>Related guides<__YEAR2027_KEEP_144__>
-      <__YEAR2027_KEEP_145__>
+        <h2>Related guides</h2>
+      </Prose>
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         {otherGuides.map((g) => (
-          <Link key={g.slug} to="__YEAR2027_KEEP_146__" params={{ slug: g.slug }} className="rounded-md border border-border bg-card p-4 hover:border-primary">
-            <span className="font-bold">{g.title}<__YEAR2027_KEEP_147__>
-          <__YEAR2027_KEEP_148__>
+          <Link key={g.slug} to="/guides/$slug" params={{ slug: g.slug }} className="rounded-md border border-border bg-card p-4 hover:border-primary">
+            <span className="font-bold">{g.title}</span>
+          </Link>
         ))}
-      <__YEAR2027_KEEP_149__>
-    <__YEAR2027_KEEP_150__>
+      </div>
+    </PageShell>
   );
 }

@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Infatica is the better value at small and mid volumes: $40 for 10 GB against $80 on Oxylabs PAYG, ZIP targeting on every plan, and a cheap seven-day trial that does not require a sales call. Oxylabs is the better choice for large, hard-target pipelines, where its pool is four to five times bigger, its published 99.95% success rate and Web Scraper API save engineering time, and its $2.50__YEAR2027_KEEP_1__ Corporate rate beats Infatica's best published price. Both offer the sourcing paperwork compliance teams ask for."
+      "text": "Infatica is the better value at small and mid volumes: $40 for 10 GB against $80 on Oxylabs PAYG, ZIP targeting on every plan, and a cheap seven-day trial that does not require a sales call. Oxylabs is the better choice for large, hard-target pipelines, where its pool is four to five times bigger, its published 99.95% success rate and Web Scraper API save engineering time, and its $2.50/GB Corporate rate beats Infatica's best published price. Both offer the sourcing paperwork compliance teams ask for."
     },
     {
       "type": "paragraph",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_3__)",
-          "$4__YEAR2027_KEEP_4__ pay-as-you-go"
+          "$8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)",
+          "$4/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
           "$80 PAYG, or $100 Basic plan for 20 GB",
-          "$40 (PAYG at $4__YEAR2027_KEEP_5__)"
+          "$40 (PAYG at $4/GB)"
         ],
         [
           "Cost for 100 GB",
           "Mid-tier plans priced inside the dashboard",
-          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_6__)"
+          "$360 (100 GB plan, $3.60/GB)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_7__ on the $2,500__YEAR2027_KEEP_8__ Corporate plan",
-          "About $2.60__YEAR2027_KEEP_9__ on 1 TB plans"
+          "$2.50/GB on the $2,500/month Corporate plan",
+          "About $2.60/GB on 1 TB plans"
         ],
         [
           "Billing model",
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8__YEAR2027_KEEP_10__ PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
+      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8/GB PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs charges $8__YEAR2027_KEEP_11__ pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6__YEAR2027_KEEP_12__) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50__YEAR2027_KEEP_13__ on the $2,500__YEAR2027_KEEP_14__ Corporate plan. Mobile traffic starts at $7.50__YEAR2027_KEEP_15__"
+      "text": "Oxylabs charges $8/GB pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6/GB) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50/GB on the $2,500/month Corporate plan. Mobile traffic starts at $7.50/GB."
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4__YEAR2027_KEEP_16__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_17__ at 25 GB, $3.60__YEAR2027_KEEP_18__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_19__ at 500 GB and $2.60__YEAR2027_KEEP_20__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_21__"
+      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
     },
     {
       "type": "paragraph",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is Oxylabs or Infatica cheaper?",
-      "a": "For small volumes Infatica is cheaper: about $40 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50__YEAR2027_KEEP_22__ on the $2,500__YEAR2027_KEEP_23__ Corporate plan and Infatica's is About $2.60__YEAR2027_KEEP_24__ on 1 TB plans. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Infatica is cheaper: about $40 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50/GB on the $2,500/month Corporate plan and Infatica's is About $2.60/GB on 1 TB plans. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Oxylabs or Infatica?",
@@ -296,8 +296,8 @@
       "a": "Infatica is usually the easier starting point because of its entry pricing and self-service setup. Oxylabs is best for large scraping pipelines with steady volume; Infatica is best for compliance-conscious buyers."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_26__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Infatica is the better value at small and mid volumes: $40 for 10 GB against $80 on Oxylabs PAYG, ZIP targeting on every plan, and a cheap seven-day trial that does not require a sales call. Oxylabs is the better choice for large, hard-target pipelines, where its pool is four to five times bigger, its published 99.95% success rate and Web Scraper API save engineering time, and its $2.50__YEAR2027_KEEP_25__ Corporate rate beats Infatica's best published price. Both offer the sourcing paperwork compliance teams ask for.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Infatica is the better value at small and mid volumes: $40 for 10 GB against $80 on Oxylabs PAYG, ZIP targeting on every plan, and a cheap seven-day trial that does not require a sales call. Oxylabs is the better choice for large, hard-target pipelines, where its pool is four to five times bigger, its published 99.95% success rate and Web Scraper API save engineering time, and its $2.50/GB Corporate rate beats Infatica's best published price. Both offer the sourcing paperwork compliance teams ask for.",
   "wordCount": 1678
 }

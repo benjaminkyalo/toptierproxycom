@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire is the better value for most users: its entry rate ($3.50__YEAR2027_KEEP_1__) is slightly lower than Infatica's $4__YEAR2027_KEEP_2__, its prepaid traffic never expires, and its $1.97 trial covers residential and mobile. Infatica is the better choice when ZIP-level targeting is essential, for example local SERP or retail pricing checks, when you need IPv6 residential IPs, or when procurement wants ISO certifications and a no-reselling policy in writing. Both are credible mid-market networks; pick on features rather than size."
+      "text": "ProxyEmpire is the better value for most users: its entry rate ($3.50/GB) is slightly lower than Infatica's $4/GB, its prepaid traffic never expires, and its $1.97 trial covers residential and mobile. Infatica is the better choice when ZIP-level targeting is essential, for example local SERP or retail pricing checks, when you need IPv6 residential IPs, or when procurement wants ISO certifications and a no-reselling policy in writing. Both are credible mid-market networks; pick on features rather than size."
     },
     {
       "type": "paragraph",
@@ -40,7 +40,7 @@
         ],
         [
           "Targeting",
-          "Country, region, city and ISP__YEAR2027_KEEP_3__ (included by default)",
+          "Country, region, city and ISP/ASN (included by default)",
           "Country, state, city and ZIP"
         ],
         [
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$3.50__YEAR2027_KEEP_4__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_5__)",
-          "$4__YEAR2027_KEEP_6__ pay-as-you-go"
+          "$3.50/GB at entry (currently discounted 50% from $7/GB)",
+          "$4/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
           "Up to $35 at the entry rate; lower tiers apply as volume grows",
-          "$40 (PAYG at $4__YEAR2027_KEEP_7__)"
+          "$40 (PAYG at $4/GB)"
         ],
         [
           "Cost for 100 GB",
-          "Tier pricing between $1.50 and $3.50__YEAR2027_KEEP_8__",
-          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_9__)"
+          "Tier pricing between $1.50 and $3.50/GB",
+          "$360 (100 GB plan, $3.60/GB)"
         ],
         [
           "Best published rate",
-          "$1.50__YEAR2027_KEEP_10__ at 1 TB; custom from $0.75__YEAR2027_KEEP_11__ above 5 TB",
-          "About $2.60__YEAR2027_KEEP_12__ on 1 TB plans"
+          "$1.50/GB at 1 TB; custom from $0.75/GB above 5 TB",
+          "About $2.60/GB on 1 TB plans"
         ],
         [
           "Billing model",
@@ -90,7 +90,7 @@
         ],
         [
           "Other products",
-          "Static residential, rotating and dedicated 4G__YEAR2027_KEEP_13__ mobile, rotating datacenter, unlimited residential",
+          "Static residential, rotating and dedicated 4G/5G mobile, rotating datacenter, unlimited residential",
           "Mobile, static ISP, datacenter, IPv6 residential, scraper APIs, datasets"
         ]
       ]
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP__YEAR2027_KEEP_14__ targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
+      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP/ASN targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50__YEAR2027_KEEP_15__ (shown as 50% off a $7 list price) and steps down through several tiers to $1.50__YEAR2027_KEEP_16__ at 1 TB, with custom pricing from about $0.75__YEAR2027_KEEP_17__ above 5 TB. Rotating mobile starts at $4.50__YEAR2027_KEEP_18__, rotating datacenter at about $0.65__YEAR2027_KEEP_19__, and a flat-rate unlimited residential plan is sold by the day."
+      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50/GB (shown as 50% off a $7 list price) and steps down through several tiers to $1.50/GB at 1 TB, with custom pricing from about $0.75/GB above 5 TB. Rotating mobile starts at $4.50/GB, rotating datacenter at about $0.65/GB, and a flat-rate unlimited residential plan is sold by the day."
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4__YEAR2027_KEEP_20__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_21__ at 25 GB, $3.60__YEAR2027_KEEP_22__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_23__ at 500 GB and $2.60__YEAR2027_KEEP_24__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_25__"
+      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On paper the two networks are similar in size: ProxyEmpire advertises 30M+ residential IPs and Infatica advertises 35M-40M. Advertised pool sizes are marketing figures counted over long periods; the number of IPs actually reachable in a given country at a given moment is far smaller for every provider, so treat these as a rough guide to depth rather than a guarantee. For coverage, ProxyEmpire lists 170+ countries and Infatica lists 195. On targeting, ProxyEmpire offers country, region, city and ISP__YEAR2027_KEEP_26__ (included by default), while Infatica offers country, state, city and ZIP."
+      "text": "On paper the two networks are similar in size: ProxyEmpire advertises 30M+ residential IPs and Infatica advertises 35M-40M. Advertised pool sizes are marketing figures counted over long periods; the number of IPs actually reachable in a given country at a given moment is far smaller for every provider, so treat these as a rough guide to depth rather than a guarantee. For coverage, ProxyEmpire lists 170+ countries and Infatica lists 195. On targeting, ProxyEmpire offers country, region, city and ISP/ASN (included by default), while Infatica offers country, state, city and ZIP."
     },
     {
       "type": "heading",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is ProxyEmpire or Infatica cheaper?",
-      "a": "For small volumes ProxyEmpire is cheaper: about $35 for 10 GB against $40. At scale, ProxyEmpire's best published rate is $1.50__YEAR2027_KEEP_27__ at 1 TB; custom from $0.75__YEAR2027_KEEP_28__ above 5 TB and Infatica's is About $2.60__YEAR2027_KEEP_29__ on 1 TB plans. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes ProxyEmpire is cheaper: about $35 for 10 GB against $40. At scale, ProxyEmpire's best published rate is $1.50/GB at 1 TB; custom from $0.75/GB above 5 TB and Infatica's is About $2.60/GB on 1 TB plans. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, ProxyEmpire or Infatica?",
@@ -292,8 +292,8 @@
       "a": "ProxyEmpire is usually the easier starting point because of its entry pricing and self-service setup. ProxyEmpire is best for teams that hate losing unused bandwidth; Infatica is best for compliance-conscious buyers."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_32__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "ProxyEmpire is the better value for most users: its entry rate ($3.50__YEAR2027_KEEP_30__) is slightly lower than Infatica's $4__YEAR2027_KEEP_31__, its prepaid traffic never expires, and its $1.97 trial covers residential and mobile. Infatica is the better choice when ZIP-level targeting is essential, for example local SERP or retail pricing checks, when you need IPv6 residential IPs, or when procurement wants ISO certifications and a no-reselling policy in writing. Both are credible mid-market networks; pick on features rather than size.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "ProxyEmpire is the better value for most users: its entry rate ($3.50/GB) is slightly lower than Infatica's $4/GB, its prepaid traffic never expires, and its $1.97 trial covers residential and mobile. Infatica is the better choice when ZIP-level targeting is essential, for example local SERP or retail pricing checks, when you need IPv6 residential IPs, or when procurement wants ISO certifications and a no-reselling policy in writing. Both are credible mid-market networks; pick on features rather than size.",
   "wordCount": 1722
 }

@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte is the better value for most residential scraping: $35 for 10 GB against $80 at Bright Data's list price, about $200 for 100 GB against a $499 minimum plan, $0.90__YEAR2027_KEEP_1__ at a terabyte, and traffic that never expires. Bright Data is the better choice for hardened targets, precise ZIP, ASN or carrier targeting, SOCKS5 (Rayobyte's residential gateway lacks it), and managed products such as Web Unlocker and the SERP API. Enterprise compliance needs also favour Bright Data."
+      "text": "Rayobyte is the better value for most residential scraping: $35 for 10 GB against $80 at Bright Data's list price, about $200 for 100 GB against a $499 minimum plan, $0.90/GB at a terabyte, and traffic that never expires. Bright Data is the better choice for hardened targets, precise ZIP, ASN or carrier targeting, SOCKS5 (Rayobyte's residential gateway lacks it), and managed products such as Web Unlocker and the SERP API. Enterprise compliance needs also favour Bright Data."
     },
     {
       "type": "paragraph",
-      "text": "Bright Data and Rayobyte both sell residential, datacenter, ISP and mobile proxies, but at very different price points. Bright Data is the premium, enterprise-grade platform with deep targeting and managed unblocking products. Rayobyte is a US-based value provider whose non-expiring residential traffic falls to $0.90__YEAR2027_KEEP_2__ at a terabyte. This comparison shows when Bright Data's extra capabilities justify a large price premium and when Rayobyte is the smarter buy."
+      "text": "Bright Data and Rayobyte both sell residential, datacenter, ISP and mobile proxies, but at very different price points. Bright Data is the premium, enterprise-grade platform with deep targeting and managed unblocking products. Rayobyte is a US-based value provider whose non-expiring residential traffic falls to $0.90/GB at a terabyte. This comparison shows when Bright Data's extra capabilities justify a large price premium and when Rayobyte is the smarter buy."
     },
     {
       "type": "heading",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_3__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$3.50__YEAR2027_KEEP_4__ (1-49 GB)"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$3.50/GB (1-49 GB)"
         ],
         [
           "Cost for 10 GB",
           "$80 PAYG list (about $40 when the half-price promo runs)",
-          "$35 ($3.50__YEAR2027_KEEP_5__)"
+          "$35 ($3.50/GB)"
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_6__)",
-          "$200 ($2__YEAR2027_KEEP_7__ in the 50-249 GB band)"
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
+          "$200 ($2/GB in the 50-249 GB band)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_8__ on its largest public monthly plan",
-          "$0.90__YEAR2027_KEEP_9__ at 1-5 TB"
+          "$2.50/GB on its largest public monthly plan",
+          "$0.90/GB at 1-5 TB"
         ],
         [
           "Billing model",
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte combines one of the strongest datacenter proxy catalogs with a simple residential offer. Residential traffic is bought in volume bands, from $3.50__YEAR2027_KEEP_10__ below 50 GB down to $0.90__YEAR2027_KEEP_11__ at a terabyte, and it never expires. Users often praise its human support team. The trade-offs are HTTP-only residential access and limited public data on pool size."
+      "text": "Rayobyte combines one of the strongest datacenter proxy catalogs with a simple residential offer. Residential traffic is bought in volume bands, from $3.50/GB below 50 GB down to $0.90/GB at a terabyte, and it never expires. Users often praise its human support team. The trade-offs are HTTP-only residential access and limited public data on pool size."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Non-expiring residential traffic; Steep volume discounts down to $0.90__YEAR2027_KEEP_12__ Excellent datacenter and ISP catalog; Well-regarded human support. Weak spots: No SOCKS5 or UDP on residential; Pool size not prominently published; Fewer advanced targeting options than enterprise providers."
+      "text": "Strengths: Non-expiring residential traffic; Steep volume discounts down to $0.90/GB; Excellent datacenter and ISP catalog; Well-regarded human support. Weak spots: No SOCKS5 or UDP on residential; Pool size not prominently published; Fewer advanced targeting options than enterprise providers."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_13__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_14__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_15__) and fall to around $2.50__YEAR2027_KEEP_16__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte prices residential traffic in four pay-as-you-go bands: $3.50__YEAR2027_KEEP_17__ for 1-49 GB, $2__YEAR2027_KEEP_18__ for 50-249 GB, $1.50__YEAR2027_KEEP_19__ for 250-999 GB and $0.90__YEAR2027_KEEP_20__ for 1-5 TB. Traffic does not expire."
+      "text": "Rayobyte prices residential traffic in four pay-as-you-go bands: $3.50/GB for 1-49 GB, $2/GB for 50-249 GB, $1.50/GB for 250-999 GB and $0.90/GB for 1-5 TB. Traffic does not expire."
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tight budgets: Rayobyte. Rayobyte has the edge here. Why: $2__YEAR2027_KEEP_21__ from 50 GB and $0.90__YEAR2027_KEEP_22__ at a terabyte. How Bright Data compares: its list price is the highest in this comparison."
+      "text": "Tight budgets: Rayobyte. Rayobyte has the edge here. Why: $2/GB from 50 GB and $0.90/GB at a terabyte. How Bright Data compares: its list price is the highest in this comparison."
     },
     {
       "type": "heading",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is Bright Data or Rayobyte cheaper?",
-      "a": "For small volumes Rayobyte is cheaper: about $35 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_23__ on its largest public monthly plan and Rayobyte's is $0.90__YEAR2027_KEEP_24__ at 1-5 TB. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Rayobyte is cheaper: about $35 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and Rayobyte's is $0.90/GB at 1-5 TB. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or Rayobyte?",
@@ -296,8 +296,8 @@
       "a": "Rayobyte is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; Rayobyte is best for mid-to-high volume scraping on a budget."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_26__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Rayobyte is the better value for most residential scraping: $35 for 10 GB against $80 at Bright Data's list price, about $200 for 100 GB against a $499 minimum plan, $0.90__YEAR2027_KEEP_25__ at a terabyte, and traffic that never expires. Bright Data is the better choice for hardened targets, precise ZIP, ASN or carrier targeting, SOCKS5 (Rayobyte's residential gateway lacks it), and managed products such as Web Unlocker and the SERP API. Enterprise compliance needs also favour Bright Data.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Rayobyte is the better value for most residential scraping: $35 for 10 GB against $80 at Bright Data's list price, about $200 for 100 GB against a $499 minimum plan, $0.90/GB at a terabyte, and traffic that never expires. Bright Data is the better choice for hardened targets, precise ZIP, ASN or carrier targeting, SOCKS5 (Rayobyte's residential gateway lacks it), and managed products such as Web Unlocker and the SERP API. Enterprise compliance needs also favour Bright Data.",
   "wordCount": 1736
 }

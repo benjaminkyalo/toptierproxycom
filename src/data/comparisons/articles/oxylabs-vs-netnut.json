@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs is the strongest enterprise replacement for NetNut: its 175M+ residential pool, published 99.95% success rate, dedicated ISP and datacenter proxies and Web Scraper API cover everything NetNut sold, and its formal ethical-sourcing documentation answers the question NetNut's collapse raised. It costs more at entry ($8__YEAR2027_KEEP_1__ pay-as-you-go), but its Corporate plan reaches $2.50__YEAR2027_KEEP_2__, in the same range NetNut charged at volume. For enterprise scraping and ad-verification teams, it is the lowest-risk move."
+      "text": "Oxylabs is the strongest enterprise replacement for NetNut: its 175M+ residential pool, published 99.95% success rate, dedicated ISP and datacenter proxies and Web Scraper API cover everything NetNut sold, and its formal ethical-sourcing documentation answers the question NetNut's collapse raised. It costs more at entry ($8/GB pay-as-you-go), but its Corporate plan reaches $2.50/GB, in the same range NetNut charged at volume. For enterprise scraping and ad-verification teams, it is the lowest-risk move."
     },
     {
       "type": "paragraph",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_33__ the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -40,31 +40,31 @@
         [
           "Residential pool (advertised)",
           "175M+",
-          "Unavailable since __YEAR2027_KEEP_34__"
+          "Unavailable since July 2026"
         ],
         [
           "Countries",
           "195",
-          "n__YEAR2027_KEEP_3__"
+          "n/a"
         ],
         [
           "Targeting",
           "Country, state, city, ZIP and ASN",
-          "n__YEAR2027_KEEP_4__"
+          "n/a"
         ],
         [
           "Protocols",
           "HTTP, HTTPS, SOCKS5",
-          "n__YEAR2027_KEEP_5__"
+          "n/a"
         ],
         [
           "Sessions",
           "Rotating and sticky sessions on residential and mobile",
-          "n__YEAR2027_KEEP_6__"
+          "n/a"
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_7__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_8__)",
+          "$8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)",
           "Unavailable"
         ],
         [
@@ -79,8 +79,8 @@
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_9__ on the $2,500__YEAR2027_KEEP_10__ Corporate plan",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_11__ on larger plans"
+          "$2.50/GB on the $2,500/month Corporate plan",
+          "Formerly about $1.87-$3.53/GB on larger plans"
         ],
         [
           "Billing model",
@@ -90,12 +90,12 @@
         [
           "Unused traffic",
           "Monthly plan allowances reset each cycle",
-          "n__YEAR2027_KEEP_12__"
+          "n/a"
         ],
         [
           "Trial",
           "Residential trial arranged through sales, once per customer",
-          "n__YEAR2027_KEEP_13__"
+          "n/a"
         ],
         [
           "Other products",
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs sells enterprise-grade proxy infrastructure with a strong reputation among large scraping teams. Its residential network is one of the two largest on the market (175M+ advertised IPs, 195 locations), targeting reaches city, ZIP and ASN level, and its scraper APIs bundle rendering and parsing so you buy results rather than gigabytes. The weak spot for smaller buyers is entry cost: pay-as-you-go runs $8__YEAR2027_KEEP_14__ and the cheapest monthly rate needs a $2,500 commitment."
+      "text": "Oxylabs sells enterprise-grade proxy infrastructure with a strong reputation among large scraping teams. Its residential network is one of the two largest on the market (175M+ advertised IPs, 195 locations), targeting reaches city, ZIP and ASN level, and its scraper APIs bundle rendering and parsing so you buy results rather than gigabytes. The weak spot for smaller buyers is entry cost: pay-as-you-go runs $8/GB and the cheapest monthly rate needs a $2,500 commitment."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8__YEAR2027_KEEP_15__ PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
+      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8/GB PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs charges $8__YEAR2027_KEEP_16__ pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6__YEAR2027_KEEP_17__) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50__YEAR2027_KEEP_18__ on the $2,500__YEAR2027_KEEP_19__ Corporate plan. Mobile traffic starts at $7.50__YEAR2027_KEEP_20__"
+      "text": "Oxylabs charges $8/GB pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6/GB) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50/GB on the $2,500/month Corporate plan. Mobile traffic starts at $7.50/GB."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Oxylabs: 10 GB comes to $80 PAYG, or $100 Basic plan for 20 GB, and 100 GB comes to mid-tier plans priced inside the dashboard. NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_21__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Oxylabs: 10 GB comes to $80 PAYG, or $100 Basic plan for 20 GB, and 100 GB comes to mid-tier plans priced inside the dashboard. NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Oxylabs is strongest for large scraping pipelines with steady volume and teams that want a managed scraper API option, starts at $8__YEAR2027_KEEP_22__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_23__), and offers residential trial arranged through sales, once per customer. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Oxylabs is strongest for large scraping pipelines with steady volume and teams that want a managed scraper API option, starts at $8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB), and offers residential trial arranged through sales, once per customer. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "Oxylabs vs NetNut (2027)",
   "subtitle": "NetNut Is Offline: Oxylabs as the Enterprise Replacement",
   "seoTitle": "Oxylabs vs NetNut (2027): NetNut Is Offline - Use Oxylabs?",
-  "description": "NetNut was seized in __YEAR2027_KEEP_35__. See how Oxylabs compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Oxylabs compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "oxylabs vs netnut , oxylabs vs netnut 2027, oxylabs vs netnut pricing, oxylabs vs netnut comparison",
   "pageEnd": 277,
   "slug": "oxylabs-vs-netnut",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is Oxylabs a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Oxylabs is best for large scraping pipelines with steady volume and teams that want a managed scraper API option. It starts at $8__YEAR2027_KEEP_24__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_25__)."
+      "a": "Yes, for most former NetNut use cases. Oxylabs is best for large scraping pipelines with steady volume and teams that want a managed scraper API option. It starts at $8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)."
     },
     {
       "q": "How much does Oxylabs cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_26__ Oxylabs starts at $8__YEAR2027_KEEP_27__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_28__), and its best published rate is $2.50__YEAR2027_KEEP_29__ on the $2,500__YEAR2027_KEEP_30__ Corporate plan."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Oxylabs starts at $8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB), and its best published rate is $2.50/GB on the $2,500/month Corporate plan."
     },
     {
       "q": "Does Oxylabs support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "Residential trial arranged through sales, once per customer."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_36__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Oxylabs is the strongest enterprise replacement for NetNut: its 175M+ residential pool, published 99.95% success rate, dedicated ISP and datacenter proxies and Web Scraper API cover everything NetNut sold, and its formal ethical-sourcing documentation answers the question NetNut's collapse raised. It costs more at entry ($8__YEAR2027_KEEP_31__ pay-as-you-go), but its Corporate plan reaches $2.50__YEAR2027_KEEP_32__, in the same range NetNut charged at volume. For enterprise scraping and ad-verification teams, it is the lowest-risk move.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Oxylabs is the strongest enterprise replacement for NetNut: its 175M+ residential pool, published 99.95% success rate, dedicated ISP and datacenter proxies and Web Scraper API cover everything NetNut sold, and its formal ethical-sourcing documentation answers the question NetNut's collapse raised. It costs more at entry ($8/GB pay-as-you-go), but its Corporate plan reaches $2.50/GB, in the same range NetNut charged at volume. For enterprise scraping and ad-verification teams, it is the lowest-risk move.",
   "wordCount": 1600
 }

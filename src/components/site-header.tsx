@@ -1,49 +1,49 @@
-import { Link } from "@tanstack__YEAR2027_KEEP_0__";
+import { Link } from "@tanstack/react-router";
 import { Triangle, Menu, X, ChevronDown } from "lucide-react";
 import { useState, useRef } from "react";
-import { providers } from "@__YEAR2027_KEEP_1__";
-import { guides } from "@__YEAR2027_KEEP_2__";
-import { countries } from "@__YEAR2027_KEEP_3__";
-import { useCases } from "@__YEAR2027_KEEP_4__";
+import { providers } from "@/data/providers";
+import { guides } from "@/data/guides";
+import { countries } from "@/data/countries";
+import { useCases } from "@/data/use-cases";
 
 type DropItem = { to: string; label: string; params?: Record<string, string> };
 
 const providerReviewItems = providers
   .slice(0, 12)
-  .map((p): DropItem => ({ to: "__YEAR2027_KEEP_5__", params: { slug: p.slug }, label: `${p.name} Review` }));
+  .map((p): DropItem => ({ to: "/reviews/$slug", params: { slug: p.slug }, label: `${p.name} Review` }));
 
 const reviewItems: DropItem[] = [
   ...providerReviewItems.slice(0, 1),
-  { to: "__YEAR2027_KEEP_6__", label: "Live Proxies Review" },
+  { to: "/live-proxies-review", label: "Live Proxies Review" },
   ...providerReviewItems.slice(1),
-  { to: "__YEAR2027_KEEP_7__", label: "Thordata Review" },
-  { to: "__YEAR2027_KEEP_8__", label: "Proxy-Seller Review" },
-  { to: "__YEAR2027_KEEP_9__", label: "PROXYS.IO Review" },
+  { to: "/thordata-review", label: "Thordata Review" },
+  { to: "/proxy-seller-review", label: "Proxy-Seller Review" },
+  { to: "/proxys-io-review", label: "PROXYS.IO Review" },
 
 ];
 
 const guideItems: DropItem[] = guides
   .slice(0, 10)
-  .map((g) => ({ to: "__YEAR2027_KEEP_10__", params: { slug: g.slug }, label: g.title }));
+  .map((g) => ({ to: "/guides/$slug", params: { slug: g.slug }, label: g.title }));
 
 const countryItems: DropItem[] = countries
   .slice(0, 14)
-  .map((c) => ({ to: "__YEAR2027_KEEP_11__", params: { slug: c.slug }, label: c.name }));
+  .map((c) => ({ to: "/countries/$slug", params: { slug: c.slug }, label: c.name }));
 
 const useCaseItems: DropItem[] = useCases
   .slice(0, 10)
-  .map((u) => ({ to: "__YEAR2027_KEEP_12__", params: { slug: u.slug }, label: u.title.replace(__YEAR2027_KEEP_13__ 2027.*__YEAR2027_KEEP_14__, "").replace(__YEAR2027_KEEP_15__ Proxies for /, "") }));
+  .map((u) => ({ to: "/use-cases/$slug", params: { slug: u.slug }, label: u.title.replace(/\s*in 2027.*/i, "").replace(/^Best Proxies for /, "") }));
 
 const nav: { to: string; label: string; items?: DropItem[] }[] = [
-  { to: "__YEAR2027_KEEP_16__", label: "Reviews", items: reviewItems },
-  { to: "__YEAR2027_KEEP_17__", label: "Guides", items: guideItems },
-  { to: "__YEAR2027_KEEP_18__", label: "Countries", items: countryItems },
-  { to: "__YEAR2027_KEEP_19__", label: "Use Cases", items: useCaseItems },
-  { to: "__YEAR2027_KEEP_20__", label: "Sponsors" },
-  { to: "__YEAR2027_KEEP_21__", label: "Compare" },
-  { to: "__YEAR2027_KEEP_22__", label: "Benchmark" },
+  { to: "/reviews", label: "Reviews", items: reviewItems },
+  { to: "/guides", label: "Guides", items: guideItems },
+  { to: "/countries", label: "Countries", items: countryItems },
+  { to: "/use-cases", label: "Use Cases", items: useCaseItems },
+  { to: "/sponsors", label: "Sponsors" },
+  { to: "/compare", label: "Compare" },
+  { to: "/proxy-benchmark-report", label: "Benchmark" },
 
-  { to: "__YEAR2027_KEEP_23__", label: "Blog" },
+  { to: "/blog", label: "Blog" },
 ];
 
 export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" }) {
@@ -65,9 +65,9 @@ export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" })
         <Link to="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
           <Triangle className="h-6 w-6 fill-current" strokeWidth={1.5} />
           <span className="text-xl font-bold tracking-tight">
-            ToptierProxy<span className="font-normal opacity-80">.com<__YEAR2027_KEEP_24__>
-          <__YEAR2027_KEEP_25__>
-        <__YEAR2027_KEEP_26__>
+            ToptierProxy<span className="font-normal opacity-80">.com</span>
+          </span>
+        </Link>
         <nav className="hidden items-center gap-7 md:flex">
           {nav.map((item) => (
             <div
@@ -83,13 +83,13 @@ export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" })
               >
                 {item.label}
                 {item.items && <ChevronDown className="h-3.5 w-3.5" />}
-              <__YEAR2027_KEEP_27__>
+              </Link>
               {item.items && openDrop === item.to && (
                 <div className="fixed left-4 right-4 top-[68px] z-50 mx-auto max-w-6xl">
                   <div className="rounded-md border border-border bg-white text-foreground shadow-xl">
                     <div className="border-b border-border px-6 py-3">
-                      <p className="text-xs font-bold uppercase tracking-widest text-primary">{item.label}<__YEAR2027_KEEP_28__>
-                    <__YEAR2027_KEEP_29__>
+                      <p className="text-xs font-bold uppercase tracking-widest text-primary">{item.label}</p>
+                    </div>
                     <ul className="grid max-h-[60vh] grid-cols-2 gap-x-2 gap-y-1 overflow-y-auto p-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
                       {item.items.map((sub) => (
                         <li key={sub.label}>
@@ -100,10 +100,10 @@ export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" })
                             className="block rounded px-3 py-2 text-sm font-medium text-primary hover:bg-muted hover:underline"
                           >
                             {sub.label}
-                          <__YEAR2027_KEEP_30__>
-                        <__YEAR2027_KEEP_31__>
+                          </Link>
+                        </li>
                       ))}
-                    <__YEAR2027_KEEP_32__>
+                    </ul>
                     <div className="border-t border-border px-6 py-3">
                       <Link
                         to={item.to}
@@ -111,26 +111,26 @@ export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" })
                         className="text-sm font-bold text-primary hover:underline"
                       >
                         See all {item.label.toLowerCase()} →
-                      <__YEAR2027_KEEP_33__>
-                    <__YEAR2027_KEEP_34__>
-                  <__YEAR2027_KEEP_35__>
-                <__YEAR2027_KEEP_36__>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
               )}
-            <__YEAR2027_KEEP_37__>
+            </div>
           ))}
-        <__YEAR2027_KEEP_38__>
+        </nav>
         <button
           type="button"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-current__YEAR2027_KEEP_39__ md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-current/20 md:hidden"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        <__YEAR2027_KEEP_40__>
-      <__YEAR2027_KEEP_41__>
+        </button>
+      </div>
       {open && (
-        <nav className="border-t border-current__YEAR2027_KEEP_42__ md:hidden">
+        <nav className="border-t border-current/10 md:hidden">
           <div className="mx-auto flex max-w-7xl flex-col px-6 py-3">
             {nav.map((item) => (
               <Link
@@ -141,11 +141,11 @@ export function SiteHeader({ variant = "navy" }: { variant?: "navy" | "white" })
                 activeProps={{ className: "underline underline-offset-4" }}
               >
                 {item.label}
-              <__YEAR2027_KEEP_43__>
+              </Link>
             ))}
-          <__YEAR2027_KEEP_44__>
-        <__YEAR2027_KEEP_45__>
+          </div>
+        </nav>
       )}
-    <__YEAR2027_KEEP_46__>
+    </header>
   );
 }

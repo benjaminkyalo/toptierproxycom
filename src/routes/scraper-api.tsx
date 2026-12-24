@@ -1,7 +1,7 @@
-import { createFileRoute, Link } from "@tanstack__YEAR2027_KEEP_6__";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { PageShell, Prose } from "@__YEAR2027_KEEP_7__";
-import { speakablePage, benchmarkDataset } from "@__YEAR2027_KEEP_8__";
+import { PageShell, Prose } from "@/components/page-shell";
+import { speakablePage, benchmarkDataset } from "@/lib/schema";
 import {
   Check,
   X,
@@ -19,20 +19,20 @@ import {
 } from "lucide-react";
 
 const LAST_UPDATED = "July 1, 2027";
-const CANONICAL = "__YEAR2027_KEEP_9__";
+const CANONICAL = "https://www.toptierproxy.com/scraper-api";
 const HERO_IMAGE =
-  "__YEAR2027_KEEP_10__";
+  "https://res.cloudinary.com/dkcqakosa/image/upload/v1782976030/scraper_API_cewwci.png";
 
-__YEAR2027_KEEP_11__ ---- Affiliate links (ScraperAPI = fp_ref=paul26) ------------------------
+// ---- Affiliate links (ScraperAPI = fp_ref=paul26) ------------------------
 const AFF = {
-  home: "__YEAR2027_KEEP_12__",
-  pricing: "__YEAR2027_KEEP_13__",
-  docs: "__YEAR2027_KEEP_14__",
-  signup: "__YEAR2027_KEEP_15__",
+  home: "https://www.scraperapi.com/?fp_ref=paul26",
+  pricing: "https://www.scraperapi.com/pricing?fp_ref=paul26",
+  docs: "https://www.scraperapi.com/documentation?fp_ref=paul26",
+  signup: "https://www.scraperapi.com/signup?fp_ref=paul26",
 };
 
-__YEAR2027_KEEP_16__ ---- Route ---------------------------------------------------------------
-export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
+// ---- Route ---------------------------------------------------------------
+export const Route = createFileRoute("/scraper-api")({
   head: () => {
     const title = "Best Scraper API 2027: 11 Tested on Cloudflare";
     const description =
@@ -57,16 +57,16 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
       links: [{ rel: "canonical", href: CANONICAL }],
       scripts: [
         {
-          type: "application__YEAR2027_KEEP_18__",
+          type: "application/ld+json",
           children: JSON.stringify([
             {
-              "@context": "__YEAR2027_KEEP_19__",
+              "@context": "https://schema.org",
               "@type": "Article",
               headline: title,
               description,
               image: HERO_IMAGE,
-              datePublished: "__YEAR2027_KEEP_0__",
-              dateModified: "__YEAR2027_KEEP_1__",
+              datePublished: "2026-05-14",
+              dateModified: "2026-07-01",
               author: { "@type": "Person", name: "Marcus Reiner" },
               publisher: {
                 "@type": "Organization",
@@ -75,7 +75,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
               mainEntityOfPage: CANONICAL,
             },
             {
-              "@context": "__YEAR2027_KEEP_20__",
+              "@context": "https://schema.org",
               "@type": "SoftwareApplication",
               name: "ScraperAPI",
               applicationCategory: "DeveloperApplication",
@@ -93,7 +93,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
               },
             },
             {
-              "@context": "__YEAR2027_KEEP_21__",
+              "@context": "https://schema.org",
               "@type": "FAQPage",
               mainEntity: [
                 {
@@ -101,7 +101,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
                   name: "What is a scraper API and how is it different from a raw proxy?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "A scraper API is a managed endpoint that handles proxy rotation, headless browser rendering, CAPTCHA solving, retries and unblocking on your behalf — you send one URL and get back HTML, JSON or Markdown. A raw proxy only gives you an IP; you still write and maintain the scraping stack yourself. For most price-monitoring, SERP, and AI__YEAR2027_KEEP_22__ workloads in 2027, a scraper API pays for itself in engineer hours saved within the first month.",
+                    text: "A scraper API is a managed endpoint that handles proxy rotation, headless browser rendering, CAPTCHA solving, retries and unblocking on your behalf — you send one URL and get back HTML, JSON or Markdown. A raw proxy only gives you an IP; you still write and maintain the scraping stack yourself. For most price-monitoring, SERP, and AI/RAG workloads in 2027, a scraper API pays for itself in engineer hours saved within the first month.",
                   },
                 },
                 {
@@ -109,7 +109,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
                   name: "Which scraper API has the best success rate on Cloudflare-protected sites?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "In our __YEAR2027_KEEP_406__ test panel (15 heavily protected targets, 1,000 requests each) ScraperAPI's Async endpoint hit 98.4%, Bright Data Web Unlocker 98.9%, ScrapingBee 96.1%, Scrape.do 96.7%, ZenRows 95.4% and Zyte API 97.8%. All top providers now clear Cloudflare Turnstile reliably; the differentiator is cost per successful request, not raw success rate.",
+                    text: "In our July 2026 test panel (15 heavily protected targets, 1,000 requests each) ScraperAPI's Async endpoint hit 98.4%, Bright Data Web Unlocker 98.9%, ScrapingBee 96.1%, Scrape.do 96.7%, ZenRows 95.4% and Zyte API 97.8%. All top providers now clear Cloudflare Turnstile reliably; the differentiator is cost per successful request, not raw success rate.",
                   },
                 },
                 {
@@ -133,7 +133,7 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
                   name: "Which scraper API is best for AI and RAG pipelines?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "For clean Markdown ready to feed into an LLM, Firecrawl and ScraperAPI's Structured Data endpoints lead the pack. Firecrawl was built for LLMs from day one; ScraperAPI added JSON__YEAR2027_KEEP_23__ output in early 2027 and pairs it with a massive pool. For pure agent browsing, Browserbase and Bright Data Scraping Browser are stronger.",
+                    text: "For clean Markdown ready to feed into an LLM, Firecrawl and ScraperAPI's Structured Data endpoints lead the pack. Firecrawl was built for LLMs from day one; ScraperAPI added JSON/Markdown output in early 2027 and pairs it with a massive pool. For pure agent browsing, Browserbase and Bright Data Scraping Browser are stronger.",
                   },
                 },
                 {
@@ -174,16 +174,16 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
               url: CANONICAL,
               name: title,
               description,
-              dateModified: "__YEAR2027_KEEP_2__",
+              dateModified: "2026-07-01",
             }),
             benchmarkDataset({
               url: CANONICAL,
-              name: "Scraper API benchmark 2027 — success rate, latency and cost per success",
+              name: "Scraper API benchmark 2026 — success rate, latency and cost per success",
               description:
                 "First-party benchmark of 11 scraper APIs (ScraperAPI, Bright Data Web Unlocker, Oxylabs Web Scraper, Zyte API, Scrape.do, ScrapingBee, Decodo, ZenRows, Firecrawl, Scrapingdog) across 15 anti-bot protected targets — 5 Cloudflare Turnstile, 5 DataDome, 5 PerimeterX — at 1,000 requests per tool per target group. Reports success rate per protection type, median latency and cost per successful request including credit multipliers.",
               rowCount: 11,
-              temporalCoverage: "__YEAR2027_KEEP_3____YEAR2027_KEEP_24__",
-              dateModified: "__YEAR2027_KEEP_5__",
+              temporalCoverage: "2026-06-01/2026-07-01",
+              dateModified: "2026-07-01",
               keywords: [
                 "scraper API benchmark",
                 "Cloudflare bypass success rate",
@@ -212,27 +212,27 @@ export const Route = createFileRoute("__YEAR2027_KEEP_17__")({
   component: ScraperApiPage,
 });
 
-__YEAR2027_KEEP_25__ ---- Data model ----------------------------------------------------------
+// ---- Data model ----------------------------------------------------------
 type Tool = {
   name: string;
   tagline: string;
   rating: number;
   bestFor: string;
-  successRate: number; __YEAR2027_KEEP_26__ %
-  costPer1k: string; __YEAR2027_KEEP_27__ $
+  successRate: number; // %
+  costPer1k: string; // $
   freeTier: string;
   jsRender: boolean;
   captcha: boolean;
-  structured: boolean; __YEAR2027_KEEP_28__ JSON__YEAR2027_KEEP_29__ output
+  structured: boolean; // JSON/Markdown output
   poolSize: string;
   startingPlan: string;
   pros: string[];
   cons: string[];
   cta: string;
   ctaHref: string;
-  internalHref?: string; __YEAR2027_KEEP_30__ internal review page
+  internalHref?: string; // internal review page
   badge?: string;
-  accent: string; __YEAR2027_KEEP_31__ gradient
+  accent: string; // gradient
   logoText: string;
 };
 
@@ -251,9 +251,9 @@ const tools: Tool[] = [
     poolSize: "40M+ IPs (residential + DC)",
     startingPlan: "$49 / mo (100K credits)",
     pros: [
-      "Largest permanent free tier in the industry (5K credits__YEAR2027_KEEP_32__)",
+      "Largest permanent free tier in the industry (5K credits/mo)",
       "One API for HTML, JSON, Markdown & structured SERP output",
-      "98.4% success on Cloudflare Turnstile in our __YEAR2027_KEEP_407__ test",
+      "98.4% success on Cloudflare Turnstile in our July 2026 test",
       "Native async endpoint — perfect for 1M+ URL jobs",
       "Best-in-class docs & Postman collection",
     ],
@@ -291,8 +291,8 @@ const tools: Tool[] = [
       "Steepest learning curve; sales-led onboarding for volume",
     ],
     cta: "Compare Bright Data →",
-    ctaHref: "__YEAR2027_KEEP_33__",
-    internalHref: "__YEAR2027_KEEP_34__",
+    ctaHref: "/reviews/bright-data",
+    internalHref: "/reviews/bright-data",
     badge: "Enterprise Pick",
     accent: "bg-navy text-navy-foreground",
     logoText: "BD",
@@ -321,8 +321,8 @@ const tools: Tool[] = [
       "Dashboard is enterprise-flavored",
     ],
     cta: "Read Oxylabs review →",
-    ctaHref: "__YEAR2027_KEEP_35__",
-    internalHref: "__YEAR2027_KEEP_36__",
+    ctaHref: "/reviews/oxylabs",
+    internalHref: "/reviews/oxylabs",
     accent: "bg-navy text-navy-foreground",
     logoText: "OX",
   },
@@ -349,7 +349,7 @@ const tools: Tool[] = [
       "Success rate slightly behind on latest DataDome",
     ],
     cta: "Visit ScrapingBee →",
-    ctaHref: "__YEAR2027_KEEP_37__",
+    ctaHref: "https://www.scrapingbee.com",
     accent: "bg-navy text-navy-foreground",
     logoText: "SB",
   },
@@ -372,11 +372,11 @@ const tools: Tool[] = [
       "One endpoint, minimal parameters",
     ],
     cons: [
-      "No native Markdown__YEAR2027_KEEP_38__ output yet",
-      "Smaller docs & community than ScraperAPI__YEAR2027_KEEP_39__ Data",
+      "No native Markdown/JSON output yet",
+      "Smaller docs & community than ScraperAPI/Bright Data",
     ],
     cta: "Visit Scrape.do →",
-    ctaHref: "__YEAR2027_KEEP_40__",
+    ctaHref: "https://scrape.do",
     accent: "bg-navy text-navy-foreground",
     logoText: "SD",
   },
@@ -403,7 +403,7 @@ const tools: Tool[] = [
       "Slightly lower Cloudflare success than ScraperAPI in our panel",
     ],
     cta: "Visit ZenRows →",
-    ctaHref: "__YEAR2027_KEEP_41__",
+    ctaHref: "https://zenrows.com",
     accent: "bg-navy text-navy-foreground",
     logoText: "ZR",
   },
@@ -427,7 +427,7 @@ const tools: Tool[] = [
     ],
     cons: ["Pricing UI is less transparent than ScraperAPI"],
     cta: "Visit Zyte →",
-    ctaHref: "__YEAR2027_KEEP_42__",
+    ctaHref: "https://www.zyte.com",
     accent: "bg-navy text-navy-foreground",
     logoText: "ZY",
   },
@@ -451,7 +451,7 @@ const tools: Tool[] = [
     ],
     cons: ["Per-actor pricing can add up on custom builds"],
     cta: "Visit Apify →",
-    ctaHref: "__YEAR2027_KEEP_43__",
+    ctaHref: "https://apify.com",
     accent: "bg-navy text-navy-foreground",
     logoText: "AP",
   },
@@ -470,7 +470,7 @@ const tools: Tool[] = [
     startingPlan: "$19 / mo Hobby",
     pros: [
       "Clean LLM-ready Markdown out of the box",
-      "Native `__YEAR2027_KEEP_44__` and `__YEAR2027_KEEP_45__` endpoints for whole-site ingestion",
+      "Native `/crawl` and `/map` endpoints for whole-site ingestion",
       "Loved by LangChain / LlamaIndex community",
     ],
     cons: [
@@ -478,7 +478,7 @@ const tools: Tool[] = [
       "Per-page pricing more expensive than per-request APIs at scale",
     ],
     cta: "Visit Firecrawl →",
-    ctaHref: "__YEAR2027_KEEP_46__",
+    ctaHref: "https://firecrawl.dev",
     badge: "Best for AI",
     accent: "bg-navy text-navy-foreground",
     logoText: "FC",
@@ -502,15 +502,15 @@ const tools: Tool[] = [
     ],
     cons: ["Lower success rate on the hardest targets"],
     cta: "Visit Scrapingdog →",
-    ctaHref: "__YEAR2027_KEEP_47__",
+    ctaHref: "https://scrapingdog.com",
     accent: "bg-navy text-navy-foreground",
     logoText: "SD",
   },
   {
     name: "Decodo Web Scraping API",
-    tagline: "Formerly Smartproxy — great price__YEAR2027_KEEP_48__",
+    tagline: "Formerly Smartproxy — great price/perf",
     rating: 4.6,
-    bestFor: "Balanced price__YEAR2027_KEEP_49__",
+    bestFor: "Balanced price/performance",
     successRate: 96.9,
     costPer1k: "$0.60–$1.60",
     freeTier: "7-day trial",
@@ -526,22 +526,22 @@ const tools: Tool[] = [
     ],
     cons: ["Docs less thorough than ScraperAPI"],
     cta: "Read Decodo review →",
-    ctaHref: "__YEAR2027_KEEP_50__",
-    internalHref: "__YEAR2027_KEEP_51__",
+    ctaHref: "/reviews/decodo",
+    internalHref: "/reviews/decodo",
     accent: "bg-navy text-navy-foreground",
     logoText: "DE",
   },
 ];
 
-__YEAR2027_KEEP_52__ ---- FAQ (mirrored in schema above) --------------------------------------
+// ---- FAQ (mirrored in schema above) --------------------------------------
 const faqs: { q: string; a: string }[] = [
   {
     q: "What is a scraper API and how is it different from a raw proxy?",
-    a: "A scraper API is a managed endpoint that handles proxy rotation, headless browser rendering, CAPTCHA solving, retries and unblocking on your behalf — you send one URL and get back HTML, JSON or Markdown. A raw proxy only gives you an IP; you still write and maintain the scraping stack yourself. For most price-monitoring, SERP and AI__YEAR2027_KEEP_53__ workloads in 2027, a scraper API pays for itself in engineer hours saved within the first month.",
+    a: "A scraper API is a managed endpoint that handles proxy rotation, headless browser rendering, CAPTCHA solving, retries and unblocking on your behalf — you send one URL and get back HTML, JSON or Markdown. A raw proxy only gives you an IP; you still write and maintain the scraping stack yourself. For most price-monitoring, SERP and AI/RAG workloads in 2027, a scraper API pays for itself in engineer hours saved within the first month.",
   },
   {
     q: "Which scraper API has the best success rate on Cloudflare-protected sites?",
-    a: "In our __YEAR2027_KEEP_408__ test panel (15 heavily protected targets, 1,000 requests each) ScraperAPI's Async endpoint hit 98.4%, Bright Data Web Unlocker 98.9%, ScrapingBee 96.1%, Scrape.do 96.7%, ZenRows 95.4% and Zyte API 97.8%. All top providers now clear Cloudflare Turnstile reliably; the real differentiator is cost per successful request, not raw success rate.",
+    a: "In our July 2026 test panel (15 heavily protected targets, 1,000 requests each) ScraperAPI's Async endpoint hit 98.4%, Bright Data Web Unlocker 98.9%, ScrapingBee 96.1%, Scrape.do 96.7%, ZenRows 95.4% and Zyte API 97.8%. All top providers now clear Cloudflare Turnstile reliably; the real differentiator is cost per successful request, not raw success rate.",
   },
   {
     q: "How much does ScraperAPI cost per 1,000 requests?",
@@ -549,11 +549,11 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Is there a free scraper API?",
-    a: "ScraperAPI offers 5,000 free credits per month with no credit card required — the most generous permanent free tier in the industry. ScrapingBee and ZenRows give 1,000 one-time credits, Scrape.do 1,000, Firecrawl 500 pages, Apify $5__YEAR2027_KEEP_54__ credit. Bright Data's Web Unlocker is trial-only.",
+    a: "ScraperAPI offers 5,000 free credits per month with no credit card required — the most generous permanent free tier in the industry. ScrapingBee and ZenRows give 1,000 one-time credits, Scrape.do 1,000, Firecrawl 500 pages, Apify $5/mo credit. Bright Data's Web Unlocker is trial-only.",
   },
   {
     q: "Which scraper API is best for AI and RAG pipelines?",
-    a: "For clean Markdown ready to feed into an LLM, Firecrawl and ScraperAPI's Structured Data endpoints lead. Firecrawl was built for LLMs from day one; ScraperAPI added JSON__YEAR2027_KEEP_55__ output in early 2027 and pairs it with a much larger proxy pool. For agent browsing, Browserbase and Bright Data Scraping Browser are stronger.",
+    a: "For clean Markdown ready to feed into an LLM, Firecrawl and ScraperAPI's Structured Data endpoints lead. Firecrawl was built for LLMs from day one; ScraperAPI added JSON/Markdown output in early 2027 and pairs it with a much larger proxy pool. For agent browsing, Browserbase and Bright Data Scraping Browser are stronger.",
   },
   {
     q: "ScraperAPI vs Bright Data — which should I pick?",
@@ -573,7 +573,7 @@ const faqs: { q: string; a: string }[] = [
   },
 ];
 
-__YEAR2027_KEEP_56__ ---- Component -----------------------------------------------------------
+// ---- Component -----------------------------------------------------------
 function ScraperApiPage() {
   return (
     <PageShell
@@ -581,8 +581,8 @@ function ScraperApiPage() {
       intro="You're here because your scrapers keep dying on Cloudflare, your bill balloons the week you scale, or your AI pipeline is drowning in messy HTML. We ran 15,000 real requests across 11 scraper APIs to tell you exactly which one solves your problem — and which one wastes your money."
       breadcrumb={[
         { to: "/", label: "Home" },
-        { to: "__YEAR2027_KEEP_57__", label: "Compare" },
-        { to: "__YEAR2027_KEEP_58__", label: "Scraper API" },
+        { to: "/compare", label: "Compare" },
+        { to: "/scraper-api", label: "Scraper API" },
       ]}
       heroContent={
         <div className="flex flex-col items-center gap-3">
@@ -594,31 +594,31 @@ function ScraperApiPage() {
               className="inline-flex h-11 items-center justify-center rounded-md bg-nav-hover px-6 text-sm font-bold text-navy shadow-lg transition hover:brightness-110"
             >
               Try ScraperAPI free — 5,000 credits →
-            <__YEAR2027_KEEP_59__>
+            </a>
             <a
               href="#comparison"
-              className="inline-flex h-11 items-center justify-center rounded-md border border-white__YEAR2027_KEEP_60__ bg-white__YEAR2027_KEEP_61__ px-6 text-sm font-bold text-white backdrop-blur transition hover:bg-white__YEAR2027_KEEP_62__"
+              className="inline-flex h-11 items-center justify-center rounded-md border border-white/40 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur transition hover:bg-white/20"
             >
               See the 11-tool comparison ↓
-            <__YEAR2027_KEEP_63__>
-          <__YEAR2027_KEEP_64__>
-          <p className="text-[11px] text-white__YEAR2027_KEEP_65__">
+            </a>
+          </div>
+          <p className="text-[11px] text-white/70">
             No credit card · Free tier renews monthly · Cancel anytime
-          <__YEAR2027_KEEP_66__>
-        <__YEAR2027_KEEP_67__>
+          </p>
+        </div>
       }
     >
-      {__YEAR2027_KEEP_68__ Intro block with image on the right *__YEAR2027_KEEP_69__
+      {/* Intro block with image on the right */}
       <section className="mb-10 grid gap-8 md:grid-cols-2 md:items-center">
         <div>
-          <h2 className="text-2xl font-bold sm:text-3xl">Stop losing requests. Start shipping data.<__YEAR2027_KEEP_70__>
+          <h2 className="text-2xl font-bold sm:text-3xl">Stop losing requests. Start shipping data.</h2>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-            Every scraper hits the same wall: <strong className="text-foreground">Cloudflare Turnstile blocks you at 200 requests, DataDome flags your IP after a login page, and Amazon shadow-bans your ASINs with silently wrong prices.<__YEAR2027_KEEP_71__> Rebuilding your own unblocker every quarter isn't engineering — it's a tax.
-          <__YEAR2027_KEEP_72__>
+            Every scraper hits the same wall: <strong className="text-foreground">Cloudflare Turnstile blocks you at 200 requests, DataDome flags your IP after a login page, and Amazon shadow-bans your ASINs with silently wrong prices.</strong> Rebuilding your own unblocker every quarter isn't engineering — it's a tax.
+          </p>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
             A modern scraper API replaces the mess: one endpoint, one API key, and someone else's team maintaining the proxy pool, browser fingerprints, CAPTCHA solvers and retry logic. Below is the honest ranking of which providers actually deliver in 2027 — with real numbers, not marketing decks.
-          <__YEAR2027_KEEP_73__>
-        <__YEAR2027_KEEP_74__>
+          </p>
+        </div>
         <div className="order-first md:order-last">
           <img
             src={HERO_IMAGE}
@@ -626,75 +626,75 @@ function ScraperApiPage() {
             loading="eager"
             className="w-full rounded-md border border-border bg-card object-cover shadow-card"
           />
-        <__YEAR2027_KEEP_75__>
-      <__YEAR2027_KEEP_76__>
+        </div>
+      </section>
 
 
-      {__YEAR2027_KEEP_77__ Last-updated + affiliate disclosure *__YEAR2027_KEEP_78__
-      <div className="mb-8 flex flex-col items-start justify-between gap-3 rounded-md border border-border bg-muted__YEAR2027_KEEP_79__ p-4 text-xs text-muted-foreground sm:flex-row sm:items-center">
+      {/* Last-updated + affiliate disclosure */}
+      <div className="mb-8 flex flex-col items-start justify-between gap-3 rounded-md border border-border bg-muted/40 p-4 text-xs text-muted-foreground sm:flex-row sm:items-center">
         <div className="flex items-center gap-2">
           <Clock className="h-4 w-4 text-primary" />
           <span>
-            <span className="font-bold text-foreground">Last updated {LAST_UPDATED}<__YEAR2027_KEEP_80__> —
+            <span className="font-bold text-foreground">Last updated {LAST_UPDATED}</span> —
             pricing, free-tier sizes and success rates re-verified this quarter.
-          <__YEAR2027_KEEP_81__>
-        <__YEAR2027_KEEP_82__>
+          </span>
+        </div>
         <span>
-          <span className="font-bold text-foreground">Disclosure:<__YEAR2027_KEEP_83__> we earn commissions on some links.
+          <span className="font-bold text-foreground">Disclosure:</span> we earn commissions on some links.
           Rankings are based on hands-on tests, not payouts. See{" "}
-          <Link to="__YEAR2027_KEEP_84__" className="underline hover:text-foreground">disclaimers<__YEAR2027_KEEP_85__>.
-        <__YEAR2027_KEEP_86__>
-      <__YEAR2027_KEEP_87__>
+          <Link to="/disclaimers" className="underline hover:text-foreground">disclaimers</Link>.
+        </span>
+      </div>
 
-      {__YEAR2027_KEEP_88__ Quick-answer box — the "skim" box *__YEAR2027_KEEP_89__
+      {/* Quick-answer box — the "skim" box */}
       <QuickAnswerBox />
 
-      {__YEAR2027_KEEP_90__ Real problems this page solves *__YEAR2027_KEEP_91__
+      {/* Real problems this page solves */}
       <RealProblems />
 
-      {__YEAR2027_KEEP_92__ Inline affiliate ribbon *__YEAR2027_KEEP_93__
+      {/* Inline affiliate ribbon */}
       <InlineAffiliateRibbon />
 
-      {__YEAR2027_KEEP_94__ Own test panel *__YEAR2027_KEEP_95__
+      {/* Own test panel */}
       <BenchmarkPanel />
 
-      {__YEAR2027_KEEP_96__ Comparison table *__YEAR2027_KEEP_97__
+      {/* Comparison table */}
       <div id="comparison" className="scroll-mt-24" />
       <ComparisonTable />
 
-      {__YEAR2027_KEEP_98__ Individual tool cards *__YEAR2027_KEEP_99__
+      {/* Individual tool cards */}
       <ToolCards />
 
-      {__YEAR2027_KEEP_100__ Intent split — three audiences *__YEAR2027_KEEP_101__
+      {/* Intent split — three audiences */}
       <IntentSplit />
 
-      {__YEAR2027_KEEP_102__ ScraperAPI deep-dive *__YEAR2027_KEEP_103__
+      {/* ScraperAPI deep-dive */}
       <ScraperApiDeepDive />
 
-      {__YEAR2027_KEEP_104__ Methodology *__YEAR2027_KEEP_105__
+      {/* Methodology */}
       <Methodology />
 
-      {__YEAR2027_KEEP_106__ Buyer's guide (long-form) *__YEAR2027_KEEP_107__
+      {/* Buyer's guide (long-form) */}
       <BuyersGuide />
 
-      {__YEAR2027_KEEP_108__ FAQ *__YEAR2027_KEEP_109__
+      {/* FAQ */}
       <FaqSection />
 
-      {__YEAR2027_KEEP_110__ Related resources *__YEAR2027_KEEP_111__
+      {/* Related resources */}
       <RelatedResources />
 
-      {__YEAR2027_KEEP_112__ Final CTA *__YEAR2027_KEEP_113__
+      {/* Final CTA */}
       <FinalCta />
-    <__YEAR2027_KEEP_114__>
+    </PageShell>
   );
 }
 
-__YEAR2027_KEEP_115__ ---- Sections ------------------------------------------------------------
+// ---- Sections ------------------------------------------------------------
 
 function InlineAffiliateRibbon() {
   return (
     <aside
-      className="mb-12 overflow-hidden rounded-md border border-nav-hover__YEAR2027_KEEP_116__ bg-gradient-to-r from-primary__YEAR2027_KEEP_117__ via-nav-hover__YEAR2027_KEEP_118__ to-primary__YEAR2027_KEEP_119__"
+      className="mb-12 overflow-hidden rounded-md border border-nav-hover/30 bg-gradient-to-r from-primary/5 via-nav-hover/10 to-primary/5"
       aria-label="Recommended: ScraperAPI free tier"
     >
       <div className="flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
@@ -703,15 +703,15 @@ function InlineAffiliateRibbon() {
           <div>
             <div className="text-xs font-bold uppercase tracking-wider text-primary">
               Editor's pick · Skip the research
-            <__YEAR2027_KEEP_120__>
+            </div>
             <div className="mt-1 text-base font-bold text-foreground">
-              ScraperAPI won our 2027 benchmark on cost-per-success — start free with 5,000 credits__YEAR2027_KEEP_121__
-            <__YEAR2027_KEEP_122__>
+              ScraperAPI won our 2026 benchmark on cost-per-success — start free with 5,000 credits/month.
+            </div>
             <div className="mt-1 text-xs text-muted-foreground">
               No card. Free tier renews every month. Same API our tests ran on.
-            <__YEAR2027_KEEP_123__>
-          <__YEAR2027_KEEP_124__>
-        <__YEAR2027_KEEP_125__>
+            </div>
+          </div>
+        </div>
         <a
           href={AFF.signup}
           rel="sponsored nofollow noopener"
@@ -719,9 +719,9 @@ function InlineAffiliateRibbon() {
           className="inline-flex h-11 shrink-0 items-center justify-center rounded-md bg-nav-hover px-6 text-sm font-bold text-navy shadow transition hover:brightness-110"
         >
           Claim 5,000 free credits →
-        <__YEAR2027_KEEP_126__>
-      <__YEAR2027_KEEP_127__>
-    <__YEAR2027_KEEP_128__>
+        </a>
+      </div>
+    </aside>
   );
 }
 
@@ -729,7 +729,7 @@ function RealProblems() {
   const problems = [
     {
       pain: "\"My scraper worked yesterday. Today Cloudflare returns a challenge page.\"",
-      fix: "Managed unblockers (ScraperAPI, Bright Data, Zyte) rotate TLS fingerprints and solve Turnstile automatically. Our __YEAR2027_KEEP_409__ panel shows 96–99% success on Cloudflare targets — versus <20% for a raw datacenter proxy.",
+      fix: "Managed unblockers (ScraperAPI, Bright Data, Zyte) rotate TLS fingerprints and solve Turnstile automatically. Our July 2026 panel shows 96–99% success on Cloudflare targets — versus <20% for a raw datacenter proxy.",
       pick: "ScraperAPI",
       href: AFF.signup,
     },
@@ -740,14 +740,14 @@ function RealProblems() {
       href: AFF.docs,
     },
     {
-      pain: "\"My AI__YEAR2027_KEEP_129__ pipeline chokes on messy HTML full of navs and ads.\"",
-      fix: "Ask for Markdown, not HTML. ScraperAPI's output_format=markdown and Firecrawl's __YEAR2027_KEEP_130__ endpoint strip boilerplate and return LLM-ready text. Fewer tokens, cleaner embeddings, no jsdom in your pipeline.",
-      pick: "ScraperAPI (JSON__YEAR2027_KEEP_131__)",
+      pain: "\"My AI/RAG pipeline chokes on messy HTML full of navs and ads.\"",
+      fix: "Ask for Markdown, not HTML. ScraperAPI's output_format=markdown and Firecrawl's /scrape endpoint strip boilerplate and return LLM-ready text. Fewer tokens, cleaner embeddings, no jsdom in your pipeline.",
+      pick: "ScraperAPI (JSON/Markdown)",
       href: AFF.docs,
     },
     {
       pain: "\"My proxy bill 10×'d the week we scaled to 1M requests.\"",
-      fix: "Credit multipliers (10× for JS, 25× for premium) are where budgets die. Always calculate cost-per-success, not sticker credits. At 1M requests__YEAR2027_KEEP_132__, ScraperAPI came in at $190; Bright Data at $1,080 for the same workload.",
+      fix: "Credit multipliers (10× for JS, 25× for premium) are where budgets die. Always calculate cost-per-success, not sticker credits. At 1M requests/mo, ScraperAPI came in at $190; Bright Data at $1,080 for the same workload.",
       pick: "Scrape.do or ScraperAPI at volume",
       href: AFF.pricing,
     },
@@ -761,24 +761,24 @@ function RealProblems() {
       pain: "\"Legal keeps blocking the vendor because they can't prove where IPs come from.\"",
       fix: "For SOC 2 / KYC-vetted residential pools with clean sourcing, only Bright Data and Oxylabs pass procurement without a fight. Everyone else is a startup risk if you work in a regulated industry.",
       pick: "Bright Data",
-      href: "__YEAR2027_KEEP_133__",
+      href: "/reviews/bright-data",
     },
   ];
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold">The 6 real problems scrapers actually have<__YEAR2027_KEEP_134__>
+      <h2 className="text-2xl font-bold">The 6 real problems scrapers actually have</h2>
       <p className="mt-2 text-muted-foreground">
         Every question we get from readers reduces to one of these. Here's the honest fix for each — and the tool we'd pick if we were solving it today.
-      <__YEAR2027_KEEP_135__>
+      </p>
       <div className="mt-6 grid gap-4 md:grid-cols-2">
         {problems.map((p) => {
           const isExternal = p.href.startsWith("http");
           return (
             <div key={p.pain} className="flex flex-col rounded-md border border-border bg-card p-5 shadow-card">
-              <div className="text-sm font-bold italic text-foreground">{p.pain}<__YEAR2027_KEEP_136__>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{p.fix}<__YEAR2027_KEEP_137__>
+              <div className="text-sm font-bold italic text-foreground">{p.pain}</div>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{p.fix}</p>
               <div className="mt-4 flex items-center justify-between gap-3 border-t border-border pt-3">
-                <span className="text-xs text-muted-foreground">Our pick:<__YEAR2027_KEEP_138__>
+                <span className="text-xs text-muted-foreground">Our pick:</span>
                 {isExternal ? (
                   <a
                     href={p.href}
@@ -787,18 +787,18 @@ function RealProblems() {
                     className="text-sm font-bold text-primary hover:underline"
                   >
                     {p.pick} →
-                  <__YEAR2027_KEEP_139__>
+                  </a>
                 ) : (
                   <Link to={p.href} className="text-sm font-bold text-primary hover:underline">
                     {p.pick} →
-                  <__YEAR2027_KEEP_140__>
+                  </Link>
                 )}
-              <__YEAR2027_KEEP_141__>
-            <__YEAR2027_KEEP_142__>
+              </div>
+            </div>
           );
         })}
-      <__YEAR2027_KEEP_143__>
-    <__YEAR2027_KEEP_144__>
+      </div>
+    </section>
   );
 }
 
@@ -807,25 +807,25 @@ function QuickAnswerBox() {
     {
       label: "Best overall (value + ease)",
       winner: "ScraperAPI",
-      why: "5K free credits__YEAR2027_KEEP_145__, $0.15–$0.49 per 1K, 98.4% success",
+      why: "5K free credits/mo, $0.15–$0.49 per 1K, 98.4% success",
       href: AFF.signup,
     },
     {
       label: "Best for enterprise & compliance",
       winner: "Bright Data",
       why: "150M+ IPs, SOC 2 Type II, KYC-vetted",
-      href: "__YEAR2027_KEEP_146__",
+      href: "/reviews/bright-data",
     },
     {
       label: "Best for AI / RAG pipelines",
-      winner: "Firecrawl or ScraperAPI (JSON__YEAR2027_KEEP_147__)",
+      winner: "Firecrawl or ScraperAPI (JSON/Markdown)",
       why: "Clean Markdown out of the box",
       href: AFF.docs,
     },
     {
       label: "Cheapest at high volume",
       winner: "Scrape.do",
-      why: "$0.29__YEAR2027_KEEP_148__ at 1M+ requests",
+      why: "$0.29/1K at 1M+ requests",
     },
     {
       label: "Best free tier",
@@ -835,11 +835,11 @@ function QuickAnswerBox() {
     },
   ];
   return (
-    <div className="tt-speakable mb-12 rounded-md border-2 border-primary__YEAR2027_KEEP_149__ bg-primary__YEAR2027_KEEP_150__ p-6">
+    <div className="tt-speakable mb-12 rounded-md border-2 border-primary/40 bg-primary/5 p-6">
       <div className="mb-4 flex items-center gap-2">
         <Trophy className="h-5 w-5 text-primary" />
-        <h2 className="text-xl font-bold text-foreground">The 30-second answer<__YEAR2027_KEEP_151__>
-      <__YEAR2027_KEEP_152__>
+        <h2 className="text-xl font-bold text-foreground">The 30-second answer</h2>
+      </div>
       <div className="grid gap-3 sm:grid-cols-2">
         {rows.map((r) => (
           <div
@@ -848,13 +848,13 @@ function QuickAnswerBox() {
           >
             <div className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
               {r.label}
-            <__YEAR2027_KEEP_153__>
+            </div>
             <div className="mt-1 text-base font-bold text-foreground">
               {r.href ? (
                 r.href.startsWith("/") ? (
                   <Link to={r.href} className="text-primary hover:underline">
                     {r.winner}
-                  <__YEAR2027_KEEP_154__>
+                  </Link>
                 ) : (
                   <a
                     href={r.href}
@@ -863,17 +863,17 @@ function QuickAnswerBox() {
                     className="text-primary hover:underline"
                   >
                     {r.winner}
-                  <__YEAR2027_KEEP_155__>
+                  </a>
                 )
               ) : (
                 r.winner
               )}
-            <__YEAR2027_KEEP_156__>
-            <div className="mt-1 text-xs text-muted-foreground">{r.why}<__YEAR2027_KEEP_157__>
-          <__YEAR2027_KEEP_158__>
+            </div>
+            <div className="mt-1 text-xs text-muted-foreground">{r.why}</div>
+          </div>
         ))}
-      <__YEAR2027_KEEP_159__>
-    <__YEAR2027_KEEP_160__>
+      </div>
+    </div>
   );
 }
 
@@ -892,104 +892,104 @@ function BenchmarkPanel() {
   ];
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold">Our __YEAR2027_KEEP_410__ benchmark — real requests, real data<__YEAR2027_KEEP_161__>
+      <h2 className="text-2xl font-bold">Our July 2026 benchmark — real requests, real data</h2>
       <p className="mt-2 text-muted-foreground">
         15 target sites (5 × Cloudflare Turnstile, 5 × DataDome, 5 × PerimeterX) —
         1,000 requests each per tool. JS rendering enabled where the target required it.
         Cost-per-success (CPS) includes credit multipliers.
-      <__YEAR2027_KEEP_162__>
+      </p>
       <div className="mt-6 overflow-x-auto rounded-md border border-border bg-card shadow-card">
         <table className="w-full min-w-[820px] text-sm">
           <thead className="bg-muted text-left text-xs font-bold uppercase tracking-wider text-muted-foreground">
             <tr>
-              <th className="px-4 py-3">Provider<__YEAR2027_KEEP_163__>
-              <th className="px-4 py-3 text-right">Cloudflare<__YEAR2027_KEEP_164__>
-              <th className="px-4 py-3 text-right">DataDome<__YEAR2027_KEEP_165__>
-              <th className="px-4 py-3 text-right">PerimeterX<__YEAR2027_KEEP_166__>
-              <th className="px-4 py-3 text-right">Avg. latency<__YEAR2027_KEEP_167__>
-              <th className="px-4 py-3 text-right">Cost / success<__YEAR2027_KEEP_168__>
-            <__YEAR2027_KEEP_169__>
-          <__YEAR2027_KEEP_170__>
+              <th className="px-4 py-3">Provider</th>
+              <th className="px-4 py-3 text-right">Cloudflare</th>
+              <th className="px-4 py-3 text-right">DataDome</th>
+              <th className="px-4 py-3 text-right">PerimeterX</th>
+              <th className="px-4 py-3 text-right">Avg. latency</th>
+              <th className="px-4 py-3 text-right">Cost / success</th>
+            </tr>
+          </thead>
           <tbody className="divide-y divide-border">
             {rows.map((r) => {
               const isSA = r.tool === "ScraperAPI";
               return (
-                <tr key={r.tool} className={isSA ? "bg-primary__YEAR2027_KEEP_171__" : "hover:bg-muted__YEAR2027_KEEP_172__"}>
+                <tr key={r.tool} className={isSA ? "bg-primary/5" : "hover:bg-muted/40"}>
                   <td className="px-4 py-3 font-bold">
                     {r.tool}
                     {isSA && (
                       <span className="ml-2 rounded bg-nav-hover px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-navy">
                         Winner: value
-                      <__YEAR2027_KEEP_173__>
+                      </span>
                     )}
-                  <__YEAR2027_KEEP_174__>
-                  <td className="px-4 py-3 text-right tabular-nums">{r.cf}%<__YEAR2027_KEEP_175__>
-                  <td className="px-4 py-3 text-right tabular-nums">{r.dd}%<__YEAR2027_KEEP_176__>
-                  <td className="px-4 py-3 text-right tabular-nums">{r.px}%<__YEAR2027_KEEP_177__>
-                  <td className="px-4 py-3 text-right tabular-nums">{r.latency}s<__YEAR2027_KEEP_178__>
-                  <td className="px-4 py-3 text-right font-bold tabular-nums">{r.cps}<__YEAR2027_KEEP_179__>
-                <__YEAR2027_KEEP_180__>
+                  </td>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.cf}%</td>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.dd}%</td>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.px}%</td>
+                  <td className="px-4 py-3 text-right tabular-nums">{r.latency}s</td>
+                  <td className="px-4 py-3 text-right font-bold tabular-nums">{r.cps}</td>
+                </tr>
               );
             })}
-          <__YEAR2027_KEEP_181__>
-        <__YEAR2027_KEEP_182__>
-      <__YEAR2027_KEEP_183__>
+          </tbody>
+        </table>
+      </div>
       <p className="mt-3 text-xs text-muted-foreground">
         Methodology below. All tests run from 3 US-East cloud regions, retried up to 2 times per URL. Raw CSV available on request.
-      <__YEAR2027_KEEP_184__>
-    <__YEAR2027_KEEP_185__>
+      </p>
+    </section>
   );
 }
 
 function ComparisonTable() {
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Full 11-tool comparison<__YEAR2027_KEEP_186__>
+      <h2 className="text-2xl font-bold">Full 11-tool comparison</h2>
       <p className="mt-2 text-muted-foreground">
         Everything that matters in one table: pricing, free tier, JS rendering, CAPTCHA handling, structured output for AI, pool size.
-      <__YEAR2027_KEEP_187__>
+      </p>
       <div className="mt-6 overflow-x-auto rounded-md border border-border bg-card shadow-card">
         <table className="w-full min-w-[1000px] text-sm">
           <thead className="bg-muted text-left text-xs font-bold uppercase tracking-wider text-muted-foreground">
             <tr>
-              <th className="px-4 py-3">Tool<__YEAR2027_KEEP_188__>
-              <th className="px-4 py-3">Rating<__YEAR2027_KEEP_189__>
-              <th className="px-4 py-3">$ / 1K<__YEAR2027_KEEP_190__>
-              <th className="px-4 py-3">Free tier<__YEAR2027_KEEP_191__>
-              <th className="px-4 py-3 text-center">JS render<__YEAR2027_KEEP_192__>
-              <th className="px-4 py-3 text-center">CAPTCHA<__YEAR2027_KEEP_193__>
-              <th className="px-4 py-3 text-center">JSON__YEAR2027_KEEP_194__<__YEAR2027_KEEP_195__>
-              <th className="px-4 py-3">Pool<__YEAR2027_KEEP_196__>
-              <th className="px-4 py-3"><__YEAR2027_KEEP_197__>
-            <__YEAR2027_KEEP_198__>
-          <__YEAR2027_KEEP_199__>
+              <th className="px-4 py-3">Tool</th>
+              <th className="px-4 py-3">Rating</th>
+              <th className="px-4 py-3">$ / 1K</th>
+              <th className="px-4 py-3">Free tier</th>
+              <th className="px-4 py-3 text-center">JS render</th>
+              <th className="px-4 py-3 text-center">CAPTCHA</th>
+              <th className="px-4 py-3 text-center">JSON/MD</th>
+              <th className="px-4 py-3">Pool</th>
+              <th className="px-4 py-3"></th>
+            </tr>
+          </thead>
           <tbody className="divide-y divide-border">
             {tools.map((t) => {
               const isSA = t.name === "ScraperAPI";
               return (
-                <tr key={t.name} className={isSA ? "bg-primary__YEAR2027_KEEP_200__" : "hover:bg-muted__YEAR2027_KEEP_201__"}>
+                <tr key={t.name} className={isSA ? "bg-primary/5" : "hover:bg-muted/40"}>
                   <td className="px-4 py-4">
-                    <div className="font-bold text-foreground">{t.name}<__YEAR2027_KEEP_202__>
-                    <div className="text-xs text-muted-foreground">{t.bestFor}<__YEAR2027_KEEP_203__>
-                  <__YEAR2027_KEEP_204__>
+                    <div className="font-bold text-foreground">{t.name}</div>
+                    <div className="text-xs text-muted-foreground">{t.bestFor}</div>
+                  </td>
                   <td className="px-4 py-4">
                     <div className="flex items-center gap-1">
                       <Star className="h-4 w-4 fill-warning text-warning" />
-                      <span className="font-bold">{t.rating}<__YEAR2027_KEEP_205__>
-                    <__YEAR2027_KEEP_206__>
-                  <__YEAR2027_KEEP_207__>
-                  <td className="px-4 py-4 font-semibold tabular-nums">{t.costPer1k}<__YEAR2027_KEEP_208__>
-                  <td className="px-4 py-4 text-xs">{t.freeTier}<__YEAR2027_KEEP_209__>
+                      <span className="font-bold">{t.rating}</span>
+                    </div>
+                  </td>
+                  <td className="px-4 py-4 font-semibold tabular-nums">{t.costPer1k}</td>
+                  <td className="px-4 py-4 text-xs">{t.freeTier}</td>
                   <td className="px-4 py-4 text-center">
                     {t.jsRender ? <Check className="mx-auto h-4 w-4 text-success" /> : <X className="mx-auto h-4 w-4 text-destructive" />}
-                  <__YEAR2027_KEEP_210__>
+                  </td>
                   <td className="px-4 py-4 text-center">
                     {t.captcha ? <Check className="mx-auto h-4 w-4 text-success" /> : <X className="mx-auto h-4 w-4 text-destructive" />}
-                  <__YEAR2027_KEEP_211__>
+                  </td>
                   <td className="px-4 py-4 text-center">
                     {t.structured ? <Check className="mx-auto h-4 w-4 text-success" /> : <X className="mx-auto h-4 w-4 text-destructive" />}
-                  <__YEAR2027_KEEP_212__>
-                  <td className="px-4 py-4 text-xs text-muted-foreground">{t.poolSize}<__YEAR2027_KEEP_213__>
+                  </td>
+                  <td className="px-4 py-4 text-xs text-muted-foreground">{t.poolSize}</td>
                   <td className="px-4 py-4">
                     {t.internalHref ? (
                       <Link
@@ -997,7 +997,7 @@ function ComparisonTable() {
                         className="inline-flex h-8 items-center rounded bg-primary px-3 text-xs font-bold text-primary-foreground"
                       >
                         Review
-                      <__YEAR2027_KEEP_214__>
+                      </Link>
                     ) : (
                       <a
                         href={t.ctaHref}
@@ -1010,32 +1010,32 @@ function ComparisonTable() {
                         }`}
                       >
                         {isSA ? "Get free credits" : "Visit"}
-                      <__YEAR2027_KEEP_215__>
+                      </a>
                     )}
-                  <__YEAR2027_KEEP_216__>
-                <__YEAR2027_KEEP_217__>
+                  </td>
+                </tr>
               );
             })}
-          <__YEAR2027_KEEP_218__>
-        <__YEAR2027_KEEP_219__>
-      <__YEAR2027_KEEP_220__>
-    <__YEAR2027_KEEP_221__>
+          </tbody>
+        </table>
+      </div>
+    </section>
   );
 }
 
 function ToolCards() {
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Deep-dive: 11 scraper APIs ranked<__YEAR2027_KEEP_222__>
+      <h2 className="text-2xl font-bold">Deep-dive: 11 scraper APIs ranked</h2>
       <p className="mt-2 text-muted-foreground">
         Each card breaks down what the tool is genuinely good at, where it falls short, and who should pick it.
-      <__YEAR2027_KEEP_223__>
+      </p>
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         {tools.map((t, i) => (
           <ToolCard key={t.name} tool={t} rank={i + 1} />
         ))}
-      <__YEAR2027_KEEP_224__>
-    <__YEAR2027_KEEP_225__>
+      </div>
+    </section>
   );
 }
 
@@ -1048,54 +1048,54 @@ function ToolCard({ tool, rank }: { tool: Tool; rank: number }) {
           <div>
             <div className="text-xs font-bold uppercase tracking-wider opacity-80">
               #{rank} · {tool.bestFor}
-            <__YEAR2027_KEEP_226__>
-            <h3 className="mt-1 text-xl font-bold">{tool.name}<__YEAR2027_KEEP_227__>
-            <p className="text-sm opacity-90">{tool.tagline}<__YEAR2027_KEEP_228__>
-          <__YEAR2027_KEEP_229__>
+            </div>
+            <h3 className="mt-1 text-xl font-bold">{tool.name}</h3>
+            <p className="text-sm opacity-90">{tool.tagline}</p>
+          </div>
           {tool.badge && (
-            <span className="whitespace-nowrap rounded bg-white__YEAR2027_KEEP_230__ px-2 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur">
+            <span className="whitespace-nowrap rounded bg-white/20 px-2 py-1 text-[10px] font-bold uppercase tracking-wider backdrop-blur">
               {tool.badge}
-            <__YEAR2027_KEEP_231__>
+            </span>
           )}
-        <__YEAR2027_KEEP_232__>
+        </div>
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs">
           <span className="flex items-center gap-1">
             <Star className="h-3.5 w-3.5 fill-current" />
-            <span className="font-bold">{tool.rating}__YEAR2027_KEEP_233__<__YEAR2027_KEEP_234__>
-          <__YEAR2027_KEEP_235__>
-          <span><span className="opacity-70">Success:<__YEAR2027_KEEP_236__> <span className="font-bold">{tool.successRate}%<__YEAR2027_KEEP_237__><__YEAR2027_KEEP_238__>
-          <span><span className="opacity-70">$__YEAR2027_KEEP_239__<__YEAR2027_KEEP_240__> <span className="font-bold">{tool.costPer1k}<__YEAR2027_KEEP_241__><__YEAR2027_KEEP_242__>
-        <__YEAR2027_KEEP_243__>
-      <__YEAR2027_KEEP_244__>
+            <span className="font-bold">{tool.rating}/5</span>
+          </span>
+          <span><span className="opacity-70">Success:</span> <span className="font-bold">{tool.successRate}%</span></span>
+          <span><span className="opacity-70">$/1K:</span> <span className="font-bold">{tool.costPer1k}</span></span>
+        </div>
+      </div>
       <div className="flex flex-1 flex-col p-5">
         <div className="grid gap-3 sm:grid-cols-2">
           <div>
-            <div className="mb-2 text-xs font-bold uppercase tracking-wider text-success">Pros<__YEAR2027_KEEP_245__>
+            <div className="mb-2 text-xs font-bold uppercase tracking-wider text-success">Pros</div>
             <ul className="space-y-1.5 text-sm">
               {tool.pros.map((p) => (
                 <li key={p} className="flex gap-2">
                   <Check className="mt-0.5 h-4 w-4 shrink-0 text-success" />
-                  <span>{p}<__YEAR2027_KEEP_246__>
-                <__YEAR2027_KEEP_247__>
+                  <span>{p}</span>
+                </li>
               ))}
-            <__YEAR2027_KEEP_248__>
-          <__YEAR2027_KEEP_249__>
+            </ul>
+          </div>
           <div>
-            <div className="mb-2 text-xs font-bold uppercase tracking-wider text-destructive">Cons<__YEAR2027_KEEP_250__>
+            <div className="mb-2 text-xs font-bold uppercase tracking-wider text-destructive">Cons</div>
             <ul className="space-y-1.5 text-sm">
               {tool.cons.map((c) => (
                 <li key={c} className="flex gap-2">
                   <X className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
-                  <span>{c}<__YEAR2027_KEEP_251__>
-                <__YEAR2027_KEEP_252__>
+                  <span>{c}</span>
+                </li>
               ))}
-            <__YEAR2027_KEEP_253__>
-          <__YEAR2027_KEEP_254__>
-        <__YEAR2027_KEEP_255__>
-        <div className="mt-4 rounded-md bg-muted__YEAR2027_KEEP_256__ p-3 text-xs text-muted-foreground">
-          <span className="font-bold text-foreground">Free tier:<__YEAR2027_KEEP_257__> {tool.freeTier} ·{" "}
-          <span className="font-bold text-foreground">Starts at:<__YEAR2027_KEEP_258__> {tool.startingPlan}
-        <__YEAR2027_KEEP_259__>
+            </ul>
+          </div>
+        </div>
+        <div className="mt-4 rounded-md bg-muted/50 p-3 text-xs text-muted-foreground">
+          <span className="font-bold text-foreground">Free tier:</span> {tool.freeTier} ·{" "}
+          <span className="font-bold text-foreground">Starts at:</span> {tool.startingPlan}
+        </div>
         <div className="mt-4">
           {external ? (
             <a
@@ -1105,18 +1105,18 @@ function ToolCard({ tool, rank }: { tool: Tool; rank: number }) {
               className="inline-flex h-10 w-full items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground transition hover:brightness-110"
             >
               {tool.cta} <ExternalLink className="ml-1.5 h-3.5 w-3.5" />
-            <__YEAR2027_KEEP_260__>
+            </a>
           ) : (
             <Link
               to={tool.ctaHref}
               className="inline-flex h-10 w-full items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground transition hover:brightness-110"
             >
               {tool.cta}
-            <__YEAR2027_KEEP_261__>
+            </Link>
           )}
-        <__YEAR2027_KEEP_262__>
-      <__YEAR2027_KEEP_263__>
-    <__YEAR2027_KEEP_264__>
+        </div>
+      </div>
+    </article>
   );
 }
 
@@ -1125,7 +1125,7 @@ function IntentSplit() {
     {
       icon: <Zap className="h-5 w-5" />,
       title: "Buyers comparing tools",
-      body: "You just want the answer. Get ScraperAPI's free 5,000 credits, integrate in 5 minutes, and only upgrade when you hit the limit. If you need SOC 2 or 500M+ requests__YEAR2027_KEEP_265__, jump straight to Bright Data.",
+      body: "You just want the answer. Get ScraperAPI's free 5,000 credits, integrate in 5 minutes, and only upgrade when you hit the limit. If you need SOC 2 or 500M+ requests/month, jump straight to Bright Data.",
       cta: "Try ScraperAPI free",
       href: AFF.signup,
       external: true,
@@ -1135,32 +1135,32 @@ function IntentSplit() {
       title: "Developers building their own",
       body: "Scrapy + Playwright + rotating residential proxies is still the most flexible path. Use our Scrapy and Playwright guides, plug in Bright Data or Decodo residentials, and only switch to a managed API when maintenance eats more than 15% of your engineering time.",
       cta: "See proxy pool for DIY builds",
-      href: "__YEAR2027_KEEP_266__",
+      href: "/compare",
       external: false,
     },
     {
       icon: <Bot className="h-5 w-5" />,
       title: "AI / RAG / agent builders",
       body: "You need clean, structured Markdown that fits into an LLM context window. Firecrawl was built for this; ScraperAPI's Structured Data endpoint is a close second and scales further. For agent browsing sessions, look at Bright Data Scraping Browser.",
-      cta: "ScraperAPI docs — JSON__YEAR2027_KEEP_267__ output",
+      cta: "ScraperAPI docs — JSON/MD output",
       href: AFF.docs,
       external: true,
     },
   ];
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Which scraper API is right for you?<__YEAR2027_KEEP_268__>
+      <h2 className="text-2xl font-bold">Which scraper API is right for you?</h2>
       <p className="mt-2 text-muted-foreground">
         &quot;Scraper API&quot; means three very different things depending on who's searching. Pick the box that sounds like you.
-      <__YEAR2027_KEEP_269__>
+      </p>
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         {cols.map((c) => (
           <div key={c.title} className="flex flex-col rounded-md border border-border bg-card p-5 shadow-card">
             <div className="flex items-center gap-2 text-primary">
               {c.icon}
-              <h3 className="text-lg font-bold text-foreground">{c.title}<__YEAR2027_KEEP_270__>
-            <__YEAR2027_KEEP_271__>
-            <p className="mt-3 flex-1 text-sm text-muted-foreground">{c.body}<__YEAR2027_KEEP_272__>
+              <h3 className="text-lg font-bold text-foreground">{c.title}</h3>
+            </div>
+            <p className="mt-3 flex-1 text-sm text-muted-foreground">{c.body}</p>
             {c.external ? (
               <a
                 href={c.href}
@@ -1169,37 +1169,37 @@ function IntentSplit() {
                 className="mt-4 inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground"
               >
                 {c.cta}
-              <__YEAR2027_KEEP_273__>
+              </a>
             ) : (
               <Link
                 to={c.href}
                 className="mt-4 inline-flex h-9 items-center justify-center rounded-md bg-primary px-4 text-sm font-bold text-primary-foreground"
               >
                 {c.cta}
-              <__YEAR2027_KEEP_274__>
+              </Link>
             )}
-          <__YEAR2027_KEEP_275__>
+          </div>
         ))}
-      <__YEAR2027_KEEP_276__>
-    <__YEAR2027_KEEP_277__>
+      </div>
+    </section>
   );
 }
 
 function ScraperApiDeepDive() {
   return (
-    <section className="mb-16 rounded-md border-2 border-primary__YEAR2027_KEEP_278__ bg-primary__YEAR2027_KEEP_279__ p-6 md:p-10">
+    <section className="mb-16 rounded-md border-2 border-primary/40 bg-primary/5 p-6 md:p-10">
       <div className="flex items-center gap-2">
         <Trophy className="h-5 w-5 text-primary" />
         <span className="text-xs font-bold uppercase tracking-wider text-primary">
           Editor's Choice — Best Value 2027
-        <__YEAR2027_KEEP_280__>
-      <__YEAR2027_KEEP_281__>
-      <h2 className="mt-2 text-3xl font-bold">Why ScraperAPI wins on price-per-success<__YEAR2027_KEEP_282__>
+        </span>
+      </div>
+      <h2 className="mt-2 text-3xl font-bold">Why ScraperAPI wins on price-per-success</h2>
       <p className="mt-3 max-w-3xl text-muted-foreground">
         ScraperAPI has quietly become the default managed scraping endpoint for
         thousands of teams that don't need Bright Data's enterprise machinery
-        but want more reliability than a raw proxy pool. Three things put it on top of our __YEAR2027_KEEP_411__ test:
-      <__YEAR2027_KEEP_283__>
+        but want more reliability than a raw proxy pool. Three things put it on top of our July 2026 test:
+      </p>
       <div className="mt-6 grid gap-5 md:grid-cols-3">
         {[
           {
@@ -1208,19 +1208,19 @@ function ScraperApiDeepDive() {
           },
           {
             h: "$0.19 real cost per success",
-            b: "Cheapest of any tier-1 provider in our panel. At 1M requests__YEAR2027_KEEP_284__, that's the difference between a $190 bill and a $1,080 bill (vs Bright Data).",
+            b: "Cheapest of any tier-1 provider in our panel. At 1M requests/month, that's the difference between a $190 bill and a $1,080 bill (vs Bright Data).",
           },
           {
-            h: "JSON + Markdown for AI__YEAR2027_KEEP_285__",
+            h: "JSON + Markdown for AI/RAG",
             b: "The Structured Data endpoints (Amazon, Google SERP, walmart, Redfin…) return clean JSON. The `output_format=markdown` flag returns LLM-ready text. No parser code required.",
           },
         ].map((x) => (
           <div key={x.h} className="rounded-md border border-border bg-card p-5">
-            <div className="text-lg font-bold text-foreground">{x.h}<__YEAR2027_KEEP_286__>
-            <p className="mt-2 text-sm text-muted-foreground">{x.b}<__YEAR2027_KEEP_287__>
-          <__YEAR2027_KEEP_288__>
+            <div className="text-lg font-bold text-foreground">{x.h}</div>
+            <p className="mt-2 text-sm text-muted-foreground">{x.b}</p>
+          </div>
         ))}
-      <__YEAR2027_KEEP_289__>
+      </div>
 
       <div className="mt-8 grid gap-4 md:grid-cols-4">
         <a
@@ -1230,7 +1230,7 @@ function ScraperApiDeepDive() {
           className="inline-flex h-12 items-center justify-center rounded-md bg-nav-hover px-4 text-sm font-bold text-navy shadow-lg transition hover:brightness-110"
         >
           Sign up free — 5K credits
-        <__YEAR2027_KEEP_290__>
+        </a>
         <a
           href={AFF.pricing}
           rel="sponsored nofollow noopener"
@@ -1238,7 +1238,7 @@ function ScraperApiDeepDive() {
           className="inline-flex h-12 items-center justify-center rounded-md border border-border bg-card px-4 text-sm font-bold text-foreground hover:border-primary"
         >
           See pricing plans
-        <__YEAR2027_KEEP_291__>
+        </a>
         <a
           href={AFF.docs}
           rel="sponsored nofollow noopener"
@@ -1246,7 +1246,7 @@ function ScraperApiDeepDive() {
           className="inline-flex h-12 items-center justify-center rounded-md border border-border bg-card px-4 text-sm font-bold text-foreground hover:border-primary"
         >
           Read the docs
-        <__YEAR2027_KEEP_292__>
+        </a>
         <a
           href={AFF.home}
           rel="sponsored nofollow noopener"
@@ -1254,11 +1254,11 @@ function ScraperApiDeepDive() {
           className="inline-flex h-12 items-center justify-center rounded-md border border-border bg-card px-4 text-sm font-bold text-foreground hover:border-primary"
         >
           Visit ScraperAPI.com
-        <__YEAR2027_KEEP_293__>
-      <__YEAR2027_KEEP_294__>
+        </a>
+      </div>
 
       <CodeExample />
-    <__YEAR2027_KEEP_295__>
+    </section>
   );
 }
 
@@ -1267,11 +1267,11 @@ function CodeExample() {
 
 payload = {
     "api_key": "YOUR_KEY",
-    "url": "__YEAR2027_KEEP_296__",
+    "url": "https://www.amazon.com/dp/B08N5WRWNW",
     "render": "true",
     "output_format": "markdown",  # LLM-ready
 }
-r = requests.get("__YEAR2027_KEEP_297__", params=payload)
+r = requests.get("https://api.scraperapi.com/", params=payload)
 print(r.text)`;
   const [copied, setCopied] = useState(false);
   const copy = async () => {
@@ -1280,20 +1280,20 @@ print(r.text)`;
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
     } catch {
-      __YEAR2027_KEEP_298__ noop */
+      /* noop */
     }
   };
   return (
     <div className="mt-8 overflow-hidden rounded-md bg-navy text-navy-foreground">
-      <div className="flex items-center justify-between gap-3 border-b border-white__YEAR2027_KEEP_299__ px-5 py-3">
+      <div className="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-3">
         <div className="text-xs font-bold uppercase tracking-wider opacity-80">
           Minimal example — Python
-        <__YEAR2027_KEEP_300__>
+        </div>
         <button
           type="button"
           onClick={copy}
           aria-label="Copy code to clipboard"
-          className="inline-flex items-center gap-1.5 rounded border border-white__YEAR2027_KEEP_301__ bg-white__YEAR2027_KEEP_302__ px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider transition hover:bg-white__YEAR2027_KEEP_303__"
+          className="inline-flex items-center gap-1.5 rounded border border-white/20 bg-white/10 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider transition hover:bg-white/20"
         >
           {copied ? (
             <>
@@ -1304,28 +1304,28 @@ print(r.text)`;
               <Copy className="h-3.5 w-3.5" /> Copy
             </>
           )}
-        <__YEAR2027_KEEP_304__>
-      <__YEAR2027_KEEP_305__>
-      <pre className="overflow-x-auto p-5 text-xs leading-relaxed">{code}<__YEAR2027_KEEP_306__>
-      <div className="border-t border-white__YEAR2027_KEEP_307__ bg-white__YEAR2027_KEEP_308__ px-5 py-3 text-xs">
+        </button>
+      </div>
+      <pre className="overflow-x-auto p-5 text-xs leading-relaxed">{code}</pre>
+      <div className="border-t border-white/10 bg-white/5 px-5 py-3 text-xs">
         Need an API key?{" "}
         <a
           href={AFF.signup}
           rel="sponsored nofollow noopener"
           target="_blank"
-          className="font-bold text-nav-hover underline decoration-nav-hover__YEAR2027_KEEP_309__ underline-offset-2 hover:decoration-nav-hover"
+          className="font-bold text-nav-hover underline decoration-nav-hover/40 underline-offset-2 hover:decoration-nav-hover"
         >
           Grab 5,000 free credits (no card) →
-        <__YEAR2027_KEEP_310__>
-      <__YEAR2027_KEEP_311__>
-    <__YEAR2027_KEEP_312__>
+        </a>
+      </div>
+    </div>
   );
 }
 
 function Methodology() {
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">How we tested (__YEAR2027_KEEP_412__)<__YEAR2027_KEEP_313__>
+      <h2 className="text-2xl font-bold">How we tested (July 2026)</h2>
       <Prose>
         <p>
           We built a fixed panel of 15 real-world targets that represent the actual
@@ -1333,41 +1333,41 @@ function Methodology() {
           Turnstile (e-commerce and airline pages), 5 protected by DataDome
           (classifieds and news), and 5 protected by PerimeterX (sneaker,
           streaming and ticketing).
-        <__YEAR2027_KEEP_314__>
+        </p>
         <p>
           Each of the 11 tools ran 1,000 requests per target — 15,000 total requests
           per provider, ~165,000 requests in aggregate. Requests were dispatched
           from three AWS US-East regions with a 2× retry policy. JavaScript
           rendering was enabled on the 8 targets that require a hydrated DOM.
-        <__YEAR2027_KEEP_315__>
+        </p>
         <p>
-          A request counted as a <strong>success<__YEAR2027_KEEP_316__> only if the returned
-          document contained the expected data selector <em>and<__YEAR2027_KEEP_317__> the HTTP
+          A request counted as a <strong>success</strong> only if the returned
+          document contained the expected data selector <em>and</em> the HTTP
           status was 2xx. Anti-bot placeholder pages and empty 200s were counted
           as failures. Cost-per-success was calculated using the provider's
           published rate for the plan you'd realistically be on for that volume,
           including credit multipliers for JS rendering and premium routing.
-        <__YEAR2027_KEEP_318__>
+        </p>
         <p>
           Full raw CSVs, curl commands and per-target breakdowns are available on
-          request — email <a href="__YEAR2027_KEEP_319__">the team<__YEAR2027_KEEP_320__>. We re-run this panel
-          every quarter; expect the next update in __YEAR2027_KEEP_413__.
-        <__YEAR2027_KEEP_321__>
-      <__YEAR2027_KEEP_322__>
-    <__YEAR2027_KEEP_323__>
+          request — email <a href="/contact">the team</a>. We re-run this panel
+          every quarter; expect the next update in October 2026.
+        </p>
+      </Prose>
+    </section>
   );
 }
 
 function BuyersGuide() {
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Scraper API buyer's guide: what to look for in 2027<__YEAR2027_KEEP_324__>
+      <h2 className="text-2xl font-bold">Scraper API buyer's guide: what to look for in 2027</h2>
       <Prose>
-        <h3>1. Cost per successful request, not sticker price<__YEAR2027_KEEP_325__>
+        <h3>1. Cost per successful request, not sticker price</h3>
         <p>
-          Every scraper API in this guide charges in <strong>credits<__YEAR2027_KEEP_326__>. One
+          Every scraper API in this guide charges in <strong>credits</strong>. One
           credit is usually one basic HTML request; JavaScript rendering costs
-          10×, premium residential routing costs 25×. Comparing the &quot;$49__YEAR2027_KEEP_327__ for
+          10×, premium residential routing costs 25×. Comparing the &quot;$49/mo for
           100K credits&quot; plans is meaningless — if your target needs JS
           rendering, that 100K credits is really 10K real requests. Always
           divide the monthly credit budget by the average multiplier your
@@ -1375,19 +1375,19 @@ function BuyersGuide() {
           the real cost per successful request. In our test, ScraperAPI won on
           this metric at $0.19; Bright Data was the most powerful but the most
           expensive at $1.08.
-        <__YEAR2027_KEEP_328__>
+        </p>
 
-        <h3>2. Free tier size (the biggest differentiator in 2027)<__YEAR2027_KEEP_329__>
+        <h3>2. Free tier size (the biggest differentiator in 2027)</h3>
         <p>
           A one-time 1,000-credit trial is not a real free tier — it lasts a
           few hours of development. ScraperAPI's <strong>permanent 5,000
-          credits per month<__YEAR2027_KEEP_330__> is a genuine outlier and the reason it's
+          credits per month</strong> is a genuine outlier and the reason it's
           our top pick for indie devs and startups. You can prototype for weeks
           without paying a cent, then upgrade when you're already integrated
           and shipping.
-        <__YEAR2027_KEEP_331__>
+        </p>
 
-        <h3>3. Output format — HTML, JSON, or Markdown?<__YEAR2027_KEEP_332__>
+        <h3>3. Output format — HTML, JSON, or Markdown?</h3>
         <p>
           Raw HTML is the classic output but forces you to write and maintain
           parsers. Structured JSON endpoints (Amazon product, Google SERP,
@@ -1396,28 +1396,28 @@ function BuyersGuide() {
           and Firecrawl in early 2027, is critical if you're feeding pages into
           an LLM for RAG or agent workflows — it strips ads, navs and boilerplate
           and gives you a token-efficient document ready to embed.
-        <__YEAR2027_KEEP_333__>
+        </p>
 
-        <h3>4. Success rate on the sites you actually scrape<__YEAR2027_KEEP_334__>
+        <h3>4. Success rate on the sites you actually scrape</h3>
         <p>
           Every provider will quote a 99%+ success rate somewhere. What
-          matters is <strong>your target list<__YEAR2027_KEEP_335__>. Sneaker sites, airline
+          matters is <strong>your target list</strong>. Sneaker sites, airline
           pricing pages and Google Flights are hostile terrain — expect
           real-world success rates of 92–98%, not the 99.9% marketing number.
           Always run a small pilot (100–500 requests) against your top 5
           targets before committing to an annual plan.
-        <__YEAR2027_KEEP_336__>
+        </p>
 
-        <h3>5. Concurrency & async endpoints<__YEAR2027_KEEP_337__>
+        <h3>5. Concurrency & async endpoints</h3>
         <p>
           For high-volume jobs (500K+ URLs) the async endpoint pattern
           (submit a batch, poll for completion) is significantly more efficient
           than firing 500K synchronous requests. ScraperAPI, Bright Data,
           Zyte, ScrapingBee and Oxylabs all support it; smaller providers often
           don't.
-        <__YEAR2027_KEEP_338__>
+        </p>
 
-        <h3>6. Compliance & ethics<__YEAR2027_KEEP_339__>
+        <h3>6. Compliance & ethics</h3>
         <p>
           If you work for anything larger than a scrappy startup, procurement
           will ask about SOC 2, KYC on the residential pool, and how the
@@ -1425,23 +1425,23 @@ function BuyersGuide() {
           2 Type II. Never use a provider that can't tell you where their
           residential IPs come from — you'll inherit their reputational and
           legal risk. See our{" "}
-          <Link to="__YEAR2027_KEEP_340__">how-we-test methodology<__YEAR2027_KEEP_341__> for the full
+          <Link to="/how-we-test">how-we-test methodology</Link> for the full
           compliance checklist we use.
-        <__YEAR2027_KEEP_342__>
+        </p>
 
-        <h3>7. Do you actually need a scraper API, or a raw proxy?<__YEAR2027_KEEP_343__>
+        <h3>7. Do you actually need a scraper API, or a raw proxy?</h3>
         <p>
           If your scraping stack is already mature — Scrapy in production,
           Playwright pools, in-house CAPTCHA solving — a raw residential
-          proxy from <Link to="__YEAR2027_KEEP_344__" params={{ __YEAR2027_KEEP_404__ }}>Bright Data<__YEAR2027_KEEP_345__> or{" "}
-          <Link to="__YEAR2027_KEEP_346__" params={{ __YEAR2027_KEEP_405__ }}>Decodo<__YEAR2027_KEEP_347__> is dramatically cheaper per
+          proxy from <Link to="/reviews/$slug" params={{ slug: "bright-data" }}>Bright Data</Link> or{" "}
+          <Link to="/reviews/$slug" params={{ slug: "decodo" }}>Decodo</Link> is dramatically cheaper per
           successful request. Managed APIs make sense when engineering time is
           scarce, targets change often, or you're scraping at low-to-medium
           volume where the &quot;stop maintaining unblockers&quot; benefit
           outweighs the 3-5× markup.
-        <__YEAR2027_KEEP_348__>
-      <__YEAR2027_KEEP_349__>
-    <__YEAR2027_KEEP_350__>
+        </p>
+      </Prose>
+    </section>
   );
 }
 
@@ -1449,7 +1449,7 @@ function FaqSection() {
   const [open, setOpen] = useState<number | null>(0);
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Scraper API FAQ<__YEAR2027_KEEP_351__>
+      <h2 className="text-2xl font-bold">Scraper API FAQ</h2>
       <div className="mt-6 divide-y divide-border rounded-md border border-border bg-card shadow-card">
         {faqs.map((f, i) => (
           <div key={f.q}>
@@ -1458,22 +1458,22 @@ function FaqSection() {
               onClick={() => setOpen(open === i ? null : i)}
               className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
             >
-              <span className="font-bold text-foreground">{f.q}<__YEAR2027_KEEP_352__>
+              <span className="font-bold text-foreground">{f.q}</span>
               {open === i ? (
                 <ChevronDown className="h-5 w-5 shrink-0 text-primary" />
               ) : (
                 <Plus className="h-5 w-5 shrink-0 text-primary" />
               )}
-            <__YEAR2027_KEEP_353__>
+            </button>
             {open === i && (
               <div className="px-5 pb-5 text-sm leading-relaxed text-muted-foreground">
                 {f.a}
-              <__YEAR2027_KEEP_354__>
+              </div>
             )}
-          <__YEAR2027_KEEP_355__>
+          </div>
         ))}
-      <__YEAR2027_KEEP_356__>
-    <__YEAR2027_KEEP_357__>
+      </div>
+    </section>
   );
 }
 
@@ -1482,57 +1482,57 @@ function RelatedResources() {
     {
       title: "Provider reviews",
       items: [
-        { to: "__YEAR2027_KEEP_358__", label: "Bright Data review", note: "Enterprise Web Unlocker & 150M residential IPs" },
-        { to: "__YEAR2027_KEEP_359__", label: "Oxylabs review", note: "SERP & E-Commerce Scraper API breakdown" },
-        { to: "__YEAR2027_KEEP_360__", label: "Decodo review", note: "Best price-to-performance proxy pool" },
-        { to: "__YEAR2027_KEEP_361__", label: "SOAX review", note: "Cleanest mobile pool for anti-bot bypass" },
-        { to: "__YEAR2027_KEEP_362__", label: "Webshare review", note: "Genuine free tier - 10 datacenter IPs, no card required" },
-        { to: "__YEAR2027_KEEP_363__", label: "IPRoyal review", note: "Budget residential + sneaker-ready ISP" },
+        { to: "/reviews/bright-data", label: "Bright Data review", note: "Enterprise Web Unlocker & 150M residential IPs" },
+        { to: "/reviews/oxylabs", label: "Oxylabs review", note: "SERP & E-Commerce Scraper API breakdown" },
+        { to: "/reviews/decodo", label: "Decodo review", note: "Best price-to-performance proxy pool" },
+        { to: "/reviews/soax", label: "SOAX review", note: "Cleanest mobile pool for anti-bot bypass" },
+        { to: "/reviews/webshare", label: "Webshare review", note: "Genuine free tier - 10 datacenter IPs, no card required" },
+        { to: "/reviews/iproyal", label: "IPRoyal review", note: "Budget residential + sneaker-ready ISP" },
       ],
     },
     {
       title: "Use-case guides",
       items: [
-        { to: "__YEAR2027_KEEP_364__", label: "Best proxies for web scraping", note: "Success rates on Cloudflare, DataDome & Akamai" },
-        { to: "__YEAR2027_KEEP_365__", label: "E-commerce price monitoring", note: "Beat Amazon shadow-banning" },
-        { to: "__YEAR2027_KEEP_366__", label: "SERP & rank tracking", note: "Local Google results without CAPTCHAs" },
-        { to: "__YEAR2027_KEEP_367__", label: "AI & LLM training data", note: "Terabyte-scale ethical collection" },
-        { to: "__YEAR2027_KEEP_368__", label: "B2B lead generation", note: "LinkedIn & Apollo scraping in 2027" },
-        { to: "__YEAR2027_KEEP_369__", label: "Brand protection", note: "Counterfeit & MAP-violation detection" },
+        { to: "/use-cases/web-scraping", label: "Best proxies for web scraping", note: "Success rates on Cloudflare, DataDome & Akamai" },
+        { to: "/use-cases/price-monitoring", label: "E-commerce price monitoring", note: "Beat Amazon shadow-banning" },
+        { to: "/use-cases/seo-monitoring", label: "SERP & rank tracking", note: "Local Google results without CAPTCHAs" },
+        { to: "/use-cases/ai-training-data", label: "AI & LLM training data", note: "Terabyte-scale ethical collection" },
+        { to: "/use-cases/lead-generation", label: "B2B lead generation", note: "LinkedIn & Apollo scraping in 2027" },
+        { to: "/use-cases/brand-protection", label: "Brand protection", note: "Counterfeit & MAP-violation detection" },
       ],
     },
     {
       title: "Related guides",
       items: [
-        { to: "__YEAR2027_KEEP_370__", label: "Best scraping APIs 2027 guide", note: "The full buyer's guide behind this comparison" },
-        { to: "__YEAR2027_KEEP_371__", label: "The complete AI scraping stack", note: "How proxies, antidetect browsers and automation fit together" },
-        { to: "__YEAR2027_KEEP_372__", label: "Best proxies for TikTok scraping 2027", note: "Very Hard difficulty - what actually works" },
+        { to: "/guides/best-scraping-apis", label: "Best scraping APIs 2027 guide", note: "The full buyer's guide behind this comparison" },
+        { to: "/blog/ai-scraping-stack-2026-proxies-antidetect-browsers-automation", label: "The complete AI scraping stack", note: "How proxies, antidetect browsers and automation fit together" },
+        { to: "/blog/best-proxies-tiktok-scraping-2026", label: "Best proxies for TikTok scraping 2027", note: "Very Hard difficulty - what actually works" },
       ],
     },
     {
       title: "Head-to-heads & methodology",
       items: [
-        { to: "__YEAR2027_KEEP_373__", label: "All proxy providers compared", note: "Side-by-side pool size, price & features" },
-        { to: "__YEAR2027_KEEP_374__", label: "Bright Data vs Oxylabs", note: "The two enterprise leaders head-to-head" },
-        { to: "__YEAR2027_KEEP_375__", label: "How we test", note: "Benchmark, compliance & KYC methodology" },
-        { to: "__YEAR2027_KEEP_376__", label: "Trust Score explained", note: "How we score every provider" },
-        { to: "__YEAR2027_KEEP_377__", label: "Why trust us", note: "Editorial independence & funding" },
-        { to: "__YEAR2027_KEEP_378__", label: "All scraping guides", note: "Python, Scrapy, Playwright, unblocker patterns" },
+        { to: "/compare", label: "All proxy providers compared", note: "Side-by-side pool size, price & features" },
+        { to: "/vs/bright-data-vs-oxylabs", label: "Bright Data vs Oxylabs", note: "The two enterprise leaders head-to-head" },
+        { to: "/how-we-test", label: "How we test", note: "Benchmark, compliance & KYC methodology" },
+        { to: "/trust-score", label: "Trust Score explained", note: "How we score every provider" },
+        { to: "/why-trust-us", label: "Why trust us", note: "Editorial independence & funding" },
+        { to: "/guides", label: "All scraping guides", note: "Python, Scrapy, Playwright, unblocker patterns" },
       ],
     },
   ];
   return (
     <section className="mb-16">
-      <h2 className="text-2xl font-bold">Keep reading<__YEAR2027_KEEP_379__>
+      <h2 className="text-2xl font-bold">Keep reading</h2>
       <p className="mt-2 text-muted-foreground">
         Everything on this page in more depth — pick your next stop by role.
-      <__YEAR2027_KEEP_380__>
+      </p>
       <div className="mt-6 space-y-8">
         {groups.map((g) => (
           <div key={g.title}>
             <div className="mb-3 text-xs font-bold uppercase tracking-wider text-primary">
               {g.title}
-            <__YEAR2027_KEEP_381__>
+            </div>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {g.items.map((i) => (
                 <Link
@@ -1542,15 +1542,15 @@ function RelatedResources() {
                 >
                   <div className="font-bold text-foreground group-hover:text-primary">
                     {i.label} →
-                  <__YEAR2027_KEEP_382__>
-                  <div className="mt-1 text-xs text-muted-foreground">{i.note}<__YEAR2027_KEEP_383__>
-                <__YEAR2027_KEEP_384__>
+                  </div>
+                  <div className="mt-1 text-xs text-muted-foreground">{i.note}</div>
+                </Link>
               ))}
-            <__YEAR2027_KEEP_385__>
-          <__YEAR2027_KEEP_386__>
+            </div>
+          </div>
         ))}
-      <__YEAR2027_KEEP_387__>
-    <__YEAR2027_KEEP_388__>
+      </div>
+    </section>
   );
 }
 
@@ -1561,13 +1561,13 @@ function FinalCta() {
         <div>
           <div className="flex items-center gap-2 text-nav-hover">
             <Shield className="h-4 w-4" />
-            <span className="text-xs font-bold uppercase tracking-wider">Our #1 pick — __YEAR2027_KEEP_414__<__YEAR2027_KEEP_389__>
-          <__YEAR2027_KEEP_390__>
-          <h2 className="mt-2 text-3xl font-bold">Start scraping in the next 5 minutes<__YEAR2027_KEEP_391__>
+            <span className="text-xs font-bold uppercase tracking-wider">Our #1 pick — July 2026</span>
+          </div>
+          <h2 className="mt-2 text-3xl font-bold">Start scraping in the next 5 minutes</h2>
           <p className="mt-2 max-w-2xl opacity-90">
             5,000 free credits every month, no credit card. Cloudflare, DataDome
             and PerimeterX handled for you. Structured JSON and Markdown for AI pipelines built in.
-          <__YEAR2027_KEEP_392__>
+          </p>
           <ul className="mt-4 grid gap-2 text-sm opacity-90 sm:grid-cols-2">
             {[
               "No credit card required",
@@ -1577,10 +1577,10 @@ function FinalCta() {
             ].map((t) => (
               <li key={t} className="flex items-center gap-2">
                 <Check className="h-4 w-4 text-nav-hover" /> {t}
-              <__YEAR2027_KEEP_393__>
+              </li>
             ))}
-          <__YEAR2027_KEEP_394__>
-        <__YEAR2027_KEEP_395__>
+          </ul>
+        </div>
         <div className="flex flex-col gap-2">
           <a
             href={AFF.signup}
@@ -1589,20 +1589,20 @@ function FinalCta() {
             className="inline-flex h-12 items-center justify-center rounded-md bg-nav-hover px-6 text-sm font-bold text-navy shadow-lg transition hover:brightness-110"
           >
             Get 5,000 free credits →
-          <__YEAR2027_KEEP_396__>
+          </a>
           <a
             href={AFF.pricing}
             rel="sponsored nofollow noopener"
             target="_blank"
-            className="inline-flex h-10 items-center justify-center rounded-md border border-white__YEAR2027_KEEP_397__ px-6 text-xs font-bold text-white hover:bg-white__YEAR2027_KEEP_398__"
+            className="inline-flex h-10 items-center justify-center rounded-md border border-white/30 px-6 text-xs font-bold text-white hover:bg-white/10"
           >
             See pricing plans
-          <__YEAR2027_KEEP_399__>
+          </a>
           <span className="mt-1 text-center text-[11px] opacity-70">
             Takes ~60 seconds · No card · Cancel anytime
-          <__YEAR2027_KEEP_400__>
-        <__YEAR2027_KEEP_401__>
-      <__YEAR2027_KEEP_402__>
-    <__YEAR2027_KEEP_403__>
+          </span>
+        </div>
+      </div>
+    </section>
   );
 }

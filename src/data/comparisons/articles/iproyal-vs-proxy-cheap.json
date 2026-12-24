@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal and Proxy-Cheap both sell to price-conscious buyers, but they compete in different ways. Proxy-Cheap is currently advertising rotating residential traffic at $0.78__YEAR2027_KEEP_1__ with no monthly plan, one of the lowest prices on the market. IPRoyal costs several times more per gigabyte at small volumes but offers city targeting, sticky sessions up to seven days and traffic that never expires. Both also sell cheap static ISP and datacenter IPs. Here is how to choose between the cheapest option and the more feature-rich one."
+      "text": "IPRoyal and Proxy-Cheap both sell to price-conscious buyers, but they compete in different ways. Proxy-Cheap is currently advertising rotating residential traffic at $0.78/GB with no monthly plan, one of the lowest prices on the market. IPRoyal costs several times more per gigabyte at small volumes but offers city targeting, sticky sessions up to seven days and traffic that never expires. Both also sell cheap static ISP and datacenter IPs. Here is how to choose between the cheapest option and the more feature-rich one."
     },
     {
       "type": "heading",
@@ -55,12 +55,12 @@
         ],
         [
           "Entry price",
-          "$7__YEAR2027_KEEP_2__ (1 GB subscription) or $7.35__YEAR2027_KEEP_3__ pay-as-you-go",
-          "$0.78__YEAR2027_KEEP_4__ promotional price (list $2.60__YEAR2027_KEEP_5__)"
+          "$7/GB (1 GB subscription) or $7.35/GB pay-as-you-go",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
-          "$52.50 (10 GB subscription, $5.25__YEAR2027_KEEP_6__)",
+          "$52.50 (10 GB subscription, $5.25/GB)",
           "$7.80 at the promo rate ($26 at list)"
         ],
         [
@@ -70,8 +70,8 @@
         ],
         [
           "Best published rate",
-          "$1.75__YEAR2027_KEEP_7__ at 10 TB",
-          "$0.78__YEAR2027_KEEP_8__ while the promotion runs"
+          "$1.75/GB at 10 TB",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -91,7 +91,7 @@
         [
           "Other products",
           "ISP, datacenter, mobile, Web Unblocker",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_9__, static and rotating mobile"
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75__YEAR2027_KEEP_10__ rate needs a 10 TB purchase; Mid-volume prices are not published."
+      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75/GB rate needs a 10 TB purchase; Mid-volume prices are not published."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25__YEAR2027_KEEP_11__); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75__YEAR2027_KEEP_12__ rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard."
+      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25/GB); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75/GB rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_13__ (a promotional price against a $2.60__YEAR2027_KEEP_14__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_15__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is IPRoyal or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $52.50. At scale, IPRoyal's best published rate is $1.75__YEAR2027_KEEP_16__ at 10 TB and Proxy-Cheap's is $0.78__YEAR2027_KEEP_17__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $52.50. At scale, IPRoyal's best published rate is $1.75/GB at 10 TB and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, IPRoyal or Proxy-Cheap?",
@@ -292,8 +292,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. IPRoyal is best for irregular or seasonal projects; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_18__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Proxy-Cheap wins on price by a wide margin: about $7.80 for 10 GB at its current promotional rate against $52.50 at IPRoyal, with no subscription. For moderate-difficulty scraping and country-level work, that is hard to beat. IPRoyal is worth the premium when you need city or state targeting, very long sticky sessions for account management, or a provider with a longer track record in independent benchmarks. A sensible approach is to test Proxy-Cheap on your targets first and only move to IPRoyal if success rates or targeting fall short.",
   "wordCount": 1785
 }

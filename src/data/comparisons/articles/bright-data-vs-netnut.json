@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data is the most complete enterprise replacement for NetNut: a 150M+ residential pool, ISP, datacenter and mobile networks, ZIP, ASN and carrier targeting, and managed Web Unlocker, SERP API and Scraping Browser products, backed by KYC and compliance processes that procurement teams can review. It costs more at entry ($8__YEAR2027_KEEP_1__ list, often discounted 50%), but monthly plans fall to $2.50__YEAR2027_KEEP_2__, close to NetNut's old volume rates. For large ad-verification and scraping operations, it is the lowest-risk landing spot."
+      "text": "Bright Data is the most complete enterprise replacement for NetNut: a 150M+ residential pool, ISP, datacenter and mobile networks, ZIP, ASN and carrier targeting, and managed Web Unlocker, SERP API and Scraping Browser products, backed by KYC and compliance processes that procurement teams can review. It costs more at entry ($8/GB list, often discounted 50%), but monthly plans fall to $2.50/GB, close to NetNut's old volume rates. For large ad-verification and scraping operations, it is the lowest-risk landing spot."
     },
     {
       "type": "paragraph",
@@ -40,31 +40,31 @@
         [
           "Residential pool (advertised)",
           "150M+",
-          "Unavailable since __YEAR2027_KEEP_26__"
+          "Unavailable since July 2026"
         ],
         [
           "Countries",
           "195",
-          "n__YEAR2027_KEEP_3__"
+          "n/a"
         ],
         [
           "Targeting",
           "Country, state, city, ZIP, ASN and carrier",
-          "n__YEAR2027_KEEP_4__"
+          "n/a"
         ],
         [
           "Protocols",
           "HTTP, HTTPS, SOCKS5",
-          "n__YEAR2027_KEEP_5__"
+          "n/a"
         ],
         [
           "Sessions",
           "Rotating per request or sticky sessions you control per zone",
-          "n__YEAR2027_KEEP_6__"
+          "n/a"
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_7__ pay-as-you-go list price (50%-off promos are frequent)",
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
           "Unavailable"
         ],
         [
@@ -74,13 +74,13 @@
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_8__)",
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
           "Unavailable"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_9__ on its largest public monthly plan",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_10__ on larger plans"
+          "$2.50/GB on its largest public monthly plan",
+          "Formerly about $1.87-$3.53/GB on larger plans"
         ],
         [
           "Billing model",
@@ -90,12 +90,12 @@
         [
           "Unused traffic",
           "Monthly plan allowances reset each cycle",
-          "n__YEAR2027_KEEP_11__"
+          "n/a"
         ],
         [
           "Trial",
           "Free trial for business accounts, no card required",
-          "n__YEAR2027_KEEP_12__"
+          "n/a"
         ],
         [
           "Other products",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_13__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_14__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_15__) and fall to around $2.50__YEAR2027_KEEP_16__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Bright Data: 10 GB comes to $80 PAYG list (about $40 when the half-price promo runs), and 100 GB comes to $499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_17__). NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_18__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Bright Data: 10 GB comes to $80 PAYG list (about $40 when the half-price promo runs), and 100 GB comes to $499 Growth plan (141 GB included, about $3.50/GB). NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Bright Data is strongest for enterprise data teams with budget for managed tooling and hard targets where unblocking APIs save engineering time, starts at $8__YEAR2027_KEEP_19__ pay-as-you-go list price (50%-off promos are frequent), and offers free trial for business accounts, no card required. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Bright Data is strongest for enterprise data teams with budget for managed tooling and hard targets where unblocking APIs save engineering time, starts at $8/GB pay-as-you-go list price (50%-off promos are frequent), and offers free trial for business accounts, no card required. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "Bright Data vs NetNut (2027)",
   "subtitle": "NetNut Is Offline: Moving to Bright Data",
   "seoTitle": "Bright Data vs NetNut (2027): NetNut Alternative",
-  "description": "NetNut was seized in __YEAR2027_KEEP_27__. See how Bright Data compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Bright Data compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "bright data vs netnut , bright data vs netnut 2027, bright data vs netnut pricing, bright data vs netnut comparison",
   "pageEnd": 349,
   "slug": "bright-data-vs-netnut",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is Bright Data a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Bright Data is best for enterprise data teams with budget for managed tooling and hard targets where unblocking APIs save engineering time. It starts at $8__YEAR2027_KEEP_20__ pay-as-you-go list price (50%-off promos are frequent)."
+      "a": "Yes, for most former NetNut use cases. Bright Data is best for enterprise data teams with budget for managed tooling and hard targets where unblocking APIs save engineering time. It starts at $8/GB pay-as-you-go list price (50%-off promos are frequent)."
     },
     {
       "q": "How much does Bright Data cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_21__ Bright Data starts at $8__YEAR2027_KEEP_22__ pay-as-you-go list price (50%-off promos are frequent), and its best published rate is $2.50__YEAR2027_KEEP_23__ on its largest public monthly plan."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Bright Data starts at $8/GB pay-as-you-go list price (50%-off promos are frequent), and its best published rate is $2.50/GB on its largest public monthly plan."
     },
     {
       "q": "Does Bright Data support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "Free trial for business accounts, no card required."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_28__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Bright Data is the most complete enterprise replacement for NetNut: a 150M+ residential pool, ISP, datacenter and mobile networks, ZIP, ASN and carrier targeting, and managed Web Unlocker, SERP API and Scraping Browser products, backed by KYC and compliance processes that procurement teams can review. It costs more at entry ($8__YEAR2027_KEEP_24__ list, often discounted 50%), but monthly plans fall to $2.50__YEAR2027_KEEP_25__, close to NetNut's old volume rates. For large ad-verification and scraping operations, it is the lowest-risk landing spot.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Bright Data is the most complete enterprise replacement for NetNut: a 150M+ residential pool, ISP, datacenter and mobile networks, ZIP, ASN and carrier targeting, and managed Web Unlocker, SERP API and Scraping Browser products, backed by KYC and compliance processes that procurement teams can review. It costs more at entry ($8/GB list, often discounted 50%), but monthly plans fall to $2.50/GB, close to NetNut's old volume rates. For large ad-verification and scraping operations, it is the lowest-risk landing spot.",
   "wordCount": 1710
 }

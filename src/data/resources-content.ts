@@ -5,13 +5,13 @@ export interface ResourceEntry {
   metaDescription: string;
   intro: string;
   sections: { heading: string; paragraphs: string[] }[];
-  __YEAR2027_KEEP_0__ Free browser-based tool: emits WebApplication JSON-LD schema. */
+  /** Free browser-based tool: emits WebApplication JSON-LD schema. */
   tool?: { name: string; category: string };
 }
 
 export const resourcesContent: ResourceEntry[] = [
   {
-    __YEAR2027_KEEP_15__,
+    slug: "cost-calculator",
     title: "Proxy Cost Calculator - True Cost Per 1,000 Successful Requests",
     metaTitle: "Proxy Cost Calculator - True Cost After Blocked Requests",
     metaDescription: "Free proxy cost calculator using our own measured block rates - see the real monthly cost per provider once failed requests are priced in, not the sticker per-GB rate.",
@@ -19,18 +19,18 @@ export const resourcesContent: ResourceEntry[] = [
     tool: { name: "Proxy True Cost Calculator", category: "BusinessApplication" },
     sections: [
       { heading: "Why per-GB pricing lies to you", paragraphs: [
-        "Residential and mobile proxies are billed per gigabyte of bandwidth used, and that meter runs on blocked responses too. A provider at $1.24__YEAR2027_KEEP_1__ with a 76% success rate on your target moves more bytes to deliver the same 100,000 usable pages than a provider at $2.71__YEAR2027_KEEP_2__ with 93% success - and the cheap sticker price can end up the more expensive invoice.",
+        "Residential and mobile proxies are billed per gigabyte of bandwidth used, and that meter runs on blocked responses too. A provider at $1.24/GB with a 76% success rate on your target moves more bytes to deliver the same 100,000 usable pages than a provider at $2.71/GB with 93% success - and the cheap sticker price can end up the more expensive invoice.",
         "The only number that lets you compare providers honestly is cost per 1,000 successful requests on the protection your target actually runs. That is what the calculator above computes, using published entry pricing and the success rates we measured ourselves rather than rates providers quote in marketing.",
       ] },
       { heading: "Real 2027 pricing benchmarks", paragraphs: [
-        "Pay-as-you-go residential pricing in 2027 ranges from roughly $1.75__YEAR2027_KEEP_3__ (IPRoyal) at the budget end to $8__YEAR2027_KEEP_4__ (Bright Data, Oxylabs) at the premium, enterprise-support end. Committed-volume plans bring the higher end down substantially - often to $2.50-5__YEAR2027_KEEP_5__ at real production scale.",
+        "Pay-as-you-go residential pricing in 2027 ranges from roughly $1.75/GB (IPRoyal) at the budget end to $8/GB (Bright Data, Oxylabs) at the premium, enterprise-support end. Committed-volume plans bring the higher end down substantially - often to $2.50-5/GB at real production scale.",
         "Datacenter proxies are far cheaper per unit, typically $0.50-2 per IP per month, but are blocked far more often on protected targets, so the true cost-per-successful-request can end up higher than a pricier residential plan once retries are factored in.",
 
       ] },
     ],
   },
   {
-    __YEAR2027_KEEP_16__,
+    slug: "glossary",
     title: "Proxy Glossary - Every Term Explained in Plain English",
     metaTitle: "Proxy Glossary 2027 - Residential, ASN, CGNAT & More Explained",
     metaDescription: "Every proxy term explained in plain English - residential, datacenter, ISP proxy, rotating vs sticky sessions, ASN, CGNAT, fingerprinting and more.",
@@ -55,23 +55,23 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_17__,
+    slug: "proxy-type-cheatsheet",
     title: "Proxy Type Cheatsheet - Residential vs Datacenter vs ISP vs Mobile",
     metaTitle: "Proxy Type Cheatsheet 2027 - Residential vs Datacenter vs ISP vs Mobile",
     metaDescription: "Quick reference: residential, datacenter, ISP and mobile proxies compared on speed, cost, trust level and best use case - pick the right type in 30 seconds.",
     intro: "Four proxy types, four different jobs. Here is the fast version - which type to reach for, and why.",
     sections: [
       { heading: "Residential proxies", paragraphs: [
-        "Best for: general-purpose scraping, sites that block datacenter ranges, localized content access. Typical cost: $2-10__YEAR2027_KEEP_6__ Trust level: high - looks like a real consumer device. Trade-off: more expensive per GB than datacenter, and rotating IPs can break logged-in sessions.",
+        "Best for: general-purpose scraping, sites that block datacenter ranges, localized content access. Typical cost: $2-10/GB. Trust level: high - looks like a real consumer device. Trade-off: more expensive per GB than datacenter, and rotating IPs can break logged-in sessions.",
       ] },
       { heading: "Datacenter proxies", paragraphs: [
-        "Best for: high-volume requests against unprotected or lightly-protected targets, speed-sensitive automation. Typical cost: $0.50-2__YEAR2027_KEEP_7__ Trust level: low - IP ranges are well known and frequently blocked by anti-bot systems. Trade-off: cheapest and fastest option, but fails fast against any real protection.",
+        "Best for: high-volume requests against unprotected or lightly-protected targets, speed-sensitive automation. Typical cost: $0.50-2/IP. Trust level: low - IP ranges are well known and frequently blocked by anti-bot systems. Trade-off: cheapest and fastest option, but fails fast against any real protection.",
       ] },
       { heading: "ISP (static residential) proxies", paragraphs: [
-        "Best for: account management, social media automation, anything requiring a consistent identity over time. Typical cost: $0.75-1.50__YEAR2027_KEEP_8__ Trust level: high, with the stability of a fixed IP. Trade-off: costs more than datacenter, and a smaller pool than rotating residential.",
+        "Best for: account management, social media automation, anything requiring a consistent identity over time. Typical cost: $0.75-1.50/IP. Trust level: high, with the stability of a fixed IP. Trade-off: costs more than datacenter, and a smaller pool than rotating residential.",
       ] },
       { heading: "Mobile proxies", paragraphs: [
-        "Best for: the hardest anti-bot targets - social media platforms, ad verification, sneaker sites. Typical cost: $2-20__YEAR2027_KEEP_9__, the most expensive tier. Trust level: highest available - carrier-grade NAT makes mobile IPs nearly impossible to block without collateral damage. Trade-off: highest cost, reserve it for targets that actually need it.",
+        "Best for: the hardest anti-bot targets - social media platforms, ad verification, sneaker sites. Typical cost: $2-20/GB, the most expensive tier. Trust level: highest available - carrier-grade NAT makes mobile IPs nearly impossible to block without collateral damage. Trade-off: highest cost, reserve it for targets that actually need it.",
       ] },
       { heading: "The 10-second decision", paragraphs: [
         "Unprotected target, need volume and speed: datacenter. General scraping on a protected site: residential. Managing accounts or long sessions: ISP. Hardest possible target (social media, ad verification): mobile.",
@@ -79,14 +79,14 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_18__,
+    slug: "anti-bot-reference",
     title: "Anti-Bot Reference - How Cloudflare, DataDome, PerimeterX and Akamai Actually Work",
     metaTitle: "Anti-Bot Reference 2027 - Cloudflare, DataDome, PerimeterX, Akamai",
     metaDescription: "How the major anti-bot systems actually detect automated traffic - IP reputation, TLS fingerprinting, behavioral analysis and what it takes to pass each one in 2027.",
     intro: "Every major anti-bot vendor works differently under the hood. Here is what each one actually checks, in plain terms.",
     sections: [
       { heading: "Cloudflare Bot Management", paragraphs: [
-        "Combines IP reputation scoring, TLS__YEAR2027_KEEP_10__ fingerprinting, and a machine-learning behavioral model trained across Cloudflare's entire network. Datacenter IPs are flagged fast; residential IPs with a consistent, realistic TLS fingerprint pass more often. JavaScript challenges (the 'checking your browser' interstitial) specifically test whether a real browser engine is executing the page.",
+        "Combines IP reputation scoring, TLS/JA3 fingerprinting, and a machine-learning behavioral model trained across Cloudflare's entire network. Datacenter IPs are flagged fast; residential IPs with a consistent, realistic TLS fingerprint pass more often. JavaScript challenges (the 'checking your browser' interstitial) specifically test whether a real browser engine is executing the page.",
       ] },
       { heading: "DataDome", paragraphs: [
         "Runs a real-time detection engine that scores every request in milliseconds, combining device fingerprinting, IP reputation and behavioral signals like mouse movement and request timing. DataDome is known for being aggressive on datacenter and known-VPN ranges specifically, and is a common target for e-commerce and ticketing sites.",
@@ -103,7 +103,7 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_19__,
+    slug: "http-vs-socks5",
     title: "HTTP vs SOCKS5 Proxies - When Each Protocol Matters",
     metaTitle: "HTTP vs SOCKS5 Proxy 2027 - Which Protocol Do You Actually Need?",
     metaDescription: "HTTP and SOCKS5 proxies explained - the real technical differences, and when each protocol actually matters for your use case.",
@@ -121,7 +121,7 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_20__,
+    slug: "sticky-vs-rotating",
     title: "Sticky vs Rotating Sessions - Pick the Right Strategy",
     metaTitle: "Sticky vs Rotating Proxy Sessions - Which One Do You Need in 2027?",
     metaDescription: "Sticky and rotating proxy sessions explained - when each session strategy is the right call for your scraping or automation workload.",
@@ -139,7 +139,7 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_21__,
+    slug: "fingerprint-checker",
     title: "Browser Fingerprint Checker - Canvas, WebGL and WebRTC Leak Test",
     metaTitle: "Browser Fingerprint Checker - WebRTC Leak Test",
     metaDescription: "Free browser fingerprint checker and WebRTC leak test - see if your proxy is leaking your real IP, and check your canvas, WebGL and device fingerprint live.",
@@ -159,13 +159,13 @@ export const resourcesContent: ResourceEntry[] = [
         "CPU core count, device memory, screen resolution and colour depth are individually weak signals, but combined they narrow you down quickly. A useful sanity check: does the profile look like a plausible consumer machine? A 1x1 viewport, one CPU core or a missing renderer string is a stronger bot signal than any single IP-based check.",
       ] },
       { heading: "Timezone and language consistency", paragraphs: [
-        "Mismatches are what get sessions flagged. If your IP geolocates to Germany but your browser reports an America__YEAR2027_KEEP_11__ timezone and en-US as the only accepted language, the two stories do not agree, and that inconsistency is trivially detectable. Compare the values above against the IP-based location shown by our what-is-my-ip tool.",
+        "Mismatches are what get sessions flagged. If your IP geolocates to Germany but your browser reports an America/New_York timezone and en-US as the only accepted language, the two stories do not agree, and that inconsistency is trivially detectable. Compare the values above against the IP-based location shown by our what-is-my-ip tool.",
         "For anything session-based - account management, checkout flows, ad verification - align timezone, language and locale with the proxy exit country before you start. It costs nothing and removes one of the easiest reasons to challenge your traffic.",
       ] },
     ],
   },
   {
-    __YEAR2027_KEEP_22__,
+    slug: "what-is-my-ip",
     title: "What Is My Proxy IP - Verify Your Proxy or VPN Is Working",
     metaTitle: "What Is My Proxy IP - Check If Your VPN Is Working",
     metaDescription: "Check the IP address websites actually see, with country, city and ISP - the fastest way to verify your proxy or VPN is really hiding your real IP.",
@@ -177,7 +177,7 @@ export const resourcesContent: ResourceEntry[] = [
         "Also check the network owner line. An ISP or organisation name belonging to a hosting company means you are on a datacenter IP, whatever the provider called the plan. A consumer ISP name is the signature of a genuine residential or ISP proxy.",
       ] },
       { heading: "Comparing IP location with browser signals", paragraphs: [
-        "The timezone and language shown next to the IP data come from your browser, not from the network. Sites compare the two constantly. An IP in Tokyo paired with a Europe__YEAR2027_KEEP_12__ browser timezone is a contradiction no real visitor produces, and it is one of the cheapest checks an anti-bot system can run.",
+        "The timezone and language shown next to the IP data come from your browser, not from the network. Sites compare the two constantly. An IP in Tokyo paired with a Europe/London browser timezone is a contradiction no real visitor produces, and it is one of the cheapest checks an anti-bot system can run.",
         "If the two do not match, either set your browser or automation profile to the proxy exit country's timezone and locale, or pick a proxy exit closer to your real profile. For a full picture of the other signals sites read, run our fingerprint checker.",
       ] },
       { heading: "What this tool cannot tell you", paragraphs: [
@@ -187,15 +187,15 @@ export const resourcesContent: ResourceEntry[] = [
     ],
   },
   {
-    __YEAR2027_KEEP_23__,
+    slug: "user-agent-generator",
     title: "User-Agent Generator for Scraping - Real Current UA Strings",
     metaTitle: "User Agent Generator for Scraping - Real 2027 Strings",
-    metaDescription: "Free user agent generator for scraping and testing - copy real, current 2027 Chrome, Firefox, Safari, Android and iOS user agent strings with one click.",
+    metaDescription: "Free user agent generator for scraping and testing - copy real, current 2026 Chrome, Firefox, Safari, Android and iOS user agent strings with one click.",
     intro: "Pick a browser and platform, get a real, current User-Agent string, and copy it with one click. A User-Agent is the header your client sends to identify its browser, engine and operating system - servers read it to decide what to serve, and anti-bot systems read it to decide whether to trust you.",
     tool: { name: "User-Agent Generator", category: "DeveloperApplication" },
     sections: [
       { heading: "Why the default user agent gets you blocked", paragraphs: [
-        "HTTP libraries announce themselves honestly. Send a request with python-requests__YEAR2027_KEEP_13__ or Go-http-client__YEAR2027_KEEP_14__ in the header and you have told the server you are a script before it has looked at anything else. Blocking that is a single rule, and most protected sites have had it in place for years.",
+        "HTTP libraries announce themselves honestly. Send a request with python-requests/2.32 or Go-http-client/1.1 in the header and you have told the server you are a script before it has looked at anything else. Blocking that is a single rule, and most protected sites have had it in place for years.",
         "Swapping in a real browser User-Agent removes that one trivially cheap reason to refuse you. It is the lowest-effort change in scraping, and it is also the most commonly skipped one.",
       ] },
       { heading: "Keep the User-Agent consistent with everything else", paragraphs: [

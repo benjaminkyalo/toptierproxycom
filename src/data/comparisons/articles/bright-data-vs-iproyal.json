@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal is the better choice for small teams, irregular projects and account management: entry is $7 for 1 GB, 10 GB costs $52.50 against $80 at Bright Data's list price, traffic never expires, and sticky sessions run up to seven days. Bright Data is the better choice for hard targets and enterprise pipelines, where its pool depth, ZIP, ASN and carrier targeting, Web Unlocker and SERP API save real engineering time, and its monthly plans fall to $2.50__YEAR2027_KEEP_1__ Watch for Bright Data's frequent 50%-off promotions, which narrow the gap."
+      "text": "IPRoyal is the better choice for small teams, irregular projects and account management: entry is $7 for 1 GB, 10 GB costs $52.50 against $80 at Bright Data's list price, traffic never expires, and sticky sessions run up to seven days. Bright Data is the better choice for hard targets and enterprise pipelines, where its pool depth, ZIP, ASN and carrier targeting, Web Unlocker and SERP API save real engineering time, and its monthly plans fall to $2.50/GB. Watch for Bright Data's frequent 50%-off promotions, which narrow the gap."
     },
     {
       "type": "paragraph",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$7__YEAR2027_KEEP_3__ (1 GB subscription) or $7.35__YEAR2027_KEEP_4__ pay-as-you-go"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$7/GB (1 GB subscription) or $7.35/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
           "$80 PAYG list (about $40 when the half-price promo runs)",
-          "$52.50 (10 GB subscription, $5.25__YEAR2027_KEEP_5__)"
+          "$52.50 (10 GB subscription, $5.25/GB)"
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_6__)",
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
           "Shown in the dashboard; not published"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_7__ on its largest public monthly plan",
-          "$1.75__YEAR2027_KEEP_8__ at 10 TB"
+          "$2.50/GB on its largest public monthly plan",
+          "$1.75/GB at 10 TB"
         ],
         [
           "Billing model",
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal built its reputation on flexible, non-expiring residential bandwidth and straightforward pricing. The pool is smaller than the enterprise networks at 32M+ advertised IPs, but it covers 195 countries, supports SOCKS5, and offers some of the longest sticky sessions available (up to seven days). Its headline $1.75__YEAR2027_KEEP_9__ rate only applies at 10 TB; most buyers will pay between $5 and $7 per GB on small orders."
+      "text": "IPRoyal built its reputation on flexible, non-expiring residential bandwidth and straightforward pricing. The pool is smaller than the enterprise networks at 32M+ advertised IPs, but it covers 195 countries, supports SOCKS5, and offers some of the longest sticky sessions available (up to seven days). Its headline $1.75/GB rate only applies at 10 TB; most buyers will pay between $5 and $7 per GB on small orders."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75__YEAR2027_KEEP_10__ rate needs a 10 TB purchase; Mid-volume prices are not published."
+      "text": "Strengths: Residential traffic that does not expire; Sticky sessions up to 7 days; Can start with a single gigabyte; Several proxy types plus Web Unblocker in one account. Weak spots: Smaller pool than the enterprise networks; Headline $1.75/GB rate needs a 10 TB purchase; Mid-volume prices are not published."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_11__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_12__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_13__) and fall to around $2.50__YEAR2027_KEEP_14__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25__YEAR2027_KEEP_15__); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75__YEAR2027_KEEP_16__ rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard."
+      "text": "IPRoyal's residential subscription costs $7 for 1 GB, $11.90 for 2 GB and $52.50 for 10 GB ($5.25/GB); pay-as-you-go is 5% more ($7.35 for 1 GB). The advertised $1.75/GB rate applies only at 10 TB. Prices for custom volumes such as 25, 100 or 500 GB are calculated in the dashboard."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Bright Data or IPRoyal cheaper?",
-      "a": "For small volumes IPRoyal is cheaper: about $52.50 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_17__ on its largest public monthly plan and IPRoyal's is $1.75__YEAR2027_KEEP_18__ at 10 TB. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes IPRoyal is cheaper: about $52.50 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and IPRoyal's is $1.75/GB at 10 TB. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or IPRoyal?",
@@ -292,8 +292,8 @@
       "a": "IPRoyal is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; IPRoyal is best for irregular or seasonal projects."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_20__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "IPRoyal is the better choice for small teams, irregular projects and account management: entry is $7 for 1 GB, 10 GB costs $52.50 against $80 at Bright Data's list price, traffic never expires, and sticky sessions run up to seven days. Bright Data is the better choice for hard targets and enterprise pipelines, where its pool depth, ZIP, ASN and carrier targeting, Web Unlocker and SERP API save real engineering time, and its monthly plans fall to $2.50__YEAR2027_KEEP_19__ Watch for Bright Data's frequent 50%-off promotions, which narrow the gap.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "IPRoyal is the better choice for small teams, irregular projects and account management: entry is $7 for 1 GB, 10 GB costs $52.50 against $80 at Bright Data's list price, traffic never expires, and sticky sessions run up to seven days. Bright Data is the better choice for hard targets and enterprise pipelines, where its pool depth, ZIP, ASN and carrier targeting, Web Unlocker and SERP API save real engineering time, and its monthly plans fall to $2.50/GB. Watch for Bright Data's frequent 50%-off promotions, which narrow the gap.",
   "wordCount": 1828
 }

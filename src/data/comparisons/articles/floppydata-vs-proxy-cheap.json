@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap is slightly cheaper on rotating residential while its promotion runs ($7.80 for 10 GB against $10), has been selling since 2018, and offers a wider static catalog including IPv6 and static mobile. FloppyData is the better choice if you want city-level targeting on rotating residential, one balance that also buys mobile and datacenter traffic at the same $1__YEAR2027_KEEP_1__, and a free cloud anti-detect browser. Both are young on independent benchmarks, so test your targets first."
+      "text": "Proxy-Cheap is slightly cheaper on rotating residential while its promotion runs ($7.80 for 10 GB against $10), has been selling since 2018, and offers a wider static catalog including IPv6 and static mobile. FloppyData is the better choice if you want city-level targeting on rotating residential, one balance that also buys mobile and datacenter traffic at the same $1/GB, and a free cloud anti-detect browser. Both are young on independent benchmarks, so test your targets first."
     },
     {
       "type": "paragraph",
-      "text": "FloppyData and Proxy-Cheap are both budget proxy shops selling residential, mobile, datacenter and static IPs, and both currently advertise residential traffic around or below a dollar per gigabyte. FloppyData uses one flat $1__YEAR2027_KEEP_2__ balance across residential, mobile and datacenter traffic. Proxy-Cheap sells rotating residential at a promotional $0.78__YEAR2027_KEEP_3__, with separate pricing for mobile and a broad static catalog including IPv6. This comparison looks past the headline prices to targeting, track record and catalog."
+      "text": "FloppyData and Proxy-Cheap are both budget proxy shops selling residential, mobile, datacenter and static IPs, and both currently advertise residential traffic around or below a dollar per gigabyte. FloppyData uses one flat $1/GB balance across residential, mobile and datacenter traffic. Proxy-Cheap sells rotating residential at a promotional $0.78/GB, with separate pricing for mobile and a broad static catalog including IPv6. This comparison looks past the headline prices to targeting, track record and catalog."
     },
     {
       "type": "heading",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$1__YEAR2027_KEEP_4__ flat",
-          "$0.78__YEAR2027_KEEP_5__ promotional price (list $2.60__YEAR2027_KEEP_6__)"
+          "$1/GB flat",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
-          "$10 ($1__YEAR2027_KEEP_7__)",
+          "$10 ($1/GB)",
           "$7.80 at the promo rate ($26 at list)"
         ],
         [
           "Cost for 100 GB",
-          "$100 ($1__YEAR2027_KEEP_8__)",
+          "$100 ($1/GB)",
           "$78 at the promo rate ($260 at list)"
         ],
         [
           "Best published rate",
-          "$1__YEAR2027_KEEP_9__ flat on every volume",
-          "$0.78__YEAR2027_KEEP_10__ while the promotion runs"
+          "$1/GB flat on every volume",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -90,8 +90,8 @@
         ],
         [
           "Other products",
-          "Static residential (from $1.79__YEAR2027_KEEP_11__), static datacenter (from $0.79__YEAR2027_KEEP_12__), cloud anti-detect browser",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_13__, static and rotating mobile"
+          "Static residential (from $1.79/IP), static datacenter (from $0.79/IP), cloud anti-detect browser",
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData sells proxies the way prepaid phone plans sell minutes: one flat $1__YEAR2027_KEEP_14__ balance that works across residential, mobile and datacenter pools. Static residential IPs start at $1.79 each in monthly bundles (20 for $49) with unlimited bandwidth. It is one of the cheapest ways into residential traffic, but it is a newer brand with less independent benchmarking than the established names."
+      "text": "FloppyData sells proxies the way prepaid phone plans sell minutes: one flat $1/GB balance that works across residential, mobile and datacenter pools. Static residential IPs start at $1.79 each in monthly bundles (20 for $49) with unlimited bandwidth. It is one of the cheapest ways into residential traffic, but it is a newer brand with less independent benchmarking than the established names."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Flat $1__YEAR2027_KEEP_15__ on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
+      "text": "Strengths: Flat $1/GB on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData charges a flat $1__YEAR2027_KEEP_16__ for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
+      "text": "FloppyData charges a flat $1/GB for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_17__ (a promotional price against a $2.60__YEAR2027_KEEP_18__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_19__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tight budgets: tie. Neither has a clear edge. With FloppyData: a flat $1__YEAR2027_KEEP_20__ on any volume. With Proxy-Cheap: the lowest advertised per-GB price in this pairing. Run the same small test on both before committing."
+      "text": "Tight budgets: tie. Neither has a clear edge. With FloppyData: a flat $1/GB on any volume. With Proxy-Cheap: the lowest advertised per-GB price in this pairing. Run the same small test on both before committing."
     },
     {
       "type": "heading",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is FloppyData or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $10. At scale, FloppyData's best published rate is $1__YEAR2027_KEEP_21__ flat on every volume and Proxy-Cheap's is $0.78__YEAR2027_KEEP_22__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $10. At scale, FloppyData's best published rate is $1/GB flat on every volume and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, FloppyData or Proxy-Cheap?",
@@ -296,8 +296,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. FloppyData is best for small budgets and experiments; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_24__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Proxy-Cheap is slightly cheaper on rotating residential while its promotion runs ($7.80 for 10 GB against $10), has been selling since 2018, and offers a wider static catalog including IPv6 and static mobile. FloppyData is the better choice if you want city-level targeting on rotating residential, one balance that also buys mobile and datacenter traffic at the same $1__YEAR2027_KEEP_23__, and a free cloud anti-detect browser. Both are young on independent benchmarks, so test your targets first.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Proxy-Cheap is slightly cheaper on rotating residential while its promotion runs ($7.80 for 10 GB against $10), has been selling since 2018, and offers a wider static catalog including IPv6 and static mobile. FloppyData is the better choice if you want city-level targeting on rotating residential, one balance that also buys mobile and datacenter traffic at the same $1/GB, and a free cloud anti-detect browser. Both are young on independent benchmarks, so test your targets first.",
   "wordCount": 1699
 }

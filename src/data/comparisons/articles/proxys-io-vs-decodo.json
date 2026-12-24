@@ -55,27 +55,27 @@
         ],
         [
           "Entry price",
-          "Rotating residential from $1.50__YEAR2027_KEEP_1__ IPv6 from $0.13__YEAR2027_KEEP_2__",
-          "$4__YEAR2027_KEEP_3__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_4__ (3 GB for $11.25)"
+          "Rotating residential from $1.50/GB; IPv6 from $0.13/IP/month",
+          "$4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25)"
         ],
         [
           "Cost for 10 GB",
           "$15 at the starting residential rate, before discounts and tax",
-          "$35 (10 GB plan, $3.50__YEAR2027_KEEP_5__)"
+          "$35 (10 GB plan, $3.50/GB)"
         ],
         [
           "Cost for 100 GB",
           "$150 at the starting residential rate; confirm cart quotation",
-          "$275 (100 GB plan, $2.75__YEAR2027_KEEP_6__)"
+          "$275 (100 GB plan, $2.75/GB)"
         ],
         [
           "Best published rate",
-          "Residential starting price $1.50__YEAR2027_KEEP_7__ HEAT_RES gives 35% off eligible residential traffic",
-          "$2.75__YEAR2027_KEEP_8__ published; larger volumes by quote"
+          "Residential starting price $1.50/GB; HEAT_RES gives 35% off eligible residential traffic",
+          "$2.75/GB published; larger volumes by quote"
         ],
         [
           "Billing model",
-          "Residential traffic: 30__YEAR2027_KEEP_9__ plans; static: per IP__YEAR2027_KEEP_10__",
+          "Residential traffic: 30/60/90-day plans; static: per IP/month",
           "Pay-as-you-go or monthly plans; top-ups at the same per-GB rate"
         ],
         [
@@ -90,7 +90,7 @@
         ],
         [
           "Other products",
-          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_11__",
+          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G",
           "Datacenter, ISP, mobile, scraping APIs (web, SERP, e-commerce, social)"
         ]
       ]
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country__YEAR2027_KEEP_12__ targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city__YEAR2027_KEEP_13__ selection and roughly 2,000-5,000 addresses per country__YEAR2027_KEEP_14__ combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
+      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country/region/city targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city/carrier selection and roughly 2,000-5,000 addresses per country/carrier combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP__YEAR2027_KEEP_15__ included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30__YEAR2027_KEEP_16__ validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
+      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP/HTTPS/SOCKS5 included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30/60/90-day validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50__YEAR2027_KEEP_17__ on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79__YEAR2027_KEEP_18__ Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
+      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50/GB on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79/month. Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
     },
     {
       "type": "paragraph",
-      "text": "Decodo sells residential traffic at $4__YEAR2027_KEEP_19__ pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75__YEAR2027_KEEP_20__), 10 GB for $35, 25 GB at $3.25__YEAR2027_KEEP_21__, 50 GB for $150 and 100 GB for $275 ($2.75__YEAR2027_KEEP_22__). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
+      "text": "Decodo sells residential traffic at $4/GB pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75/GB), 10 GB for $35, 25 GB at $3.25/GB, 50 GB for $150 and 100 GB for $275 ($2.75/GB). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and Decodo lists '115M+'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and Decodo lists 195+. On targeting, Proxys.io offers country, region and city for residential traffic, with city__YEAR2027_KEEP_23__ selection for mobile, while Decodo offers country, state, city, ZIP and ASN."
+      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and Decodo lists '115M+'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and Decodo lists 195+. On targeting, Proxys.io offers country, region and city for residential traffic, with city/carrier selection for mobile, while Decodo offers country, state, city, ZIP and ASN."
     },
     {
       "type": "heading",
@@ -278,7 +278,7 @@
   "faq": [
     {
       "q": "Is Proxys.io or Decodo cheaper?",
-      "a": "Proxys.io starts at rotating residential from $1.50__YEAR2027_KEEP_24__ IPv6 from $0.13__YEAR2027_KEEP_25__, and Decodo starts at $4__YEAR2027_KEEP_26__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_27__ (3 GB for $11.25). Their best published rates are Per-IP pricing; longer rentals are cheaper and $2.75__YEAR2027_KEEP_28__ published; larger volumes by quote respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
+      "a": "Proxys.io starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month, and Decodo starts at $4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25). Their best published rates are Per-IP pricing; longer rentals are cheaper and $2.75/GB published; larger volumes by quote respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
     },
     {
       "q": "Which has more residential IPs, Proxys.io or Decodo?",
@@ -297,8 +297,8 @@
       "a": "Decodo is usually the easier starting point because of its entry pricing and self-service setup. Proxys.io is best for multi-account and affiliate work that needs fixed IPs; Decodo is best for small and mid-size scraping teams."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_29__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Decodo is the better choice for scraping, SERP tracking and e-commerce monitoring: a large published pool, deep targeting, near-perfect benchmark success rates, a free trial and clear prices ($35 for 10 GB, $275 for 100 GB). Proxys.io is the better choice for fixed identities in multi-account, affiliate and social media work, for cheap bulk IPv6, and for flat-rate mobile proxies with unlimited bandwidth, backed by a 24-hour refund window. The two complement each other more than they compete.",
   "wordCount": 1812
 }

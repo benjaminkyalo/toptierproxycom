@@ -56,22 +56,22 @@
         [
           "Entry price",
           "$3.50 for 1 GB per month",
-          "$4__YEAR2027_KEEP_1__ pay-as-you-go"
+          "$4/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
-          "$27.50 (10 GB monthly, $2.75__YEAR2027_KEEP_2__)",
-          "$40 (PAYG at $4__YEAR2027_KEEP_3__)"
+          "$27.50 (10 GB monthly, $2.75/GB)",
+          "$40 (PAYG at $4/GB)"
         ],
         [
           "Cost for 100 GB",
-          "$225 (100 GB monthly, $2.25__YEAR2027_KEEP_4__)",
-          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_5__)"
+          "$225 (100 GB monthly, $2.25/GB)",
+          "$360 (100 GB plan, $3.60/GB)"
         ],
         [
           "Best published rate",
-          "$1.40__YEAR2027_KEEP_6__ at 3 TB; yearly billing is 30% cheaper",
-          "About $2.60__YEAR2027_KEEP_7__ on 1 TB plans"
+          "$1.40/GB at 3 TB; yearly billing is 30% cheaper",
+          "About $2.60/GB on 1 TB plans"
         ],
         [
           "Billing model",
@@ -85,7 +85,7 @@
         ],
         [
           "Trial",
-          "10 free datacenter proxies (1 GB__YEAR2027_KEEP_8__); no residential trial",
+          "10 free datacenter proxies (1 GB/month); no residential trial",
           "7-day trial for $4 (residential) or $8 (mobile)"
         ],
         [
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40__YEAR2027_KEEP_9__ at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
+      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40/GB at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4__YEAR2027_KEEP_10__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_11__ at 25 GB, $3.60__YEAR2027_KEEP_12__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_13__ at 500 GB and $2.60__YEAR2027_KEEP_14__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_15__"
+      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
     },
     {
       "type": "paragraph",
@@ -188,7 +188,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Before you pay, check how each provider lets you test. Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_16__); no residential trial. Infatica: 7-day trial for $4 (residential) or $8 (mobile). Verification and payment rules differ too. Webshare: ID checks only when flagged or for restricted categories. Infatica: Standard verification; states it does not resell IPs. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
+      "text": "Before you pay, check how each provider lets you test. Webshare: 10 free datacenter proxies (1 GB/month); no residential trial. Infatica: 7-day trial for $4 (residential) or $8 (mobile). Verification and payment rules differ too. Webshare: ID checks only when flagged or for restricted categories. Infatica: Standard verification; states it does not resell IPs. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
     },
     {
       "type": "heading",
@@ -201,7 +201,7 @@
     },
     {
       "type": "paragraph",
-      "text": "1. Buy the smallest option on each side (Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_17__); no residential trial; Infatica: 7-day trial for $4 (residential) or $8 (mobile))."
+      "text": "1. Buy the smallest option on each side (Webshare: 10 free datacenter proxies (1 GB/month); no residential trial; Infatica: 7-day trial for $4 (residential) or $8 (mobile))."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Webshare or Infatica cheaper?",
-      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $40. At scale, Webshare's best published rate is $1.40__YEAR2027_KEEP_18__ at 3 TB; yearly billing is 30% cheaper and Infatica's is About $2.60__YEAR2027_KEEP_19__ on 1 TB plans. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $40. At scale, Webshare's best published rate is $1.40/GB at 3 TB; yearly billing is 30% cheaper and Infatica's is About $2.60/GB on 1 TB plans. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Webshare or Infatica?",
@@ -281,7 +281,7 @@
     },
     {
       "q": "Do Webshare and Infatica offer a free trial?",
-      "a": "Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_20__); no residential trial. Infatica: 7-day trial for $4 (residential) or $8 (mobile)."
+      "a": "Webshare: 10 free datacenter proxies (1 GB/month); no residential trial. Infatica: 7-day trial for $4 (residential) or $8 (mobile)."
     },
     {
       "q": "Do both support SOCKS5?",
@@ -292,8 +292,8 @@
       "a": "Webshare is usually the easier starting point because of its entry pricing and self-service setup. Webshare is best for solo developers and small teams; Infatica is best for compliance-conscious buyers."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_21__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Webshare is the better value for most small teams: $27.50 for 10 GB against $40, $225 for 100 GB against $360, an 80M+ advertised pool, and free datacenter proxies for testing. Infatica is the better choice when you need mobile proxies (Webshare has none), ZIP targeting outside the US, IPv6 residential IPs, or sourcing documentation and ISO certifications for procurement. Both reset unused monthly traffic, so the price gap is real at every steady volume.",
   "wordCount": 1646
 }

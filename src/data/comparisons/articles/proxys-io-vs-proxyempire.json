@@ -41,7 +41,7 @@
         [
           "Targeting",
           "Residential: country, region and city; mobile: city and carrier",
-          "Country, region, city and ISP__YEAR2027_KEEP_1__ (included by default)"
+          "Country, region, city and ISP/ASN (included by default)"
         ],
         [
           "Protocols",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "Rotating residential from $1.50__YEAR2027_KEEP_2__ IPv6 from $0.13__YEAR2027_KEEP_3__",
-          "$3.50__YEAR2027_KEEP_4__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_5__)"
+          "Rotating residential from $1.50/GB; IPv6 from $0.13/IP/month",
+          "$3.50/GB at entry (currently discounted 50% from $7/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -66,16 +66,16 @@
         [
           "Cost for 100 GB",
           "$150 at the starting residential rate; confirm cart quotation",
-          "Tier pricing between $1.50 and $3.50__YEAR2027_KEEP_6__"
+          "Tier pricing between $1.50 and $3.50/GB"
         ],
         [
           "Best published rate",
-          "Residential starting price $1.50__YEAR2027_KEEP_7__ HEAT_RES gives 35% off eligible residential traffic",
-          "$1.50__YEAR2027_KEEP_8__ at 1 TB; custom from $0.75__YEAR2027_KEEP_9__ above 5 TB"
+          "Residential starting price $1.50/GB; HEAT_RES gives 35% off eligible residential traffic",
+          "$1.50/GB at 1 TB; custom from $0.75/GB above 5 TB"
         ],
         [
           "Billing model",
-          "Residential traffic: 30__YEAR2027_KEEP_10__ plans; static: per IP__YEAR2027_KEEP_11__",
+          "Residential traffic: 30/60/90-day plans; static: per IP/month",
           "Pay-as-you-go or subscription with rollover"
         ],
         [
@@ -90,8 +90,8 @@
         ],
         [
           "Other products",
-          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_12__",
-          "Static residential, rotating and dedicated 4G__YEAR2027_KEEP_13__ mobile, rotating datacenter, unlimited residential"
+          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G",
+          "Static residential, rotating and dedicated 4G/5G mobile, rotating datacenter, unlimited residential"
         ]
       ]
     },
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country__YEAR2027_KEEP_14__ targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city__YEAR2027_KEEP_15__ selection and roughly 2,000-5,000 addresses per country__YEAR2027_KEEP_16__ combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
+      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country/region/city targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city/carrier selection and roughly 2,000-5,000 addresses per country/carrier combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP__YEAR2027_KEEP_17__ included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30__YEAR2027_KEEP_18__ validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
+      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP/HTTPS/SOCKS5 included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30/60/90-day validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
     },
     {
       "type": "heading",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP__YEAR2027_KEEP_19__ targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
+      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP/ASN targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
     },
     {
       "type": "heading",
@@ -128,15 +128,15 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50__YEAR2027_KEEP_20__ on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79__YEAR2027_KEEP_21__ Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
+      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50/GB on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79/month. Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50__YEAR2027_KEEP_22__ (shown as 50% off a $7 list price) and steps down through several tiers to $1.50__YEAR2027_KEEP_23__ at 1 TB, with custom pricing from about $0.75__YEAR2027_KEEP_24__ above 5 TB. Rotating mobile starts at $4.50__YEAR2027_KEEP_25__, rotating datacenter at about $0.65__YEAR2027_KEEP_26__, and a flat-rate unlimited residential plan is sold by the day."
+      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50/GB (shown as 50% off a $7 list price) and steps down through several tiers to $1.50/GB at 1 TB, with custom pricing from about $0.75/GB above 5 TB. Rotating mobile starts at $4.50/GB, rotating datacenter at about $0.65/GB, and a flat-rate unlimited residential plan is sold by the day."
     },
     {
       "type": "paragraph",
-      "text": "At 10 GB, a like-for-like total is harder to state because Proxys.io does not publish an exact price for that volume; ProxyEmpire comes to about $35. At 100 GB, a like-for-like total is harder to state because Proxys.io and ProxyEmpire do not publish an exact price for that volume. Look past the per-GB figure too. ProxyEmpire lets unused traffic carry forward, while Proxys.io's allowance does not (30__YEAR2027_KEEP_27__ traffic validity; minimum one-month static rental). For irregular workloads, that difference can outweigh a small gap in list price."
+      "text": "At 10 GB, a like-for-like total is harder to state because Proxys.io does not publish an exact price for that volume; ProxyEmpire comes to about $35. At 100 GB, a like-for-like total is harder to state because Proxys.io and ProxyEmpire do not publish an exact price for that volume. Look past the per-GB figure too. ProxyEmpire lets unused traffic carry forward, while Proxys.io's allowance does not (30/60/90-day traffic validity; minimum one-month static rental). For irregular workloads, that difference can outweigh a small gap in list price."
     },
     {
       "type": "heading",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and ProxyEmpire lists '30M+'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and ProxyEmpire lists 170+. On targeting, Proxys.io offers country, region and city for residential traffic, with city__YEAR2027_KEEP_28__ selection for mobile, while ProxyEmpire offers country, region, city and ISP__YEAR2027_KEEP_29__ (included by default)."
+      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and ProxyEmpire lists '30M+'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and ProxyEmpire lists 170+. On targeting, Proxys.io offers country, region and city for residential traffic, with city/carrier selection for mobile, while ProxyEmpire offers country, region, city and ISP/ASN (included by default)."
     },
     {
       "type": "heading",
@@ -278,7 +278,7 @@
   "faq": [
     {
       "q": "Is Proxys.io or ProxyEmpire cheaper?",
-      "a": "Proxys.io starts at rotating residential from $1.50__YEAR2027_KEEP_30__ IPv6 from $0.13__YEAR2027_KEEP_31__, and ProxyEmpire starts at $3.50__YEAR2027_KEEP_32__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_33__). Their best published rates are Per-IP pricing; longer rentals are cheaper and $1.50__YEAR2027_KEEP_34__ at 1 TB; custom from $0.75__YEAR2027_KEEP_35__ above 5 TB respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
+      "a": "Proxys.io starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month, and ProxyEmpire starts at $3.50/GB at entry (currently discounted 50% from $7/GB). Their best published rates are Per-IP pricing; longer rentals are cheaper and $1.50/GB at 1 TB; custom from $0.75/GB above 5 TB respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
     },
     {
       "q": "Which has more residential IPs, Proxys.io or ProxyEmpire?",
@@ -297,8 +297,8 @@
       "a": "ProxyEmpire is usually the easier starting point because of its entry pricing and self-service setup. Proxys.io is best for multi-account and affiliate work that needs fixed IPs; ProxyEmpire is best for teams that hate losing unused bandwidth."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_36__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "ProxyEmpire is the better choice for rotating residential and mobile work such as scraping and ad verification: it publishes its pool, includes city and ISP targeting, supports 24-hour sticky sessions and never expires prepaid traffic. Proxys.io is the better choice when you need fixed IPs for long-lived accounts, cheap bulk IPv6, or flat-rate mobile proxies with unlimited bandwidth, and its 24-hour refund window protects you if the IPs do not suit your platform.",
   "wordCount": 1860
 }

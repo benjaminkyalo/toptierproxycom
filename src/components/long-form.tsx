@@ -1,18 +1,18 @@
-__YEAR2027_KEEP_0__ Reusable evergreen long-form blocks added to every leaf page.
-__YEAR2027_KEEP_1__ Each block is keyword-rich, internally linked and unique-by-variant
-__YEAR2027_KEEP_2__ so the same component renders meaningfully different content per page.
-__YEAR2027_KEEP_3__
-__YEAR2027_KEEP_4__ Variants: "use-case" | "country" | "city" | "best" | "vs" | "guide" | "blog"
-__YEAR2027_KEEP_5__ Topic = the subject (e.g. "Web Scraping", "United States", "London", etc.)
+// Reusable evergreen long-form blocks added to every leaf page.
+// Each block is keyword-rich, internally linked and unique-by-variant
+// so the same component renders meaningfully different content per page.
+//
+// Variants: "use-case" | "country" | "city" | "best" | "vs" | "guide" | "blog"
+// Topic = the subject (e.g. "Web Scraping", "United States", "London", etc.)
 
-import { Link } from "@tanstack__YEAR2027_KEEP_6__";
-import { Prose } from "@__YEAR2027_KEEP_7__";
+import { Link } from "@tanstack/react-router";
+import { Prose } from "@/components/page-shell";
 
 type Variant = "use-case" | "country" | "city" | "best" | "vs" | "guide" | "blog";
 
 const METHOD_PARAGRAPHS: Record<Variant, string[]> = {
   "use-case": [
-    "Our scoring methodology for use-case rankings combines four weighted dimensions: (1) raw success rate against the dominant anti-bot stack used by sites in the category, (2) median latency under sustained 50 req__YEAR2027_KEEP_8__ load, (3) total cost per 1,000 successful responses including bandwidth overhead, and (4) operational maturity — dashboards, documentation, support response times, and the existence of dedicated endpoints for the workload.",
+    "Our scoring methodology for use-case rankings combines four weighted dimensions: (1) raw success rate against the dominant anti-bot stack used by sites in the category, (2) median latency under sustained 50 req/s load, (3) total cost per 1,000 successful responses including bandwidth overhead, and (4) operational maturity — dashboards, documentation, support response times, and the existence of dedicated endpoints for the workload.",
     "We re-benchmark every 90 days against a fixed corpus of target URLs that represents the real distribution of difficulty teams encounter in production. Rankings shift between cycles, but the leaders here have held the top spots for at least three consecutive quarters.",
     "Sourcing ethics are a hard gate, not a tiebreaker: any vendor without documented opt-in for residential peers, published KYC for buyers, and a current SOC 2 Type II report is excluded from this list regardless of price-performance.",
   ],
@@ -34,7 +34,7 @@ const METHOD_PARAGRAPHS: Record<Variant, string[]> = {
   ],
   guide: [
     "Guides are a synthesis of our underlying provider data and category-specific benchmarks. Where the generic provider review captures overall quality, a guide ranks providers specifically against the workload the guide targets.",
-    "Inclusion in a guide requires both a passing trust-score (>=80__YEAR2027_KEEP_9__) and demonstrated competence in the guide's specific category, evidenced by either dedicated product SKUs (for example, a 'sneaker plan') or sustained top-quartile performance in our benchmarks for that workload.",
+    "Inclusion in a guide requires both a passing trust-score (>=80/100) and demonstrated competence in the guide's specific category, evidenced by either dedicated product SKUs (for example, a 'sneaker plan') or sustained top-quartile performance in our benchmarks for that workload.",
   ],
   blog: [
     "Editorial articles on ToptierProxy.com are written by practitioners who have shipped production scrapers and who maintain at least one open-source tool in the web-data ecosystem. Every piece is reviewed by our research lead before publication and re-validated on republication.",
@@ -51,108 +51,108 @@ export function LongFormSection({
 }) {
   return (
     <Prose>
-      <h2>How we test for {topic}<__YEAR2027_KEEP_10__>
+      <h2>How we test for {topic}</h2>
       {METHOD_PARAGRAPHS[variant].map((p, i) => (
-        <p key={i}>{p}<__YEAR2027_KEEP_11__>
+        <p key={i}>{p}</p>
       ))}
 
-      <h2>Choosing the right proxy network<__YEAR2027_KEEP_12__>
+      <h2>Choosing the right proxy network</h2>
       <p>
         The right proxy network for {topic.toLowerCase()} depends on three
-        decisions you make in sequence: <strong>type<__YEAR2027_KEEP_13__> (residential,
-        ISP, datacenter or mobile), <strong>session model<__YEAR2027_KEEP_14__> (rotating
+        decisions you make in sequence: <strong>type</strong> (residential,
+        ISP, datacenter or mobile), <strong>session model</strong> (rotating
         per request vs sticky for the duration of a workflow) and{" "}
-        <strong>delivery layer<__YEAR2027_KEEP_15__> (raw proxy endpoint, headless browser
+        <strong>delivery layer</strong> (raw proxy endpoint, headless browser
         with proxy injection, or a fully-managed scraping API). Each step
         narrows the vendor list by at least half.
-      <__YEAR2027_KEEP_16__>
+      </p>
       <p>
         Residential is the safe default for any target protected by{" "}
-        <Link to="__YEAR2027_KEEP_17__" params={{ __YEAR2027_KEEP_55__ }}>
+        <Link to="/blog/$slug" params={{ slug: "how-to-bypass-cloudflare" }}>
           Cloudflare bot management
-        <__YEAR2027_KEEP_18__>
+        </Link>
         , DataDome, PerimeterX or Akamai. Datacenter remains optimal for
         unprotected APIs, internal QA and high-volume workloads against your
         own infrastructure. ISP proxies (static residential) win whenever you
         need a stable IP through a multi-step session, and mobile proxies
         dominate any workload that touches Instagram, TikTok or carrier-bound
         ad creative.
-      <__YEAR2027_KEEP_19__>
+      </p>
       <p>
         For pricing context, residential bandwidth in 2027 ranges from{" "}
-        <strong>$1.75__YEAR2027_KEEP_20__<__YEAR2027_KEEP_21__> on the budget end to{" "}
-        <strong>$15__YEAR2027_KEEP_22__<__YEAR2027_KEEP_23__> on enterprise. Our deep-dive on{" "}
-        <Link to="__YEAR2027_KEEP_24__" params={{ __YEAR2027_KEEP_56__ }}>
+        <strong>$1.75/GB</strong> on the budget end to{" "}
+        <strong>$15/GB+</strong> on enterprise. Our deep-dive on{" "}
+        <Link to="/blog/$slug" params={{ slug: "proxy-pricing-explained" }}>
           why proxy pricing varies 10×
-        <__YEAR2027_KEEP_25__>{" "}
+        </Link>{" "}
         explains exactly what you're paying for at each tier — short answer:
         compliance, support quality and the unblocking software bundled around
         the raw bandwidth.
-      <__YEAR2027_KEEP_26__>
+      </p>
 
-      <h2>Common questions about {topic}<__YEAR2027_KEEP_27__>
-      <h3>Are proxies legal?<__YEAR2027_KEEP_28__>
+      <h2>Common questions about {topic}</h2>
+      <h3>Are proxies legal?</h3>
       <p>
         In every major Western jurisdiction (US, UK, EU, Canada, Australia),
         using proxies for legitimate purposes — market research, SEO
         monitoring, ad verification, brand protection, public-data scraping —
-        is fully legal. The 2022 Ninth Circuit ruling in <em>hiQ v. LinkedIn<__YEAR2027_KEEP_29__>{" "}
+        is fully legal. The 2022 Ninth Circuit ruling in <em>hiQ v. LinkedIn</em>{" "}
         affirmed that scraping publicly available data does not violate the
         Computer Fraud and Abuse Act. See our full guide on{" "}
-        <Link to="__YEAR2027_KEEP_30__" params={{ __YEAR2027_KEEP_57__ }}>
+        <Link to="/blog/$slug" params={{ slug: "is-web-scraping-legal" }}>
           web scraping legality in 2027
-        <__YEAR2027_KEEP_31__>
+        </Link>
         .
-      <__YEAR2027_KEEP_32__>
-      <h3>What's the difference between rotating and sticky sessions?<__YEAR2027_KEEP_33__>
+      </p>
+      <h3>What's the difference between rotating and sticky sessions?</h3>
       <p>
         Rotating sessions assign a new IP per request — ideal for stateless
         workloads like SERP scraping. Sticky sessions hold one IP for a
         configurable window (1–30 minutes) and are required whenever the
         target site has session state: logins, paginated dashboards,
         multi-step checkouts. Read the full explainer on{" "}
-        <Link to="__YEAR2027_KEEP_34__" params={{ __YEAR2027_KEEP_58__ }}>
+        <Link to="/blog/$slug" params={{ slug: "rotating-vs-sticky-sessions" }}>
           rotating vs sticky sessions
-        <__YEAR2027_KEEP_35__>
+        </Link>
         .
-      <__YEAR2027_KEEP_36__>
-      <h3>How much bandwidth will I need?<__YEAR2027_KEEP_37__>
+      </p>
+      <h3>How much bandwidth will I need?</h3>
       <p>
         A rough back-of-the-envelope: 1 GB of residential bandwidth covers
         roughly 5,000–10,000 lightweight HTML requests, 1,500–3,000 product
         pages with images, or 200–400 fully-rendered headless browser
-        sessions. Solo developers typically run on 25–100 GB__YEAR2027_KEEP_38__
-        production teams budget $500–$5,000__YEAR2027_KEEP_39__
-      <__YEAR2027_KEEP_40__>
-      <h3>Can I get a free trial?<__YEAR2027_KEEP_41__>
+        sessions. Solo developers typically run on 25–100 GB/month;
+        production teams budget $500–$5,000/month.
+      </p>
+      <h3>Can I get a free trial?</h3>
       <p>
         Yes — most premium vendors now offer free trials, some without
         requiring a credit card. We track the current list on our{" "}
-        <Link to="__YEAR2027_KEEP_42__" params={{ __YEAR2027_KEEP_59__ }}>
+        <Link to="/guides/$slug" params={{ slug: "best-free-proxy-trials" }}>
           best free proxy trials
-        <__YEAR2027_KEEP_43__>{" "}
+        </Link>{" "}
         page.
-      <__YEAR2027_KEEP_44__>
+      </p>
 
-      <h2>Glossary: terms you'll see on this page<__YEAR2027_KEEP_45__>
+      <h2>Glossary: terms you'll see on this page</h2>
       <p>
-        <strong>ASN<__YEAR2027_KEEP_46__> — Autonomous System Number, the identifier for
+        <strong>ASN</strong> — Autonomous System Number, the identifier for
         the network that owns an IP. A diverse ASN footprint is a strong
         signal of pool quality.{" "}
-        <strong>CGNAT<__YEAR2027_KEEP_47__> — Carrier-Grade NAT; the mechanism that lets
+        <strong>CGNAT</strong> — Carrier-Grade NAT; the mechanism that lets
         thousands of mobile users share a single IP, which is why mobile
         proxies have the highest trust scores.{" "}
-        <strong>JA3<__YEAR2027_KEEP_48__> — A hash of TLS handshake parameters used by
+        <strong>JA3</strong> — A hash of TLS handshake parameters used by
         anti-bot vendors to fingerprint your client.{" "}
-        <strong>P95 latency<__YEAR2027_KEEP_49__> — The 95th percentile response time;
+        <strong>P95 latency</strong> — The 95th percentile response time;
         a better tail-latency proxy than median.{" "}
-        <strong>Sticky session<__YEAR2027_KEEP_50__> — A proxy mode that pins a single IP
+        <strong>Sticky session</strong> — A proxy mode that pins a single IP
         for a configurable window. The full glossary is{" "}
-        <Link to="__YEAR2027_KEEP_51__" params={{ __YEAR2027_KEEP_60__ }}>
+        <Link to="/blog/$slug" params={{ slug: "proxy-glossary" }}>
           here
-        <__YEAR2027_KEEP_52__>
+        </Link>
         .
-      <__YEAR2027_KEEP_53__>
-    <__YEAR2027_KEEP_54__>
+      </p>
+    </Prose>
   );
 }

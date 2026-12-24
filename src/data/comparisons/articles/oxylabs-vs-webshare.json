@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_1__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_2__)",
+          "$8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)",
           "$3.50 for 1 GB per month"
         ],
         [
           "Cost for 10 GB",
           "$80 PAYG, or $100 Basic plan for 20 GB",
-          "$27.50 (10 GB monthly, $2.75__YEAR2027_KEEP_3__)"
+          "$27.50 (10 GB monthly, $2.75/GB)"
         ],
         [
           "Cost for 100 GB",
           "Mid-tier plans priced inside the dashboard",
-          "$225 (100 GB monthly, $2.25__YEAR2027_KEEP_4__)"
+          "$225 (100 GB monthly, $2.25/GB)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_5__ on the $2,500__YEAR2027_KEEP_6__ Corporate plan",
-          "$1.40__YEAR2027_KEEP_7__ at 3 TB; yearly billing is 30% cheaper"
+          "$2.50/GB on the $2,500/month Corporate plan",
+          "$1.40/GB at 3 TB; yearly billing is 30% cheaper"
         ],
         [
           "Billing model",
@@ -86,7 +86,7 @@
         [
           "Trial",
           "Residential trial arranged through sales, once per customer",
-          "10 free datacenter proxies (1 GB__YEAR2027_KEEP_8__); no residential trial"
+          "10 free datacenter proxies (1 GB/month); no residential trial"
         ],
         [
           "Other products",
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs sells enterprise-grade proxy infrastructure with a strong reputation among large scraping teams. Its residential network is one of the two largest on the market (175M+ advertised IPs, 195 locations), targeting reaches city, ZIP and ASN level, and its scraper APIs bundle rendering and parsing so you buy results rather than gigabytes. The weak spot for smaller buyers is entry cost: pay-as-you-go runs $8__YEAR2027_KEEP_9__ and the cheapest monthly rate needs a $2,500 commitment."
+      "text": "Oxylabs sells enterprise-grade proxy infrastructure with a strong reputation among large scraping teams. Its residential network is one of the two largest on the market (175M+ advertised IPs, 195 locations), targeting reaches city, ZIP and ASN level, and its scraper APIs bundle rendering and parsing so you buy results rather than gigabytes. The weak spot for smaller buyers is entry cost: pay-as-you-go runs $8/GB and the cheapest monthly rate needs a $2,500 commitment."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8__YEAR2027_KEEP_10__ PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
+      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8/GB PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs charges $8__YEAR2027_KEEP_11__ pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6__YEAR2027_KEEP_12__) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50__YEAR2027_KEEP_13__ on the $2,500__YEAR2027_KEEP_14__ Corporate plan. Mobile traffic starts at $7.50__YEAR2027_KEEP_15__"
+      "text": "Oxylabs charges $8/GB pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6/GB) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50/GB on the $2,500/month Corporate plan. Mobile traffic starts at $7.50/GB."
     },
     {
       "type": "paragraph",
-      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40__YEAR2027_KEEP_16__ at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
+      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40/GB at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
     },
     {
       "type": "paragraph",
@@ -192,7 +192,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Before you pay, check how each provider lets you test. Oxylabs: Residential trial arranged through sales, once per customer. Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_17__); no residential trial. Verification and payment rules differ too. Oxylabs: Business verification on larger accounts. Webshare: ID checks only when flagged or for restricted categories. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
+      "text": "Before you pay, check how each provider lets you test. Oxylabs: Residential trial arranged through sales, once per customer. Webshare: 10 free datacenter proxies (1 GB/month); no residential trial. Verification and payment rules differ too. Oxylabs: Business verification on larger accounts. Webshare: ID checks only when flagged or for restricted categories. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
     },
     {
       "type": "heading",
@@ -205,7 +205,7 @@
     },
     {
       "type": "paragraph",
-      "text": "1. Buy the smallest option on each side (Oxylabs: residential trial arranged through sales, once per customer; Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_18__); no residential trial)."
+      "text": "1. Buy the smallest option on each side (Oxylabs: residential trial arranged through sales, once per customer; Webshare: 10 free datacenter proxies (1 GB/month); no residential trial)."
     },
     {
       "type": "paragraph",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is Oxylabs or Webshare cheaper?",
-      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50__YEAR2027_KEEP_19__ on the $2,500__YEAR2027_KEEP_20__ Corporate plan and Webshare's is $1.40__YEAR2027_KEEP_21__ at 3 TB; yearly billing is 30% cheaper. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50/GB on the $2,500/month Corporate plan and Webshare's is $1.40/GB at 3 TB; yearly billing is 30% cheaper. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Oxylabs or Webshare?",
@@ -285,7 +285,7 @@
     },
     {
       "q": "Do Oxylabs and Webshare offer a free trial?",
-      "a": "Oxylabs: Residential trial arranged through sales, once per customer. Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_22__); no residential trial."
+      "a": "Oxylabs: Residential trial arranged through sales, once per customer. Webshare: 10 free datacenter proxies (1 GB/month); no residential trial."
     },
     {
       "q": "Do both support SOCKS5?",
@@ -296,8 +296,8 @@
       "a": "Webshare is usually the easier starting point because of its entry pricing and self-service setup. Oxylabs is best for large scraping pipelines with steady volume; Webshare is best for solo developers and small teams."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_23__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Webshare is the better choice for developers and small teams: $27.50 for 10 GB against $80 at Oxylabs pay-as-you-go, $225 for 100 GB, and a permanent free datacenter plan for testing. Oxylabs is the better choice for enterprise pipelines, hard targets and Google-heavy SERP work, where its larger pool, 99.95% published success rate, mobile network (Webshare has none) and scraper APIs justify the cost. Both reset monthly allowances, so the comparison comes down to scale and difficulty.",
   "wordCount": 1690
 }

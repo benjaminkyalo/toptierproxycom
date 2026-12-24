@@ -1,15 +1,15 @@
-__YEAR2027_KEEP_0__ Use-case landing pages — high-intent commercial keywords. Each becomes
-__YEAR2027_KEEP_1__ __YEAR2027_KEEP_2__ and is interlinked from countries, providers and the homepage.
+// Use-case landing pages — high-intent commercial keywords. Each becomes
+// /use-cases/$slug and is interlinked from countries, providers and the homepage.
 
 export interface UseCase {
   slug: string;
-  title: string;          __YEAR2027_KEEP_3__ page H1
-  metaTitle: string;      __YEAR2027_KEEP_4__ <title>
+  title: string;          // page H1
+  metaTitle: string;      // <title>
   metaDescription: string;
   intro: string;
   primaryKeywords: string[];
-  bestProviders: string[]; __YEAR2027_KEEP_5__ provider slugs ranked
-  whyMatters: string[];   __YEAR2027_KEEP_6__ bullet list
+  bestProviders: string[]; // provider slugs ranked
+  whyMatters: string[];   // bullet list
   recommendedType: "residential" | "datacenter" | "isp" | "mobile" | "scraping-api";
   challenges: string[];
   body: { heading: string; paragraphs: string[]; list?: string[] }[];
@@ -18,7 +18,7 @@ export interface UseCase {
 
 export const useCases: UseCase[] = [
   {
-    __YEAR2027_KEEP_21__,
+    slug: "web-scraping",
     title: "Best Proxies for Web Scraping in 2027",
     metaTitle: "Best Proxies for Web Scraping 2027 — 95%+ Success Rate on Cloudflare",
     metaDescription: "Stop getting blocked. We tested every major scraping proxy on Cloudflare, DataDome and PerimeterX-protected sites in 2027. See who hits the highest success rates, what they cost and our number one pick.",
@@ -27,24 +27,24 @@ export const useCases: UseCase[] = [
     bestProviders: ["bright-data","oxylabs","decodo","soax","netnut"],
     whyMatters: ["Cloudflare reportedly blocks 30% of internet traffic as bot","Datacenter IP success rates on protected targets sit below 20%","Quality residential proxies hit 95%+ success rates"],
     recommendedType: "residential",
-    challenges: ["TLS__YEAR2027_KEEP_7__ fingerprinting","HTTP__YEAR2027_KEEP_8__ priority frames","Browser canvas__YEAR2027_KEEP_9__ fingerprints","Behavioral signals & rate limits","Managed challenges (Cloudflare Turnstile, hCaptcha)"],
+    challenges: ["TLS/JA3 fingerprinting","HTTP/2 priority frames","Browser canvas/audio fingerprints","Behavioral signals & rate limits","Managed challenges (Cloudflare Turnstile, hCaptcha)"],
     body: [
       { heading: "What makes a great scraping proxy in 2027", paragraphs: ["The bar moved this year. Cloudflare added Workers-based bot scoring, DataDome rolled out cross-session graph analysis, and Akamai's Bot Manager now correlates across the full Akamai Edge. The proxies that win are the ones with: fresh residential pools, automatic IP reputation rotation, and built-in unblocking layers when you need them."] },
       { heading: "Residential vs datacenter for scraping", paragraphs: ["Datacenter IPs from AWS, GCP, Azure and Hetzner are flagged the moment they hit a protected target. They're great for unprotected APIs and your own infrastructure, useless for serious scraping. Residential and mobile IPs route through real consumer connections and pass anti-bot checks that datacenter never will."] },
       { heading: "Top picks for scraping in 2027", paragraphs: ["1. **Bright Data** — Largest pool, best Web Unlocker, enterprise compliance.", "2. **Oxylabs** — Best scraper APIs (SERP, E-Commerce, Web).", "3. **Decodo** — Best price-to-performance.", "4. **SOAX** — Best mobile pool.", "5. **NetNut** — Fastest residential via direct ISP partnerships."] },
     ],
     faqs: [
-      { q: "What's the best proxy for web scraping in 2027?", a: "For most scraping workloads, Bright Data offers the largest pool and the best unblocking; Decodo offers the best price-to-performance at $2__YEAR2027_KEEP_10__" },
+      { q: "What's the best proxy for web scraping in 2027?", a: "For most scraping workloads, Bright Data offers the largest pool and the best unblocking; Decodo offers the best price-to-performance at $2/GB." },
       { q: "Are residential proxies legal for web scraping?", a: "Yes — using residential proxies for scraping public data is legal. Bypassing logins or technical access controls is not." },
-      { q: "How much should I budget for scraping proxies?", a: "Solo developers can run meaningful workloads on 25–50 GB__YEAR2027_KEEP_11__ ($50–$200). Production teams typically budget $500–$5,000__YEAR2027_KEEP_12__" },
+      { q: "How much should I budget for scraping proxies?", a: "Solo developers can run meaningful workloads on 25–50 GB/month ($50–$200). Production teams typically budget $500–$5,000/month." },
     ],
   },
   {
-    __YEAR2027_KEEP_22__,
+    slug: "seo-monitoring",
     title: "Best Proxies for SEO Monitoring & SERP Tracking",
     metaTitle: "Best SEO Proxies 2027 — Accurate Google Rankings in Any City, Tested",
     metaDescription: "Google shows different results depending on where you search from. Our tested SEO proxies let you track real local rankings from any city in the world — accurate SERP data, honest pricing, updated 2027.",
-    intro: "Search engines personalize results by IP, history and location. To track real, unbiased SERPs across markets, you need clean residential or ISP proxies in the exact city__YEAR2027_KEEP_13__ you're targeting. Here's what works in 2027.",
+    intro: "Search engines personalize results by IP, history and location. To track real, unbiased SERPs across markets, you need clean residential or ISP proxies in the exact city/country you're targeting. Here's what works in 2027.",
     primaryKeywords: ["seo proxies","seo proxy","best seo proxies 2027","proxies for seo","proxies for rank tracking","serp tracking proxy","best proxies for serp tracking","seo monitoring proxy","proxies seo","best proxies for seo","google rank tracking proxy","local seo proxy"],
     bestProviders: ["oxylabs","bright-data","decodo","rayobyte","netnut"],
     whyMatters: ["Google personalizes 100% of SERPs by location","Local rank tracking requires city-accurate IPs","SERP APIs handle JS rendering & CAPTCHA"],
@@ -56,11 +56,11 @@ export const useCases: UseCase[] = [
     ],
     faqs: [
       { q: "Can I track local SEO with a proxy?", a: "Yes — residential proxies with city-level targeting let you track local pack and Maps results from any city worldwide." },
-      { q: "Do I need a SERP API or just proxies?", a: "If you're tracking <10K SERPs__YEAR2027_KEEP_14__, raw residential proxies + a parser library work fine. Above that, a SERP API saves engineering time." },
+      { q: "Do I need a SERP API or just proxies?", a: "If you're tracking <10K SERPs/day, raw residential proxies + a parser library work fine. Above that, a SERP API saves engineering time." },
     ],
   },
   {
-    __YEAR2027_KEEP_23__,
+    slug: "ad-verification",
     title: "Best Proxies for Ad Verification 2027",
     metaTitle: "Best Ad Verification Proxies 2027 — Catch Ad Fraud in Every Market",
     metaDescription: "Ad fraud drains 20% of programmatic budgets. Our tested ad verification proxies see exactly what real users see in every market — residential and mobile pools that do not get substituted creative.",
@@ -70,11 +70,11 @@ export const useCases: UseCase[] = [
     whyMatters: ["~20% of programmatic ad spend is wasted on fraud","Datacenter IPs see fundamentally different creative","Mobile carrier targeting catches mobile-only fraud"],
     recommendedType: "mobile",
     challenges: ["Carrier-bound mobile creative","Geo-spoofing detection","Latency under SLA"],
-    body: [{ heading: "Residential vs mobile for ad verification", paragraphs: ["Mobile proxies (carrier-bound 4G__YEAR2027_KEEP_15__) are the gold standard because so much programmatic spend is mobile-only. Residential is fine for desktop ad verification."] }],
+    body: [{ heading: "Residential vs mobile for ad verification", paragraphs: ["Mobile proxies (carrier-bound 4G/5G) are the gold standard because so much programmatic spend is mobile-only. Residential is fine for desktop ad verification."] }],
     faqs: [{ q: "Why not use datacenter proxies for ad verification?", a: "Most ad networks and DSPs block or substitute creative for datacenter IPs — you'd be verifying ads no real user ever sees." }],
   },
   {
-    __YEAR2027_KEEP_24__,
+    slug: "price-monitoring",
     title: "Best Proxies for E-commerce Price Monitoring",
     metaTitle: "Best Price Monitoring Proxies 2027 — Scrape Amazon Without Getting Banned",
     metaDescription: "Amazon does not return a 403 — it silently feeds wrong prices to flagged IPs. We tested which proxy providers survive Amazon, Walmart and eBay defenses in 2027 with real success rates and honest pricing.",
@@ -85,10 +85,10 @@ export const useCases: UseCase[] = [
     recommendedType: "residential",
     challenges: ["Shadow-banning (wrong content not 403)","Captcha walls on ASIN bulk-fetch","Geo-priced products (different price per zip)"],
     body: [{ heading: "Why shadow-banning matters more than blocking", paragraphs: ["A 403 is honest — your scraper retries with a fresh IP. Shadow-banning is silent: you get a 200 OK with wrong prices, missing offers, or stale reviews. Only premium residential pools with active reputation management avoid this consistently."] }],
-    faqs: [{ q: "What's the cleanest way to scrape Amazon?", a: "An e-commerce scraper API (Oxylabs E-Commerce, Bright Data SERP__YEAR2027_KEEP_16__) returns structured JSON and handles shadow-banning automatically." }],
+    faqs: [{ q: "What's the cleanest way to scrape Amazon?", a: "An e-commerce scraper API (Oxylabs E-Commerce, Bright Data SERP/E-Commerce) returns structured JSON and handles shadow-banning automatically." }],
   },
   {
-    __YEAR2027_KEEP_25__,
+    slug: "sneaker-copping",
     title: "Best Proxies for Sneaker Copping 2027",
     metaTitle: "Best Sneaker Proxies 2027 — Cop Nike SNKRS & Shopify Drops Without Bans",
     metaDescription: "Sneaker drops sell out in under 30 seconds. We ranked the fastest lowest-detection sneaker proxies for Nike SNKRS, Shopify and Footsites in 2027 — ISP vs residential, speed and cook rate tested.",
@@ -102,7 +102,7 @@ export const useCases: UseCase[] = [
     faqs: [{ q: "How many proxies per task?", a: "Best practice is 1 ISP proxy per task for the checkout, plus a rotating residential pool for monitoring." }],
   },
   {
-    __YEAR2027_KEEP_26__,
+    slug: "social-media-management",
     title: "Best Proxies for Social Media Management 2027",
     metaTitle: "Best Social Media Proxies 2027 — Run Multiple Accounts Safely",
     metaDescription: "Social platforms ban accounts that share IPs. We ranked the best proxies for managing multiple Instagram, TikTok and Twitter accounts in 2027 — mobile IPs, sticky sessions and agency-tested picks.",
@@ -116,12 +116,12 @@ export const useCases: UseCase[] = [
     faqs: [{ q: "Do I need a different IP per account?", a: "Yes — for any serious multi-accounting on Instagram or TikTok, one sticky mobile IP per account is the safe pattern." }],
   },
   {
-    __YEAR2027_KEEP_27__,
+    slug: "market-research",
     title: "Best Proxies for Market Research & Competitive Intelligence",
-    metaTitle: "Best Market Research Proxies 2027 — Global Competitive Intelligence",
-    metaDescription: "Geo-personalized content shows different results by city. We ranked the best residential proxies for market research and competitive intelligence in 2027 — SOC 2 compliant and enterprise ready.",
+    metaTitle: "Best Market Research Proxies 2026 — Global Competitive Intelligence",
+    metaDescription: "Geo-personalized content shows different results by city. We ranked the best residential proxies for market research and competitive intelligence in 2026 — SOC 2 compliant and enterprise ready.",
     intro: "Market research touches public web data across geographies. Premium residential pools with KYC and SOC 2 compliance are the only safe choice for regulated industries.",
-    primaryKeywords: ["market research proxy","competitive intelligence proxy","brand monitoring proxy","enterprise market research proxy","soc 2 compliant proxy","geo targeted research proxy","mystery shopping proxy 2027"],
+    primaryKeywords: ["market research proxy","competitive intelligence proxy","brand monitoring proxy","enterprise market research proxy","soc 2 compliant proxy","geo targeted research proxy","mystery shopping proxy 2026"],
     bestProviders: ["bright-data","oxylabs","nimbleway","decodo"],
     whyMatters: ["Geo-personalized content varies by city","Compliance is non-negotiable in regulated industries","SOC 2 / ISO 27001 vendors only"],
     recommendedType: "residential",
@@ -130,8 +130,8 @@ export const useCases: UseCase[] = [
     faqs: [{ q: "Which providers have SOC 2?", a: "Bright Data, Oxylabs and several others maintain active SOC 2 Type II reports." }],
   },
   {
-    __YEAR2027_KEEP_28__,
-    title: "Best Proxies for AI__YEAR2027_KEEP_17__ Training Data Collection",
+    slug: "ai-training-data",
+    title: "Best Proxies for AI/LLM Training Data Collection",
     metaTitle: "Best Proxies for AI Training Data 2027 — Collect Web Data for LLMs",
     metaDescription: "LLMs need terabytes of clean diverse web data. We ranked the best proxies and datasets for AI training data collection in 2027 — throughput, compliance and licensing compared honestly.",
     intro: "AI labs need clean, fresh web data at terabyte scale. Bright Data, Oxylabs and a handful of others sell pre-collected datasets and high-throughput residential pipes purpose-built for LLM training.",
@@ -144,7 +144,7 @@ export const useCases: UseCase[] = [
     faqs: [{ q: "Can I train an LLM on scraped data?", a: "Legally, depends on jurisdiction and content licensing. EU TDM rules and US fair use case law are both unsettled." }],
   },
   {
-    __YEAR2027_KEEP_29__,
+    slug: "streaming-geo-checks",
     title: "Best Proxies for Streaming & Geo-Restriction Tests",
     metaTitle: "Best Streaming Proxies 2027 — Test Netflix & BBC iPlayer From Anywhere",
     metaDescription: "Netflix blocks datacenter IPs instantly. We ranked the only residential proxies that still bypass Netflix, Hulu and BBC iPlayer geo-restrictions in 2027 — tested, working and fairly priced.",
@@ -158,7 +158,7 @@ export const useCases: UseCase[] = [
     faqs: [{ q: "Can I stream Netflix through a residential proxy?", a: "Yes for QA testing — but expect ~$3–$10 per hour of HD playback in bandwidth costs." }],
   },
   {
-    __YEAR2027_KEEP_30__,
+    slug: "travel-fare-aggregation",
     title: "Best Proxies for Travel Fare Aggregation",
     metaTitle: "Best Travel Fare Proxies 2027 — Scrape Skyscanner & Airlines Without Blocks",
     metaDescription: "Travel sites run Akamai Bot Manager — one of the hardest anti-bot stacks online. We ranked the best proxies for scraping Skyscanner, Booking.com and airline fares in 2027 with real success rates.",
@@ -167,26 +167,26 @@ export const useCases: UseCase[] = [
     bestProviders: ["bright-data","oxylabs","nimbleway","soax"],
     whyMatters: ["OTA prices vary by IP geo","Airlines fingerprint on TLS + behavior","Akamai Bot Manager guards most carriers"],
     recommendedType: "scraping-api",
-    challenges: ["Akamai Bot Manager","TLS+behavior fingerprinting","Cabotage__YEAR2027_KEEP_18__ restrictions"],
-    body: [{ heading: "Why managed unblockers win for travel", paragraphs: ["The economics flip on the hardest targets. A managed Web Unlocker at $5–$15__YEAR2027_KEEP_19__ requests beats engineering time to maintain a custom Akamai bypass."] }],
+    challenges: ["Akamai Bot Manager","TLS+behavior fingerprinting","Cabotage/geo restrictions"],
+    body: [{ heading: "Why managed unblockers win for travel", paragraphs: ["The economics flip on the hardest targets. A managed Web Unlocker at $5–$15/1000 requests beats engineering time to maintain a custom Akamai bypass."] }],
     faqs: [{ q: "Can I scrape Skyscanner directly?", a: "Skyscanner offers a partner API for licensed integrations. Direct scraping triggers Akamai." }],
   },
   {
-    __YEAR2027_KEEP_31__,
+    slug: "lead-generation",
     title: "Best Proxies for Lead Generation & B2B Data",
     metaTitle: "Best Lead Generation Proxies 2027 — Scrape LinkedIn & B2B Data Safely",
     metaDescription: "LinkedIn blocks datacenter IPs the moment they hit the platform. We ranked the best residential proxies for B2B lead generation, LinkedIn scraping and Apollo data collection in 2027.",
     intro: "B2B lead generation typically scrapes LinkedIn, company websites and public databases. LinkedIn in particular is famously hostile to scrapers — premium residential or mobile is the only viable option.",
     primaryKeywords: ["lead generation proxy","linkedin proxy","b2b scraping proxy","apollo proxy","residential proxy for linkedin","b2b lead proxy 2027","linkedin scraping proxy","sales intelligence proxy"],
     bestProviders: ["bright-data","oxylabs","soax","decodo"],
-    whyMatters: ["LinkedIn aggressively blocks datacenter IPs","Public business data is generally legal to scrape","GDPR__YEAR2027_KEEP_20__ apply when personal data enters the funnel"],
+    whyMatters: ["LinkedIn aggressively blocks datacenter IPs","Public business data is generally legal to scrape","GDPR/CCPA apply when personal data enters the funnel"],
     recommendedType: "residential",
     challenges: ["LinkedIn anti-bot stack","Account warm-up on automation","Cross-jurisdiction data law"],
     body: [{ heading: "LinkedIn scraping in 2027", paragraphs: ["After hiQ v. LinkedIn, public-profile scraping is on solid legal ground in the US. Technical defenses are still aggressive — premium residential + headless browser stealth is the baseline stack."] }],
     faqs: [{ q: "Is LinkedIn scraping legal?", a: "Public profile scraping was held legal in the US under hiQ v. LinkedIn. Bypassing logins is not. EU GDPR adds further obligations when processing personal data." }],
   },
   {
-    __YEAR2027_KEEP_32__,
+    slug: "brand-protection",
     title: "Best Proxies for Brand Protection & Counterfeit Detection",
     metaTitle: "Best Brand Protection Proxies 2027 — Detect Counterfeits Globally",
     metaDescription: "Counterfeiters cloak listings from corporate IPs. We ranked the best residential proxies for brand protection, MAP monitoring and grey market detection across global marketplaces in 2027.",

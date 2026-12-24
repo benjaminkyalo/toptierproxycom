@@ -1,25 +1,25 @@
-import type { BlogExpansion } from ".__YEAR2027_KEEP_0__";
+import type { BlogExpansion } from "./types";
 
 export const batch: Record<string, BlogExpansion> = {
   "iproyal-pricing-2027": {
     readTime: "12 min",
     body: [
       { heading: "IPRoyal pricing in 2027 at a glance", paragraphs: [
-        "IPRoyal is the cheapest ethically-sourced residential proxy pool at scale in 2027, with Royal Residential proxies starting near $1.75__YEAR2027_KEEP_1__ on entry tiers and dropping toward $1.39__YEAR2027_KEEP_2__ at the highest volume brackets. That undercuts Bright Data and Oxylabs by roughly 3-4x per gigabyte while pulling from a comparable 30 million plus IP pool, which is why IPRoyal shows up on nearly every budget-focused shortlist next to Webshare.",
+        "IPRoyal is the cheapest ethically-sourced residential proxy pool at scale in 2027, with Royal Residential proxies starting near $1.75/GB on entry tiers and dropping toward $1.39/GB at the highest volume brackets. That undercuts Bright Data and Oxylabs by roughly 3-4x per gigabyte while pulling from a comparable 30 million plus IP pool, which is why IPRoyal shows up on nearly every budget-focused shortlist next to Webshare.",
         "The catch is not hidden fees, it is support depth and dashboard polish. IPRoyal keeps margins thin by running a leaner operation than Bright Data or Oxylabs, so you get the same core rotating and sticky-session residential proxy product without the enterprise account management layer. For teams that just need clean IPs at low cost, that tradeoff is usually worth it."
       ] },
       { heading: "Royal Residential pricing tiers", paragraphs: [
-        "Royal Residential is sold in prepaid GB packages rather than a subscription tied to concurrent thread counts. The entry package around 1GB sits near $1.75-$2__YEAR2027_KEEP_3__, the mid packages between 25-100GB settle around $1.50-1.60__YEAR2027_KEEP_4__, and volume buyers above 500GB get pricing close to $1.39__YEAR2027_KEEP_5__ Unused bandwidth typically carries over as long as the account stays active, which matters for teams with seasonal scraping volume.",
-        "Compared to SOAX and Decodo, which price mid tiers around $2.20-3.50__YEAR2027_KEEP_6__, IPRoyal is consistently 30-45% cheaper at equivalent volume. The gap narrows at very high enterprise volumes where custom Bright Data and Oxylabs contracts can undercut list pricing, but for the 10-500GB__YEAR2027_KEEP_7__ range that covers most small and mid-size scraping teams, IPRoyal's list price is hard to beat."
+        "Royal Residential is sold in prepaid GB packages rather than a subscription tied to concurrent thread counts. The entry package around 1GB sits near $1.75-$2/GB, the mid packages between 25-100GB settle around $1.50-1.60/GB, and volume buyers above 500GB get pricing close to $1.39/GB. Unused bandwidth typically carries over as long as the account stays active, which matters for teams with seasonal scraping volume.",
+        "Compared to SOAX and Decodo, which price mid tiers around $2.20-3.50/GB, IPRoyal is consistently 30-45% cheaper at equivalent volume. The gap narrows at very high enterprise volumes where custom Bright Data and Oxylabs contracts can undercut list pricing, but for the 10-500GB/month range that covers most small and mid-size scraping teams, IPRoyal's list price is hard to beat."
       ] },
       { heading: "Other IPRoyal products and their pricing", paragraphs: [
-        "IPRoyal also sells datacenter proxies from around $1.39__YEAR2027_KEEP_8__, ISP (static residential) proxies from roughly $1.80__YEAR2027_KEEP_9__, mobile proxies priced per GB in the $6-8 range, and a dedicated Sneaker Proxies line built for shoe-drop copping with unmetered bandwidth per port. This breadth means IPRoyal can cover several use cases inside one account rather than forcing you to split spend across providers.",
+        "IPRoyal also sells datacenter proxies from around $1.39/IP/month, ISP (static residential) proxies from roughly $1.80/IP/month, mobile proxies priced per GB in the $6-8 range, and a dedicated Sneaker Proxies line built for shoe-drop copping with unmetered bandwidth per port. This breadth means IPRoyal can cover several use cases inside one account rather than forcing you to split spend across providers.",
         "The Pawns.app-style residential IP sourcing model IPRoyal uses - compensating real device owners for bandwidth sharing - is the mechanism behind the low per-GB price. It is the same general sourcing approach Webshare and several other budget providers use, and it is why datacenter proxies remain far cheaper per IP but far less effective against sites running Cloudflare or DataDome."
       ], list: [
-        "Royal Residential (rotating__YEAR2027_KEEP_10__): $1.39-1.75__YEAR2027_KEEP_11__ depending on volume",
-        "ISP__YEAR2027_KEEP_12__ residential: ~$1.80__YEAR2027_KEEP_13__, unmetered bandwidth on most plans",
-        "Datacenter proxies: ~$1.39__YEAR2027_KEEP_14__, shared or dedicated pools",
-        "Mobile proxies: $6-8__YEAR2027_KEEP_15__, 4G__YEAR2027_KEEP_16__ carrier IPs",
+        "Royal Residential (rotating/sticky): $1.39-1.75/GB depending on volume",
+        "ISP/static residential: ~$1.80/IP/month, unmetered bandwidth on most plans",
+        "Datacenter proxies: ~$1.39/IP/month, shared or dedicated pools",
+        "Mobile proxies: $6-8/GB, 4G/5G carrier IPs",
         "Sneaker Proxies: fixed monthly fee per port, unmetered, optimized for retail checkout speed"
       ] },
       { heading: "The volume curve explained", paragraphs: [
@@ -28,7 +28,7 @@ export const batch: Record<string, BlogExpansion> = {
       ] },
       { heading: "How IPRoyal hits this price point", paragraphs: [
         "Three factors explain the price gap versus Bright Data and Oxylabs. First, IPRoyal runs a smaller internal sales and enterprise support team, keeping overhead lower. Second, its IP acquisition model relies heavily on the Pawns.app bandwidth-sharing network rather than expensive enterprise SDK partnerships, which is cheaper to operate at scale. Third, IPRoyal does not bundle a managed unblocker API into its base residential pricing the way Bright Data's Web Unlocker or Oxylabs' Web Scraper API do, so you are paying purely for raw proxy access.",
-        "That last point matters for buyers comparing sticker prices across the proxy comparison table: a $1.75__YEAR2027_KEEP_17__ IPRoyal quote and an $8__YEAR2027_KEEP_18__ Oxylabs quote are not apples-to-apples if the Oxylabs plan includes automatic CAPTCHA solving, JavaScript rendering and anti-bot bypass logic. If your targets are lightly protected, IPRoyal's raw proxy is the better deal. If your targets run DataDome or PerimeterX, you likely need the managed layer regardless of price."
+        "That last point matters for buyers comparing sticker prices across the proxy comparison table: a $1.75/GB IPRoyal quote and an $8/GB Oxylabs quote are not apples-to-apples if the Oxylabs plan includes automatic CAPTCHA solving, JavaScript rendering and anti-bot bypass logic. If your targets are lightly protected, IPRoyal's raw proxy is the better deal. If your targets run DataDome or PerimeterX, you likely need the managed layer regardless of price."
       ] },
       { heading: "Where the catch actually shows up", paragraphs: [
         "The real tradeoffs with IPRoyal pricing are not in the numbers, they are in operational depth. Success rates against heavily protected e-commerce and social targets run a few points below Bright Data or Oxylabs in side-by-side testing, generally because the pool composition and rotation logic are less finely tuned for those specific targets. Support response times are also slower on average - live chat is available but complex account issues can take a day or more to resolve versus same-day resolution from top-tier providers.",
@@ -42,13 +42,13 @@ export const batch: Record<string, BlogExpansion> = {
         "A third mistake is ignoring the Sneaker Proxies line when running commerce bots, since it is priced and configured specifically for low-latency checkout flows and will usually outperform Royal Residential on release-day speed even though the marketing pages emphasize the general residential product."
       ] },
       { heading: "How we evaluated this pricing", paragraphs: [
-        "Figures here reflect list pricing pulled from IPRoyal's published plans in mid-2027 and are cross-checked against the Proxy Benchmark Report __YEAR2027_KEEP_98__ for comparative per-GB figures across providers. Actual effective cost per successful request will vary by target site, since blocked or retried requests consume bandwidth without returning usable data - always test on your specific targets before committing to a package size."
+        "Figures here reflect list pricing pulled from IPRoyal's published plans in mid-2026 and are cross-checked against the Proxy Benchmark Report Q3 2026 for comparative per-GB figures across providers. Actual effective cost per successful request will vary by target site, since blocked or retried requests consume bandwidth without returning usable data - always test on your specific targets before committing to a package size."
       ] },
     ],
     faq: [
-      { q: "Is IPRoyal cheaper than Bright Data and Oxylabs?", a: "Yes, substantially. IPRoyal's Royal Residential proxies run $1.39-1.75__YEAR2027_KEEP_19__ versus roughly $6-8__YEAR2027_KEEP_20__ for Bright Data and Oxylabs pay-as-you-go pricing, though those providers bundle more managed unblocking features at the higher price." },
+      { q: "Is IPRoyal cheaper than Bright Data and Oxylabs?", a: "Yes, substantially. IPRoyal's Royal Residential proxies run $1.39-1.75/GB versus roughly $6-8/GB for Bright Data and Oxylabs pay-as-you-go pricing, though those providers bundle more managed unblocking features at the higher price." },
       { q: "Does IPRoyal bandwidth expire?", a: "Prepaid GB packages generally carry over as long as the account remains active with periodic top-ups; check current terms since expiry policies can change between plan tiers." },
-      { q: "What is the cheapest IPRoyal product?", a: "Datacenter proxies at roughly $1.39__YEAR2027_KEEP_21__ are the cheapest entry point, though they are unsuitable for sites protected by Cloudflare or DataDome." },
+      { q: "What is the cheapest IPRoyal product?", a: "Datacenter proxies at roughly $1.39/IP/month are the cheapest entry point, though they are unsuitable for sites protected by Cloudflare or DataDome." },
       { q: "Are IPRoyal proxies good for sneaker bots?", a: "Yes, the dedicated Sneaker Proxies line is priced per port with unmetered bandwidth and tuned for low-latency checkout speed rather than general browsing." },
       { q: "How does IPRoyal compare to Webshare on price?", a: "Webshare's datacenter and free tiers are cheaper at the very bottom end, but IPRoyal's residential pool is larger and generally performs better against moderately protected targets." },
       { q: "Is IPRoyal good for high-volume enterprise scraping?", a: "It is workable, but enterprise buyers should request a custom quote since the public volume discount curve flattens above a few hundred GB per month, and support depth trails Bright Data and Oxylabs at true enterprise scale." },
@@ -59,18 +59,18 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "11 min",
     body: [
       { heading: "Webshare's 2027 pricing in one paragraph", paragraphs: [
-        "Webshare offers the most generous free proxy tier in the industry - 10 free datacenter proxy IPs with no credit card required - alongside paid plans that start near $6-7__YEAR2027_KEEP_22__ for entry-level datacenter proxies and scale up through residential and static residential (ISP) tiers priced from roughly $2.50-3__YEAR2027_KEEP_23__ For students, hobby projects and light testing, Webshare's free tier alone can cover an entire use case at zero cost, which is why it consistently appears in comparisons against IPRoyal and Proxy-Cheap for budget buyers."
+        "Webshare offers the most generous free proxy tier in the industry - 10 free datacenter proxy IPs with no credit card required - alongside paid plans that start near $6-7/month for entry-level datacenter proxies and scale up through residential and static residential (ISP) tiers priced from roughly $2.50-3/GB. For students, hobby projects and light testing, Webshare's free tier alone can cover an entire use case at zero cost, which is why it consistently appears in comparisons against IPRoyal and Proxy-Cheap for budget buyers."
       ] },
       { heading: "What the free tier actually includes", paragraphs: [
         "The free plan provides 10 shared datacenter proxy IPs with roughly 1GB of bandwidth per month, HTTP and SOCKS5 support, and access to the same dashboard used by paid customers. There is no time limit - it does not expire after a trial window the way most competitors' free trials do, which is what separates a genuine free tier from a free trial. It will not get through Cloudflare-protected or DataDome-protected sites, but for scraping open APIs, testing proxy rotation logic, or running small personal projects, it is fully usable indefinitely.",
         "The practical limitation is IP quality: shared free-tier datacenter IPs are used by many accounts simultaneously, so they accumulate reputation issues faster than paid dedicated IPs. Treat the free tier as a sandbox for building and testing your scraping code before committing spend to a paid plan."
       ] },
       { heading: "Paid plan structure", paragraphs: [
-        "Webshare's paid datacenter plans are sold per-IP with bandwidth pooled across the account, starting around $6-7__YEAR2027_KEEP_24__ for a small block of dedicated IPs and scaling down in per-IP cost as you add more. Residential plans are sold per-GB starting around $3.25__YEAR2027_KEEP_25__ at entry volume and dropping toward $2.50__YEAR2027_KEEP_26__ or lower at high volume, comparable to Decodo and SOAX's mid tiers. A static residential (ISP) tier sits between the two, priced per IP with unmetered or capped bandwidth depending on plan."
+        "Webshare's paid datacenter plans are sold per-IP with bandwidth pooled across the account, starting around $6-7/month for a small block of dedicated IPs and scaling down in per-IP cost as you add more. Residential plans are sold per-GB starting around $3.25/GB at entry volume and dropping toward $2.50/GB or lower at high volume, comparable to Decodo and SOAX's mid tiers. A static residential (ISP) tier sits between the two, priced per IP with unmetered or capped bandwidth depending on plan."
       ], list: [
-        "Free: 10 datacenter IPs, ~1GB__YEAR2027_KEEP_27__, no card required, no expiry",
-        "Datacenter paid: from ~$6-7__YEAR2027_KEEP_28__ for a small dedicated IP block",
-        "Residential: from ~$3.25__YEAR2027_KEEP_29__ at entry, down to ~$2.50__YEAR2027_KEEP_30__ at volume",
+        "Free: 10 datacenter IPs, ~1GB/month, no card required, no expiry",
+        "Datacenter paid: from ~$6-7/month for a small dedicated IP block",
+        "Residential: from ~$3.25/GB at entry, down to ~$2.50/GB at volume",
         "Static residential (ISP): per-IP pricing, positioned between datacenter and residential cost"
       ] },
       { heading: "Why Webshare's pricing is flatter than premium providers", paragraphs: [
@@ -86,7 +86,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Support responsiveness is also a limiting factor at scale - Webshare's ticket-based model works fine for straightforward billing or account questions but is not built for the kind of dedicated account management enterprise scraping operations often need."
       ] },
       { heading: "Cost example: light monitoring workload", paragraphs: [
-        "A price-monitoring job checking 5,000 product pages daily on lightly protected e-commerce sites, at roughly 150KB per page, consumes about 22.5GB__YEAR2027_KEEP_31__ On Webshare's mid-tier residential pricing near $2.75__YEAR2027_KEEP_32__, that is roughly $62__YEAR2027_KEEP_33__ - competitive with IPRoyal and meaningfully cheaper than running the same volume through Bright Data or Oxylabs pay-as-you-go pricing at $6-8__YEAR2027_KEEP_34__"
+        "A price-monitoring job checking 5,000 product pages daily on lightly protected e-commerce sites, at roughly 150KB per page, consumes about 22.5GB/month. On Webshare's mid-tier residential pricing near $2.75/GB, that is roughly $62/month - competitive with IPRoyal and meaningfully cheaper than running the same volume through Bright Data or Oxylabs pay-as-you-go pricing at $6-8/GB."
       ] },
       { heading: "Common mistakes with Webshare plans", paragraphs: [
         "The most common mistake is trying to run the free tier against a real production scraping job that hits protected sites, then concluding proxies do not work at all - the free tier's shared datacenter IPs were never designed to bypass modern anti-bot systems. The second common mistake is overbuying a large residential package before validating success rates on the actual target site; Webshare's granular plan sizes make it easy to start small and scale incrementally instead."
@@ -96,9 +96,9 @@ export const batch: Record<string, BlogExpansion> = {
       ] },
     ],
     faq: [
-      { q: "Is Webshare's free proxy tier really free forever?", a: "Yes, the 10-IP, roughly 1GB__YEAR2027_KEEP_35__ datacenter plan does not expire and requires no credit card, unlike time-limited free trials from most other providers." },
+      { q: "Is Webshare's free proxy tier really free forever?", a: "Yes, the 10-IP, roughly 1GB/month datacenter plan does not expire and requires no credit card, unlike time-limited free trials from most other providers." },
       { q: "Can Webshare's free tier bypass Cloudflare or DataDome?", a: "No, the free tier uses shared datacenter IPs that are blocked quickly on protected sites; it is best for testing code and scraping unprotected targets." },
-      { q: "How much does Webshare residential proxy cost per GB?", a: "Entry pricing starts around $3.25__YEAR2027_KEEP_36__ and drops toward roughly $2.50__YEAR2027_KEEP_37__ at higher volumes, competitive with mid-tier Decodo and SOAX plans." },
+      { q: "How much does Webshare residential proxy cost per GB?", a: "Entry pricing starts around $3.25/GB and drops toward roughly $2.50/GB at higher volumes, competitive with mid-tier Decodo and SOAX plans." },
       { q: "Does Webshare offer static residential (ISP) proxies?", a: "Yes, priced per IP and positioned between datacenter and rotating residential in both cost and use case." },
       { q: "Is Webshare good for enterprise scraping?", a: "It can work for moderate volume on lightly protected targets, but enterprise teams scraping heavily protected sites usually need a larger pool and managed bypass features from providers like Bright Data or Oxylabs." },
     ],
@@ -108,18 +108,18 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "12 min",
     body: [
       { heading: "SOAX pricing summary for 2027", paragraphs: [
-        "SOAX's headline strength in 2027 is mobile proxy pricing and quality - 4G__YEAR2027_KEEP_38__ carrier IPs from roughly $7.20__YEAR2027_KEEP_39__ with granular carrier and city targeting, priced competitively against Bright Data and IPRoyal mobile plans. Residential proxies sit in the mid tier at roughly $2.60-3.50__YEAR2027_KEEP_40__ depending on volume, and ISP__YEAR2027_KEEP_41__ plans are available for lower-cost, higher-speed use cases. SOAX is not the cheapest provider overall, but it is one of the strongest specifically for mobile-targeted work."
+        "SOAX's headline strength in 2027 is mobile proxy pricing and quality - 4G/5G carrier IPs from roughly $7.20/GB with granular carrier and city targeting, priced competitively against Bright Data and IPRoyal mobile plans. Residential proxies sit in the mid tier at roughly $2.60-3.50/GB depending on volume, and ISP/datacenter plans are available for lower-cost, higher-speed use cases. SOAX is not the cheapest provider overall, but it is one of the strongest specifically for mobile-targeted work."
       ] },
       { heading: "Residential pricing tiers", paragraphs: [
-        "SOAX residential proxies start around $3.50__YEAR2027_KEEP_42__ at low volume and drop toward $2.60__YEAR2027_KEEP_43__ or lower at the highest published tiers, which sits above IPRoyal and Webshare but below Bright Data and Oxylabs pay-as-you-go rates. SOAX's residential pool spans over 190 countries with city and ASN-level targeting, which is more granular geo-targeting than most budget competitors offer, and is part of why SOAX commands a premium over IPRoyal despite similar headline per-GB pricing.",
+        "SOAX residential proxies start around $3.50/GB at low volume and drop toward $2.60/GB or lower at the highest published tiers, which sits above IPRoyal and Webshare but below Bright Data and Oxylabs pay-as-you-go rates. SOAX's residential pool spans over 190 countries with city and ASN-level targeting, which is more granular geo-targeting than most budget competitors offer, and is part of why SOAX commands a premium over IPRoyal despite similar headline per-GB pricing.",
         "SOAX also offers a flexible package system that lets you pool bandwidth across residential, mobile and ISP proxy types under a single subscription in some plans, which simplifies billing for teams running mixed workloads instead of managing three separate provider contracts."
       ] },
-      { heading: "Mobile (4G__YEAR2027_KEEP_44__) pricing - the headline product", paragraphs: [
-        "SOAX mobile proxies price from roughly $7.20__YEAR2027_KEEP_45__, which sits mid-pack against Bright Data's mobile pricing and above IPRoyal's $6-8__YEAR2027_KEEP_46__ mobile range, but SOAX differentiates on carrier-level and city-level targeting precision that few competitors match at this price point. For ad verification, mobile app testing and sneaker campaigns that specifically need real carrier IPs rather than residential Wi-Fi IPs, SOAX's mobile pool is one of the strongest available.",
-        "Mobile IP quality matters because carrier-grade NAT means thousands of real subscribers share the same IP, making mobile proxies extremely resistant to IP-based blocking - the tradeoff is the highest per-GB cost of any proxy type, generally $4-15__YEAR2027_KEEP_47__ across the market."
+      { heading: "Mobile (4G/5G) pricing - the headline product", paragraphs: [
+        "SOAX mobile proxies price from roughly $7.20/GB, which sits mid-pack against Bright Data's mobile pricing and above IPRoyal's $6-8/GB mobile range, but SOAX differentiates on carrier-level and city-level targeting precision that few competitors match at this price point. For ad verification, mobile app testing and sneaker campaigns that specifically need real carrier IPs rather than residential Wi-Fi IPs, SOAX's mobile pool is one of the strongest available.",
+        "Mobile IP quality matters because carrier-grade NAT means thousands of real subscribers share the same IP, making mobile proxies extremely resistant to IP-based blocking - the tradeoff is the highest per-GB cost of any proxy type, generally $4-15/GB across the market."
       ], list: [
-        "Residential: $2.60-3.50__YEAR2027_KEEP_48__ depending on volume tier",
-        "Mobile (4G__YEAR2027_KEEP_49__): from ~$7.20__YEAR2027_KEEP_50__, carrier and city targeting available",
+        "Residential: $2.60-3.50/GB depending on volume tier",
+        "Mobile (4G/5G): from ~$7.20/GB, carrier and city targeting available",
         "ISP (static residential): per-IP pricing, faster than rotating residential",
         "Datacenter: lowest cost per IP, unsuitable for protected targets"
       ] },
@@ -130,21 +130,21 @@ export const batch: Record<string, BlogExpansion> = {
         "SOAX built its reputation on mobile proxy quality before expanding into residential and ISP products, and its carrier relationships and targeting infrastructure remain more mature than most competitors' mobile offerings. That history is why SOAX's marketing and most favorable comparisons center on mobile use cases like ad verification and app testing rather than general-purpose scraping, where cheaper residential options from IPRoyal or Webshare do the job just as well at lower cost."
       ] },
       { heading: "Cheaper alternatives for general scraping", paragraphs: [
-        "If your workload is general-purpose web scraping rather than mobile-specific verification, IPRoyal and Webshare undercut SOAX's residential pricing by 30-40% at comparable volume, and Decodo sits close to SOAX in price with a slightly larger overall pool. SOAX earns its premium specifically on mobile targeting precision and country__YEAR2027_KEEP_51__ granularity - if you do not need that granularity, cheaper providers deliver similar results for standard residential scraping."
+        "If your workload is general-purpose web scraping rather than mobile-specific verification, IPRoyal and Webshare undercut SOAX's residential pricing by 30-40% at comparable volume, and Decodo sits close to SOAX in price with a slightly larger overall pool. SOAX earns its premium specifically on mobile targeting precision and country/city/ASN granularity - if you do not need that granularity, cheaper providers deliver similar results for standard residential scraping."
       ] },
       { heading: "Cost example: mobile ad verification campaign", paragraphs: [
-        "A mobile ad verification job checking 2,000 ad placements daily across 10 cities, each check consuming roughly 2MB of mobile data including page and creative loads, uses about 120GB__YEAR2027_KEEP_52__ At SOAX's $7.20__YEAR2027_KEEP_53__ mobile rate that is roughly $864__YEAR2027_KEEP_54__ - materially more than a residential-only approach, but necessary when creatives specifically render differently on carrier networks versus Wi-Fi, which is common in mobile-first ad fraud detection."
+        "A mobile ad verification job checking 2,000 ad placements daily across 10 cities, each check consuming roughly 2MB of mobile data including page and creative loads, uses about 120GB/month. At SOAX's $7.20/GB mobile rate that is roughly $864/month - materially more than a residential-only approach, but necessary when creatives specifically render differently on carrier networks versus Wi-Fi, which is common in mobile-first ad fraud detection."
       ] },
       { heading: "Common mistakes when pricing out SOAX", paragraphs: [
         "The most common mistake is buying mobile bandwidth for a workload that does not actually require carrier IPs - most e-commerce and SERP scraping performs identically on residential IPs at a third of the cost. The second mistake is underestimating bandwidth consumption for mobile ad verification, since loading full ad creatives and video assets can consume far more data per check than a simple HTML page fetch, quickly inflating monthly bills beyond initial estimates."
       ] },
       { heading: "How we evaluated SOAX pricing", paragraphs: [
-        "Figures reflect SOAX's published plans as of mid-2027, compared against the Proxy Benchmark Report __YEAR2027_KEEP_99__ for relative positioning versus Bright Data, IPRoyal, Decodo and NetNut mobile and residential pricing. Actual mobile bandwidth consumption depends heavily on whether ad creatives, video or full page renders are involved."
+        "Figures reflect SOAX's published plans as of mid-2026, compared against the Proxy Benchmark Report Q3 2026 for relative positioning versus Bright Data, IPRoyal, Decodo and NetNut mobile and residential pricing. Actual mobile bandwidth consumption depends heavily on whether ad creatives, video or full page renders are involved."
       ] },
     ],
     faq: [
-      { q: "Is SOAX good for mobile proxies specifically?", a: "Yes, SOAX is one of the strongest mobile proxy providers in 2027 with carrier and city-level targeting from roughly $7.20__YEAR2027_KEEP_55__, competitive with or better than most alternatives at that granularity." },
-      { q: "Is SOAX cheaper than IPRoyal for residential proxies?", a: "No, SOAX residential pricing at $2.60-3.50__YEAR2027_KEEP_56__ runs above IPRoyal's $1.39-1.75__YEAR2027_KEEP_57__, though SOAX offers more granular city and ASN targeting." },
+      { q: "Is SOAX good for mobile proxies specifically?", a: "Yes, SOAX is one of the strongest mobile proxy providers in 2027 with carrier and city-level targeting from roughly $7.20/GB, competitive with or better than most alternatives at that granularity." },
+      { q: "Is SOAX cheaper than IPRoyal for residential proxies?", a: "No, SOAX residential pricing at $2.60-3.50/GB runs above IPRoyal's $1.39-1.75/GB, though SOAX offers more granular city and ASN targeting." },
       { q: "What is SOAX best used for?", a: "Mobile ad verification, app testing and carrier-specific targeting are SOAX's strongest use cases; for general scraping, cheaper residential providers perform comparably." },
       { q: "Does SOAX offer ISP proxies?", a: "Yes, priced per IP, combining datacenter speed with residential ASN registration for use cases needing a stable long-session IP." },
       { q: "How much does a mobile ad verification campaign cost on SOAX?", a: "A moderate campaign checking thousands of placements daily across multiple cities typically runs several hundred dollars per month depending on creative size and check frequency." },
@@ -162,9 +162,9 @@ export const batch: Record<string, BlogExpansion> = {
         "Bright Data does not offer an open free trial in the traditional sense but does provide a small complimentary credit for new accounts sufficient for basic integration testing. NetNut and SOAX periodically offer short trial windows through account managers rather than self-service signup, so availability depends on when you inquire."
       ] },
       { heading: "Free tiers with no expiry date", paragraphs: [
-        "Webshare's free tier is the standout no-expiry option: 10 shared datacenter IPs and roughly 1GB__YEAR2027_KEEP_58__, usable indefinitely without a credit card. This is not a trial in the strict sense - it is a permanently free product tier - and it is the best option if you want to build and test scraper code over weeks rather than days without spending anything. It will not work against Cloudflare or DataDome-protected sites, but for API testing and light scraping it is genuinely production-usable at zero cost."
+        "Webshare's free tier is the standout no-expiry option: 10 shared datacenter IPs and roughly 1GB/month, usable indefinitely without a credit card. This is not a trial in the strict sense - it is a permanently free product tier - and it is the best option if you want to build and test scraper code over weeks rather than days without spending anything. It will not work against Cloudflare or DataDome-protected sites, but for API testing and light scraping it is genuinely production-usable at zero cost."
       ], list: [
-        "Webshare free tier: 10 datacenter IPs, ~1GB__YEAR2027_KEEP_59__, no expiry, no card required",
+        "Webshare free tier: 10 datacenter IPs, ~1GB/month, no expiry, no card required",
         "Decodo trial: short window, real residential access sufficient for target validation",
         "Oxylabs: 7-day trial on select residential plans, often via sales contact",
         "Bright Data: small new-account credit for integration testing, not a full trial",
@@ -193,7 +193,7 @@ export const batch: Record<string, BlogExpansion> = {
       { q: "Which proxy provider has the best free trial in 2027?", a: "Decodo offers a genuinely usable trial for testing real target sites, while Webshare's free tier is the best no-expiry option for ongoing light testing at zero cost." },
       { q: "Does Bright Data offer a free trial?", a: "Bright Data provides a small new-account credit for integration testing rather than a full open trial; larger trial access typically requires a sales conversation." },
       { q: "Can I use a free trial to test against DataDome or Cloudflare-protected sites?", a: "You can test, but standard residential trial bandwidth alone usually will not bypass DataDome or Cloudflare reliably; you likely need a managed scraping API trial instead." },
-      { q: "Is Webshare's free tier a trial or permanent?", a: "It is a permanently free tier with no expiry, not a time-limited trial, covering 10 datacenter IPs and roughly 1GB__YEAR2027_KEEP_60__" },
+      { q: "Is Webshare's free tier a trial or permanent?", a: "It is a permanently free tier with no expiry, not a time-limited trial, covering 10 datacenter IPs and roughly 1GB/month." },
       { q: "What should I test during a proxy free trial?", a: "Success rate against your actual target site at production-like concurrency, latency per request, and whether success degrades over a sustained run rather than just the first few requests." },
     ],
   },
@@ -202,37 +202,37 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "12 min",
     body: [
       { heading: "Why per-GB proxy pricing varies by 5-10x", paragraphs: [
-        "Residential proxy pricing in 2027 spans roughly $1.75__YEAR2027_KEEP_61__ at IPRoyal and Webshare up to $8__YEAR2027_KEEP_62__ at Bright Data and Oxylabs pay-as-you-go rates, a gap that is not arbitrary. You are paying for four distinct things bundled into that per-GB number: raw IP acquisition and compensation costs, pool size and freshness, built-in success-rate engineering against specific anti-bot systems, and account management or managed-unblocking features layered on top. Understanding which of these four you actually need is the key to not overpaying."
+        "Residential proxy pricing in 2027 spans roughly $1.75/GB at IPRoyal and Webshare up to $8/GB at Bright Data and Oxylabs pay-as-you-go rates, a gap that is not arbitrary. You are paying for four distinct things bundled into that per-GB number: raw IP acquisition and compensation costs, pool size and freshness, built-in success-rate engineering against specific anti-bot systems, and account management or managed-unblocking features layered on top. Understanding which of these four you actually need is the key to not overpaying."
       ] },
       { heading: "Where the underlying cost comes from", paragraphs: [
         "Residential IPs are sourced from real devices - phones, routers, IoT devices - through bandwidth-sharing SDKs and apps, and providers pay per device or per GB routed through that device's connection. Larger, more established providers like Bright Data have spent years building compliance infrastructure, consent verification and legal review for their sourcing network, which costs more to maintain than a leaner sourcing operation, and that cost gets passed through in the per-GB price.",
         "Pool freshness also matters: IPs that have been flagged or burned on major target sites need to be cycled out and replaced, which requires continuous acquisition. Providers running larger, better-maintained pools (Bright Data, Oxylabs, NetNut) generally sustain higher success rates against protected sites over time, which is part of what the premium buys, though it does not scale linearly with price."
       ] },
-      { heading: "What $5__YEAR2027_KEEP_63__ buys versus $2__YEAR2027_KEEP_64__", paragraphs: [
-        "At $2__YEAR2027_KEEP_65__ (IPRoyal, Webshare, budget SOAX tiers) you are buying raw rotating or sticky-session IP access with no built-in anti-bot bypass logic - you handle browser fingerprinting, JavaScript rendering and retry logic yourself. At $5__YEAR2027_KEEP_66__ (Decodo, SOAX mid tiers) you typically get a larger, better-maintained pool with more geo-targeting granularity and somewhat higher baseline success rates on moderately protected sites, but still no managed unblocking.",
-        "At $6-8__YEAR2027_KEEP_67__ (Bright Data, Oxylabs pay-as-you-go) you are often paying for a bundled managed layer - automatic retries, built-in JavaScript rendering options, and infrastructure specifically tuned against DataDome, PerimeterX and Akamai. If you compare only the headline per-GB number without accounting for what is bundled, you will conclude premium providers are always overpriced, which is not accurate for protected targets."
+      { heading: "What $5/GB buys versus $2/GB", paragraphs: [
+        "At $2/GB (IPRoyal, Webshare, budget SOAX tiers) you are buying raw rotating or sticky-session IP access with no built-in anti-bot bypass logic - you handle browser fingerprinting, JavaScript rendering and retry logic yourself. At $5/GB (Decodo, SOAX mid tiers) you typically get a larger, better-maintained pool with more geo-targeting granularity and somewhat higher baseline success rates on moderately protected sites, but still no managed unblocking.",
+        "At $6-8/GB (Bright Data, Oxylabs pay-as-you-go) you are often paying for a bundled managed layer - automatic retries, built-in JavaScript rendering options, and infrastructure specifically tuned against DataDome, PerimeterX and Akamai. If you compare only the headline per-GB number without accounting for what is bundled, you will conclude premium providers are always overpriced, which is not accurate for protected targets."
       ], list: [
-        "$1.75-2.20__YEAR2027_KEEP_68__ raw IP access, DIY bypass required (IPRoyal, Webshare)",
-        "$2.20-3.50__YEAR2027_KEEP_69__ larger pool, more geo-targeting, still DIY bypass (Decodo, SOAX)",
-        "$5-6__YEAR2027_KEEP_70__ enterprise-grade pool maintenance, better sustained success rates",
-        "$6-8__YEAR2027_KEEP_71__ often bundles managed unblocking / anti-bot bypass logic (Bright Data, Oxylabs)"
+        "$1.75-2.20/GB: raw IP access, DIY bypass required (IPRoyal, Webshare)",
+        "$2.20-3.50/GB: larger pool, more geo-targeting, still DIY bypass (Decodo, SOAX)",
+        "$5-6/GB: enterprise-grade pool maintenance, better sustained success rates",
+        "$6-8/GB: often bundles managed unblocking / anti-bot bypass logic (Bright Data, Oxylabs)"
       ] },
       { heading: "When paying more is the right call", paragraphs: [
         "If your targets run DataDome, PerimeterX, Akamai or Cloudflare's more aggressive tiers, a cheap raw proxy pool alone will fail regardless of price, because IP quality is only one of dozens of signals these systems check. In that scenario, paying more for a managed scraping API from Bright Data, Oxylabs or Decodo is usually cheaper in total cost than paying less per GB but wasting most of that bandwidth on blocked requests that return no usable data.",
         "Paying more also makes sense when data reliability directly drives revenue decisions - price monitoring feeding automated repricing, or ad verification feeding compliance reporting - where a failed or stale scrape has real financial cost beyond the proxy bill itself."
       ] },
       { heading: "When cheap is the right answer", paragraphs: [
-        "For scraping open APIs, lightly protected e-commerce sites, public data portals, or any target without aggressive bot detection, the cheapest reliable option - IPRoyal or Webshare in the $1.75-2.20__YEAR2027_KEEP_72__ range - delivers essentially the same successful-request outcome as a $8__YEAR2027_KEEP_73__ plan, because the anti-bot layer that premium pricing helps overcome simply is not present on the target. Spending more in this scenario buys nothing beyond marginally better support responsiveness."
+        "For scraping open APIs, lightly protected e-commerce sites, public data portals, or any target without aggressive bot detection, the cheapest reliable option - IPRoyal or Webshare in the $1.75-2.20/GB range - delivers essentially the same successful-request outcome as a $8/GB plan, because the anti-bot layer that premium pricing helps overcome simply is not present on the target. Spending more in this scenario buys nothing beyond marginally better support responsiveness."
       ] },
       { heading: "The math: when to switch pricing tiers", paragraphs: [
-        "Calculate effective cost per successful request, not cost per GB: divide your monthly proxy spend by the number of requests that actually returned valid data, including bandwidth wasted on blocked or retried attempts. If a $2__YEAR2027_KEEP_74__ plan achieves a 40% success rate on your target while a $6__YEAR2027_KEEP_75__ managed API achieves 95%, the effective cost per successful request is often lower on the more expensive plan once wasted bandwidth is accounted for.",
-        "As a rule of thumb, run this calculation whenever your blocked__YEAR2027_KEEP_76__ rate on a cheap pool exceeds roughly 40-50% - at that point the wasted spend usually justifies testing a mid-tier or managed alternative even before your total monthly bill grows large enough to matter on its own."
+        "Calculate effective cost per successful request, not cost per GB: divide your monthly proxy spend by the number of requests that actually returned valid data, including bandwidth wasted on blocked or retried attempts. If a $2/GB plan achieves a 40% success rate on your target while a $6/GB managed API achieves 95%, the effective cost per successful request is often lower on the more expensive plan once wasted bandwidth is accounted for.",
+        "As a rule of thumb, run this calculation whenever your blocked/retry rate on a cheap pool exceeds roughly 40-50% - at that point the wasted spend usually justifies testing a mid-tier or managed alternative even before your total monthly bill grows large enough to matter on its own."
       ] },
       { heading: "Common mistakes when comparing per-GB pricing", paragraphs: [
         "The most common mistake is comparing headline per-GB prices across providers without checking whether managed unblocking, JavaScript rendering or CAPTCHA solving is bundled - these features can be worth several dollars per GB in engineering time saved. The second is sticking with a cheap plan long after success rates have degraded on a specific target, effectively paying twice: once for the cheap bandwidth and again in engineering hours spent fighting a losing bypass battle."
       ] },
       { heading: "How we sourced these figures", paragraphs: [
-        "Pricing ranges reflect publicly listed rates from IPRoyal, Webshare, Decodo, SOAX, Bright Data and Oxylabs as of mid-2027, cross-checked against the Proxy Benchmark Report __YEAR2027_KEEP_100__. Effective cost-per-successful-request will vary significantly by target site and should be measured directly against your own workload rather than assumed from list pricing alone."
+        "Pricing ranges reflect publicly listed rates from IPRoyal, Webshare, Decodo, SOAX, Bright Data and Oxylabs as of mid-2026, cross-checked against the Proxy Benchmark Report Q3 2026. Effective cost-per-successful-request will vary significantly by target site and should be measured directly against your own workload rather than assumed from list pricing alone."
       ] },
     ],
     faq: [
@@ -240,7 +240,7 @@ export const batch: Record<string, BlogExpansion> = {
       { q: "Is cheaper proxy pricing always worse quality?", a: "Not necessarily for lightly protected targets - cheap providers like IPRoyal and Webshare perform comparably to premium providers when the target site has no aggressive anti-bot system." },
       { q: "How do I calculate real cost per successful request?", a: "Divide total monthly proxy spend by the number of requests that returned valid, usable data, factoring in bandwidth wasted on blocked or retried attempts." },
       { q: "When should I switch from a cheap plan to a premium one?", a: "When your blocked or retry rate on the cheap plan exceeds roughly 40-50%, the wasted bandwidth spend usually justifies testing a mid-tier or managed provider instead." },
-      { q: "Does Decodo sit between budget and premium pricing?", a: "Yes, Decodo's mid-tier pricing around $2.20-3.50__YEAR2027_KEEP_77__ sits between budget providers like IPRoyal and premium pay-as-you-go pricing from Bright Data and Oxylabs." },
+      { q: "Does Decodo sit between budget and premium pricing?", a: "Yes, Decodo's mid-tier pricing around $2.20-3.50/GB sits between budget providers like IPRoyal and premium pay-as-you-go pricing from Bright Data and Oxylabs." },
     ],
   },
 
@@ -276,7 +276,7 @@ export const batch: Record<string, BlogExpansion> = {
         "It is also worth negotiating non-price terms alongside the discount: dedicated account management, faster support SLAs, or the ability to pause billing during low-usage months are all things enterprise sales teams can sometimes offer even when the headline discount percentage is fixed."
       ] },
       { heading: "Cost example: annual versus monthly at scale", paragraphs: [
-        "A team using 500GB__YEAR2027_KEEP_78__ of residential bandwidth at $4__YEAR2027_KEEP_79__ monthly ($2,000__YEAR2027_KEEP_80__, $24,000__YEAR2027_KEEP_81__) that secures an 18% annual discount would pay roughly $19,680__YEAR2027_KEEP_82__ upfront - saving $4,320 annually, but only if actual usage stays at or above roughly 410GB__YEAR2027_KEEP_83__ equivalent value. If usage drops to 350GB__YEAR2027_KEEP_84__ for several months due to a slow season, the annual plan becomes the worse deal versus paying monthly at actual consumption."
+        "A team using 500GB/month of residential bandwidth at $4/GB monthly ($2,000/month, $24,000/year) that secures an 18% annual discount would pay roughly $19,680/year upfront - saving $4,320 annually, but only if actual usage stays at or above roughly 410GB/month equivalent value. If usage drops to 350GB/month for several months due to a slow season, the annual plan becomes the worse deal versus paying monthly at actual consumption."
       ] },
       { heading: "How we modeled this", paragraphs: [
         "Discount ranges reflect typical annual-versus-monthly pricing structures published or quoted by major providers as of mid-2027, referenced against general enterprise SaaS discounting norms. Always request current numbers directly from the provider, since annual discount percentages are frequently negotiable and change with company pricing strategy."
@@ -315,7 +315,7 @@ export const batch: Record<string, BlogExpansion> = {
         "When evaluating a provider for this use case, explicitly test their geo-targeting accuracy against known local search results before committing - request a location and verify the returned SERP genuinely reflects that location's results rather than a nearby or default region."
       ] },
       { heading: "Volume math for rank tracking budgets", paragraphs: [
-        "A typical mid-size SEO agency tracking 2,000 keywords across 5 locations daily generates 10,000 SERP queries per day, roughly 300,000 per month. Using a SERP-specific API priced around $1-3 per 1,000 requests, that workload costs roughly $300-900__YEAR2027_KEEP_85__ - considerably cheaper than trying to replicate the same reliability with raw residential proxy bandwidth and your own retry and CAPTCHA-handling logic, which typically costs more in engineering time than it saves in proxy spend.",
+        "A typical mid-size SEO agency tracking 2,000 keywords across 5 locations daily generates 10,000 SERP queries per day, roughly 300,000 per month. Using a SERP-specific API priced around $1-3 per 1,000 requests, that workload costs roughly $300-900/month - considerably cheaper than trying to replicate the same reliability with raw residential proxy bandwidth and your own retry and CAPTCHA-handling logic, which typically costs more in engineering time than it saves in proxy spend.",
         "Scaling to enterprise volume - 20,000+ keywords across dozens of locations - shifts the economics toward negotiated Oxylabs or Bright Data enterprise contracts, where per-request pricing drops meaningfully at that scale."
       ] },
       { heading: "Compliance note for SEO monitoring", paragraphs: [
@@ -331,7 +331,7 @@ export const batch: Record<string, BlogExpansion> = {
     faq: [
       { q: "What is the best proxy provider for SEO rank tracking?", a: "Oxylabs' SERP Scraper API is the top pick for 2027 due to city-level geo-targeting precision and structured output, with Bright Data's SERP API as a strong alternative." },
       { q: "Can I use datacenter proxies for rank tracking?", a: "No, datacenter proxies are blocked quickly by Google and lack the geographic precision rank tracking requires; residential or mobile IPs are necessary." },
-      { q: "How much does SERP scraping cost for a mid-size agency?", a: "Tracking around 2,000 keywords across 5 locations daily typically costs $300-900__YEAR2027_KEEP_86__ using a SERP-specific API priced around $1-3 per 1,000 requests." },
+      { q: "How much does SERP scraping cost for a mid-size agency?", a: "Tracking around 2,000 keywords across 5 locations daily typically costs $300-900/month using a SERP-specific API priced around $1-3 per 1,000 requests." },
       { q: "Is scraping Google search results legal?", a: "It exists in a gray area relative to Google's terms of service but is common, established practice in SEO tooling; using a reputable managed SERP API is the safer approach." },
       { q: "Why does city-level targeting matter for SEO monitoring?", a: "Search results and local pack rankings vary by city, so country-level-only targeting produces inaccurate ranking data for local SEO use cases." },
     ],
@@ -351,7 +351,7 @@ export const batch: Record<string, BlogExpansion> = {
         "IPRoyal's Sneaker Proxies line is purpose-built for this use case: dedicated ISP-type IPs, unmetered bandwidth, and infrastructure tuned for retail checkout speed rather than general scraping throughput. Rayobyte also offers a dedicated sneaker proxy product with strong ASN diversity across major residential ISPs, popular with copping communities for its reliability during high-traffic drops. Proxy-Cheap and NetNut both offer ISP proxy products usable for sneakers, though with less sneaker-specific tuning than IPRoyal or Rayobyte's dedicated lines."
       ], list: [
         "IPRoyal Sneaker Proxies - purpose-built, unmetered, checkout-speed tuned",
-        "Rayobyte sneaker__YEAR2027_KEEP_87__ proxies - strong ASN diversity, reliable under drop-day load",
+        "Rayobyte sneaker/ISP proxies - strong ASN diversity, reliable under drop-day load",
         "NetNut ISP proxies - usable general option with solid speed",
         "Proxy-Cheap ISP proxies - budget option, less sneaker-specific tuning"
       ] },
@@ -406,7 +406,7 @@ export const batch: Record<string, BlogExpansion> = {
         "A practical detection method is running a small percentage of requests through a separate, known-clean proxy pool as a control group and comparing results against your main scraping pool - persistent divergence on the same ASINs is a strong shadow-ban signal that a status-code-only monitoring approach would miss entirely."
       ] },
       { heading: "ASIN scale economics", paragraphs: [
-        "Monitoring 10,000 ASINs daily for price and buy-box changes, at roughly 200KB per product page fetch, consumes about 2GB__YEAR2027_KEEP_88__ or 60GB__YEAR2027_KEEP_89__ if using raw residential bandwidth - at $3__YEAR2027_KEEP_90__ mid-tier pricing that is roughly $180__YEAR2027_KEEP_91__ for bandwidth alone, before accounting for retries from blocked or shadow-banned requests, which commonly add 15-30% effective overhead. Using a managed e-commerce scraping API priced per request instead, the same volume at roughly $2-5 per 1,000 requests runs $600-1,500__YEAR2027_KEEP_92__ but with materially higher and more reliable success rates.",
+        "Monitoring 10,000 ASINs daily for price and buy-box changes, at roughly 200KB per product page fetch, consumes about 2GB/day or 60GB/month if using raw residential bandwidth - at $3/GB mid-tier pricing that is roughly $180/month for bandwidth alone, before accounting for retries from blocked or shadow-banned requests, which commonly add 15-30% effective overhead. Using a managed e-commerce scraping API priced per request instead, the same volume at roughly $2-5 per 1,000 requests runs $600-1,500/month but with materially higher and more reliable success rates.",
         "The right choice depends on your tolerance for data quality risk: raw proxies are cheaper per GB but require your own shadow-ban detection investment, while managed APIs cost more per request but typically include validation and retry logic that catches bad data before it reaches you."
       ] },
       { heading: "Country considerations for Amazon scraping", paragraphs: [
@@ -441,13 +441,13 @@ export const batch: Record<string, BlogExpansion> = {
       { heading: "Top provider picks for ad verification", paragraphs: [
         "Bright Data's residential and mobile proxy pools, combined with its scale and mature geo-targeting infrastructure, make it the top pick for enterprise ad verification and brand safety programs that need coverage across many markets simultaneously. SOAX is a strong second choice specifically for mobile-heavy verification work given its carrier and city-level targeting strength. Oxylabs offers solid residential coverage suitable for verification at more moderate scale, and NetNut provides a capable alternative with strong ISP-level IP stability useful for verifying display ads that expect a consistent session."
       ], list: [
-        "Bright Data - largest combined residential__YEAR2027_KEEP_93__ pool, mature geo-targeting for enterprise programs",
+        "Bright Data - largest combined residential/mobile pool, mature geo-targeting for enterprise programs",
         "SOAX - best for mobile-heavy and carrier-specific ad verification",
         "Oxylabs - solid residential coverage for moderate-scale verification",
         "NetNut - stable ISP-level IPs, good for display ad session consistency"
       ] },
       { heading: "Mobile versus desktop verification requirements", paragraphs: [
-        "Desktop and display ad verification generally works well on standard residential proxies with city-level targeting, since most ad servers key primarily on IP-derived location and browser fingerprint for desktop placements. Mobile app and mobile web ad verification is more demanding: it typically requires genuine mobile carrier IPs (SOAX and Bright Data both offer strong 4G__YEAR2027_KEEP_94__ pools) because ad exchanges can distinguish carrier-originated traffic from Wi-Fi-originated residential traffic, and serving logic sometimes differs between the two.",
+        "Desktop and display ad verification generally works well on standard residential proxies with city-level targeting, since most ad servers key primarily on IP-derived location and browser fingerprint for desktop placements. Mobile app and mobile web ad verification is more demanding: it typically requires genuine mobile carrier IPs (SOAX and Bright Data both offer strong 4G/5G pools) because ad exchanges can distinguish carrier-originated traffic from Wi-Fi-originated residential traffic, and serving logic sometimes differs between the two.",
         "For programmatic video and connected-TV ad verification, an emerging niche in 2027, providers with strong residential coverage in the specific countries where CTV ad spend concentrates are essential, since CTV ad fraud and misplacement issues are increasingly a compliance priority for large advertisers."
       ] },
       { heading: "Compliance considerations for brand safety programs", paragraphs: [
@@ -455,7 +455,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Brand safety programs operating across multiple jurisdictions should also confirm their proxy provider's IP sourcing and consent practices meet relevant regional data and privacy expectations, since ad verification often involves regulated industries like finance, pharma and gambling where compliance scrutiny of the entire vendor chain, including proxy providers, can be higher than typical."
       ] },
       { heading: "Scale economics for ad verification programs", paragraphs: [
-        "A brand safety program verifying 5,000 ad placements daily across 20 markets, each check consuming roughly 3MB including creative and page load, uses about 450GB__YEAR2027_KEEP_95__ Using Bright Data's residential proxies at premium pricing near $7__YEAR2027_KEEP_96__, that is roughly $3,150__YEAR2027_KEEP_97__ - a meaningful spend, but one that is typically justified by the compliance and brand-risk cost of undetected ad fraud or brand-unsafe placement, which can carry far larger financial and reputational consequences than the proxy bill.",
+        "A brand safety program verifying 5,000 ad placements daily across 20 markets, each check consuming roughly 3MB including creative and page load, uses about 450GB/month. Using Bright Data's residential proxies at premium pricing near $7/GB, that is roughly $3,150/month - a meaningful spend, but one that is typically justified by the compliance and brand-risk cost of undetected ad fraud or brand-unsafe placement, which can carry far larger financial and reputational consequences than the proxy bill.",
         "Smaller or regional brand safety programs can substantially reduce this cost by scoping verification to priority markets and higher-risk placements rather than exhaustively checking every impression, using SOAX or Oxylabs residential proxies at their mid-tier pricing instead of the largest enterprise pools."
       ] },
       { heading: "Common mistakes in ad verification setups", paragraphs: [

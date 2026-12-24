@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "For raw proxy bandwidth, Proxy-Cheap wins easily: about $7.80 for 10 GB at its promotional rate against roughly $53 at Nimble, SOCKS5 support (Nimble's proxies are HTTP__YEAR2027_KEEP_1__ only), and no subscription. Nimble only makes sense if you want to outsource extraction to managed SERP and e-commerce APIs or an AI-driven browser and are prepared to pay for results. If you already run your own scraper, Proxy-Cheap is the far better buy."
+      "text": "For raw proxy bandwidth, Proxy-Cheap wins easily: about $7.80 for 10 GB at its promotional rate against roughly $53 at Nimble, SOCKS5 support (Nimble's proxies are HTTP/HTTPS only), and no subscription. Nimble only makes sense if you want to outsource extraction to managed SERP and e-commerce APIs or an AI-driven browser and are prepared to pay for results. If you already run your own scraper, Proxy-Cheap is the far better buy."
     },
     {
       "type": "paragraph",
-      "text": "Nimble and Proxy-Cheap are about as far apart as two residential proxy sellers can be. Proxy-Cheap is a budget proxy shop with rotating residential traffic currently advertised at $0.78__YEAR2027_KEEP_2__ and no commitment. Nimble (Nimbleway) is an AI-driven web-data platform that charges premium per-GB rates and focuses on managed scraping APIs and browser automation. This comparison is mainly useful for deciding whether you need a managed data service at all, or whether cheap raw proxies will do."
+      "text": "Nimble and Proxy-Cheap are about as far apart as two residential proxy sellers can be. Proxy-Cheap is a budget proxy shop with rotating residential traffic currently advertised at $0.78/GB and no commitment. Nimble (Nimbleway) is an AI-driven web-data platform that charges premium per-GB rates and focuses on managed scraping APIs and browser automation. This comparison is mainly useful for deciding whether you need a managed data service at all, or whether cheap raw proxies will do."
     },
     {
       "type": "heading",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_3__ on PAYG plan cards; developer docs list $5.30__YEAR2027_KEEP_4__",
-          "$0.78__YEAR2027_KEEP_5__ promotional price (list $2.60__YEAR2027_KEEP_6__)"
+          "$8/GB on PAYG plan cards; developer docs list $5.30/GB",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
-          "About $53 at the $5.30__YEAR2027_KEEP_7__ docs rate ($80 at the $8 card rate)",
+          "About $53 at the $5.30/GB docs rate ($80 at the $8 card rate)",
           "$7.80 at the promo rate ($26 at list)"
         ],
         [
           "Cost for 100 GB",
-          "About $530 at $5.30__YEAR2027_KEEP_8__",
+          "About $530 at $5.30/GB",
           "$78 at the promo rate ($260 at list)"
         ],
         [
           "Best published rate",
-          "$5.30__YEAR2027_KEEP_9__ (larger credit packages; annual billing saves 15%)",
-          "$0.78__YEAR2027_KEEP_10__ while the promotion runs"
+          "$5.30/GB (larger credit packages; annual billing saves 15%)",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -91,7 +91,7 @@
         [
           "Other products",
           "Web, SERP and e-commerce APIs, Nimble Browser, web search agents",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_11__, static and rotating mobile"
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Strong managed APIs and an AI-driven browser; Unlimited concurrency on proxies; Credits shared across all Nimble products; Free 5,000-page API trial. Weak spots: No published pool size; HTTP__YEAR2027_KEEP_12__ only, no SOCKS5 on proxies; High per-GB price for raw residential traffic."
+      "text": "Strengths: Strong managed APIs and an AI-driven browser; Unlimited concurrency on proxies; Credits shared across all Nimble products; Free 5,000-page API trial. Weak spots: No published pool size; HTTP/HTTPS only, no SOCKS5 on proxies; High per-GB price for raw residential traffic."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Nimble's plan cards list residential proxy traffic at $8__YEAR2027_KEEP_13__ pay-as-you-go, falling through credit packages ($150 and $600 entry packages) toward $5.30__YEAR2027_KEEP_14__ its current developer documentation lists $5.30__YEAR2027_KEEP_15__ for residential traffic without a commitment. Annual billing saves 15%. Its scraping APIs bill $0.90 to $1.45 per 1,000 URLs depending on rendering."
+      "text": "Nimble's plan cards list residential proxy traffic at $8/GB pay-as-you-go, falling through credit packages ($150 and $600 entry packages) toward $5.30/GB; its current developer documentation lists $5.30/GB for residential traffic without a commitment. Annual billing saves 15%. Its scraping APIs bill $0.90 to $1.45 per 1,000 URLs depending on rendering."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_16__ (a promotional price against a $2.60__YEAR2027_KEEP_17__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_18__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Nimble or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $53. At scale, Nimble's best published rate is $5.30__YEAR2027_KEEP_19__ (larger credit packages; annual billing saves 15%) and Proxy-Cheap's is $0.78__YEAR2027_KEEP_20__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $53. At scale, Nimble's best published rate is $5.30/GB (larger credit packages; annual billing saves 15%) and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Nimble or Proxy-Cheap?",
@@ -292,8 +292,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. Nimble is best for teams that want structured data rather than raw IPs; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_22__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "For raw proxy bandwidth, Proxy-Cheap wins easily: about $7.80 for 10 GB at its promotional rate against roughly $53 at Nimble, SOCKS5 support (Nimble's proxies are HTTP__YEAR2027_KEEP_21__ only), and no subscription. Nimble only makes sense if you want to outsource extraction to managed SERP and e-commerce APIs or an AI-driven browser and are prepared to pay for results. If you already run your own scraper, Proxy-Cheap is the far better buy.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "For raw proxy bandwidth, Proxy-Cheap wins easily: about $7.80 for 10 GB at its promotional rate against roughly $53 at Nimble, SOCKS5 support (Nimble's proxies are HTTP/HTTPS only), and no subscription. Nimble only makes sense if you want to outsource extraction to managed SERP and e-commerce APIs or an AI-driven browser and are prepared to pay for results. If you already run your own scraper, Proxy-Cheap is the far better buy.",
   "wordCount": 1750
 }

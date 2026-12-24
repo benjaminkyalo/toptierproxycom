@@ -1,21 +1,21 @@
-__YEAR2027_KEEP_2__ Shared schema.org helpers for answer engines (Google AI Overviews, ChatGPT
-__YEAR2027_KEEP_3__ Search, Perplexity, Gemini, Alexa__YEAR2027_KEEP_4__ voice answers).
-__YEAR2027_KEEP_5__
-__YEAR2027_KEEP_6__ Two node types live here:
-__YEAR2027_KEEP_7__   1. WebPage + speakable  — marks the short, quotable answer on a page so
-__YEAR2027_KEEP_8__      voice__YEAR2027_KEEP_9__ surfaces read the right sentence instead of guessing.
-__YEAR2027_KEEP_10__   2. Dataset              — describes our hands-on benchmark tables as real
-__YEAR2027_KEEP_11__      research data, which is the shape answer engines prefer to cite.
-__YEAR2027_KEEP_12__
-__YEAR2027_KEEP_13__ Nothing here renders UI; it only emits JSON-LD.
+// Shared schema.org helpers for answer engines (Google AI Overviews, ChatGPT
+// Search, Perplexity, Gemini, Alexa/Assistant voice answers).
+//
+// Two node types live here:
+//   1. WebPage + speakable  — marks the short, quotable answer on a page so
+//      voice/answer surfaces read the right sentence instead of guessing.
+//   2. Dataset              — describes our hands-on benchmark tables as real
+//      research data, which is the shape answer engines prefer to cite.
+//
+// Nothing here renders UI; it only emits JSON-LD.
 
 const ORG = {
   "@type": "Organization",
   name: "ToptierProxy.com",
-  url: "__YEAR2027_KEEP_14__",
+  url: "https://www.toptierproxy.com",
 } as const;
 
-__YEAR2027_KEEP_15__ Elements whose text is safe to read aloud as the page's answer. */
+/** Elements whose text is safe to read aloud as the page's answer. */
 export const SPEAKABLE_SELECTORS = ["h1", ".tt-speakable"];
 
 export function speakableSpec(selectors: string[] = SPEAKABLE_SELECTORS) {
@@ -25,7 +25,7 @@ export function speakableSpec(selectors: string[] = SPEAKABLE_SELECTORS) {
   };
 }
 
-__YEAR2027_KEEP_16__
+/**
  * A WebPage node carrying `speakable`, so answer engines know which part of
  * the page is the concise answer to the query.
  */
@@ -37,7 +37,7 @@ export function speakablePage(opts: {
   selectors?: string[];
 }) {
   return {
-    "@context": "__YEAR2027_KEEP_17__",
+    "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": `${opts.url}#webpage`,
     url: opts.url,
@@ -48,7 +48,7 @@ export function speakablePage(opts: {
     isPartOf: {
       "@type": "WebSite",
       name: "ToptierProxy.com",
-      url: "__YEAR2027_KEEP_18__",
+      url: "https://www.toptierproxy.com",
     },
     publisher: ORG,
     speakable: speakableSpec(opts.selectors),
@@ -63,7 +63,7 @@ export interface MeasuredVariable {
   maxValue?: number;
 }
 
-__YEAR2027_KEEP_19__
+/**
  * A Dataset node describing a benchmark / comparison table on the page.
  * Answer engines quote tabular test data more than prose, and Dataset markup
  * is what tells them the numbers are first-party measurements.
@@ -74,22 +74,22 @@ export function benchmarkDataset(opts: {
   description: string;
   variableMeasured: MeasuredVariable[];
   keywords?: string[];
-  __YEAR2027_KEEP_20__ ISO 8601 interval, e.g. "__YEAR2027_KEEP_0____YEAR2027_KEEP_21__" */
+  /** ISO 8601 interval, e.g. "2026-01-01/2026-08-01" */
   temporalCoverage?: string;
   dateModified?: string;
   measurementTechnique?: string;
-  __YEAR2027_KEEP_22__ Number of rows in the table, surfaced as size metadata. */
+  /** Number of rows in the table, surfaced as size metadata. */
   rowCount?: number;
   spatialCoverage?: string;
 }) {
   return {
-    "@context": "__YEAR2027_KEEP_23__",
+    "@context": "https://schema.org",
     "@type": "Dataset",
     "@id": `${opts.url}#dataset`,
     name: opts.name,
     description: opts.description,
     url: opts.url,
-    license: "__YEAR2027_KEEP_24__",
+    license: "https://creativecommons.org/licenses/by/4.0/",
     isAccessibleForFree: true,
     creator: ORG,
     publisher: ORG,
@@ -112,16 +112,16 @@ export function benchmarkDataset(opts: {
     distribution: [
       {
         "@type": "DataDownload",
-        encodingFormat: "text__YEAR2027_KEEP_25__",
+        encodingFormat: "text/html",
         contentUrl: opts.url,
       },
     ],
-    citation: "__YEAR2027_KEEP_26__",
+    citation: "https://www.toptierproxy.com/how-we-test",
     includedInDataCatalog: {
       "@type": "DataCatalog",
       name: "ToptierProxy Proxy & Scraping Benchmarks",
-      url: "__YEAR2027_KEEP_27__",
+      url: "https://www.toptierproxy.com/how-we-test",
     },
-    isBasedOn: "__YEAR2027_KEEP_28__",
+    isBasedOn: "https://www.toptierproxy.com/trust-score",
   };
 }

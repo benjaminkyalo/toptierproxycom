@@ -41,7 +41,7 @@
         [
           "Targeting",
           "Country, plus state, city or ZIP (US) or ASN",
-          "Country, region, city and ISP__YEAR2027_KEEP_1__ (included by default)"
+          "Country, region, city and ISP/ASN (included by default)"
         ],
         [
           "Protocols",
@@ -56,22 +56,22 @@
         [
           "Entry price",
           "$3.50 for 1 GB per month",
-          "$3.50__YEAR2027_KEEP_2__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_3__)"
+          "$3.50/GB at entry (currently discounted 50% from $7/GB)"
         ],
         [
           "Cost for 10 GB",
-          "$27.50 (10 GB monthly, $2.75__YEAR2027_KEEP_4__)",
+          "$27.50 (10 GB monthly, $2.75/GB)",
           "Up to $35 at the entry rate; lower tiers apply as volume grows"
         ],
         [
           "Cost for 100 GB",
-          "$225 (100 GB monthly, $2.25__YEAR2027_KEEP_5__)",
-          "Tier pricing between $1.50 and $3.50__YEAR2027_KEEP_6__"
+          "$225 (100 GB monthly, $2.25/GB)",
+          "Tier pricing between $1.50 and $3.50/GB"
         ],
         [
           "Best published rate",
-          "$1.40__YEAR2027_KEEP_7__ at 3 TB; yearly billing is 30% cheaper",
-          "$1.50__YEAR2027_KEEP_8__ at 1 TB; custom from $0.75__YEAR2027_KEEP_9__ above 5 TB"
+          "$1.40/GB at 3 TB; yearly billing is 30% cheaper",
+          "$1.50/GB at 1 TB; custom from $0.75/GB above 5 TB"
         ],
         [
           "Billing model",
@@ -85,13 +85,13 @@
         ],
         [
           "Trial",
-          "10 free datacenter proxies (1 GB__YEAR2027_KEEP_10__); no residential trial",
+          "10 free datacenter proxies (1 GB/month); no residential trial",
           "$1.97 trial with 100 MB residential and 50 MB mobile"
         ],
         [
           "Other products",
           "Datacenter proxy servers, static residential (ISP)",
-          "Static residential, rotating and dedicated 4G__YEAR2027_KEEP_11__ mobile, rotating datacenter, unlimited residential"
+          "Static residential, rotating and dedicated 4G/5G mobile, rotating datacenter, unlimited residential"
         ]
       ]
     },
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP__YEAR2027_KEEP_12__ targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
+      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP/ASN targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40__YEAR2027_KEEP_13__ at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
+      "text": "Webshare's rotating residential plans cost $3.50 for 1 GB, $27.50 for 10 GB, $65 for 25 GB, $225 for 100 GB and $875 for 500 GB per month, falling to $1.40/GB at 3 TB. Yearly billing is about 30% cheaper but is paid upfront for a 360-day term. Unused bandwidth resets every 30 days."
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50__YEAR2027_KEEP_14__ (shown as 50% off a $7 list price) and steps down through several tiers to $1.50__YEAR2027_KEEP_15__ at 1 TB, with custom pricing from about $0.75__YEAR2027_KEEP_16__ above 5 TB. Rotating mobile starts at $4.50__YEAR2027_KEEP_17__, rotating datacenter at about $0.65__YEAR2027_KEEP_18__, and a flat-rate unlimited residential plan is sold by the day."
+      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50/GB (shown as 50% off a $7 list price) and steps down through several tiers to $1.50/GB at 1 TB, with custom pricing from about $0.75/GB above 5 TB. Rotating mobile starts at $4.50/GB, rotating datacenter at about $0.65/GB, and a flat-rate unlimited residential plan is sold by the day."
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "By advertised size, Webshare (80M+) is about 2.7x larger than ProxyEmpire (30M+). Advertised pool sizes are marketing figures counted over long periods; the number of IPs actually reachable in a given country at a given moment is far smaller for every provider, so treat these as a rough guide to depth rather than a guarantee. For coverage, Webshare lists 195 countries and ProxyEmpire lists 170+. On targeting, Webshare offers country, plus state, city or ZIP (US) or ASN, while ProxyEmpire offers country, region, city and ISP__YEAR2027_KEEP_19__ (included by default)."
+      "text": "By advertised size, Webshare (80M+) is about 2.7x larger than ProxyEmpire (30M+). Advertised pool sizes are marketing figures counted over long periods; the number of IPs actually reachable in a given country at a given moment is far smaller for every provider, so treat these as a rough guide to depth rather than a guarantee. For coverage, Webshare lists 195 countries and ProxyEmpire lists 170+. On targeting, Webshare offers country, plus state, city or ZIP (US) or ASN, while ProxyEmpire offers country, region, city and ISP/ASN (included by default)."
     },
     {
       "type": "heading",
@@ -192,7 +192,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Before you pay, check how each provider lets you test. Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_20__); no residential trial. ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile. Verification and payment rules differ too. Webshare: ID checks only when flagged or for restricted categories. ProxyEmpire: Standard verification. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
+      "text": "Before you pay, check how each provider lets you test. Webshare: 10 free datacenter proxies (1 GB/month); no residential trial. ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile. Verification and payment rules differ too. Webshare: ID checks only when flagged or for restricted categories. ProxyEmpire: Standard verification. Whichever you choose, measure cost per successful request rather than cost per gigabyte: retries, blocked pages and heavy page assets all burn bandwidth, and a cheaper network that fails more often can end up costing more. Blocking images and fonts in your scraper, reusing sessions where a target allows it, and capping concurrency are the quickest ways to cut the bill on either provider."
     },
     {
       "type": "heading",
@@ -205,7 +205,7 @@
     },
     {
       "type": "paragraph",
-      "text": "1. Buy the smallest option on each side (Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_21__); no residential trial; ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile)."
+      "text": "1. Buy the smallest option on each side (Webshare: 10 free datacenter proxies (1 GB/month); no residential trial; ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile)."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Webshare or ProxyEmpire cheaper?",
-      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $35. At scale, Webshare's best published rate is $1.40__YEAR2027_KEEP_22__ at 3 TB; yearly billing is 30% cheaper and ProxyEmpire's is $1.50__YEAR2027_KEEP_23__ at 1 TB; custom from $0.75__YEAR2027_KEEP_24__ above 5 TB. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Webshare is cheaper: about $27.50 for 10 GB against $35. At scale, Webshare's best published rate is $1.40/GB at 3 TB; yearly billing is 30% cheaper and ProxyEmpire's is $1.50/GB at 1 TB; custom from $0.75/GB above 5 TB. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Webshare or ProxyEmpire?",
@@ -281,7 +281,7 @@
     },
     {
       "q": "Do Webshare and ProxyEmpire offer a free trial?",
-      "a": "Webshare: 10 free datacenter proxies (1 GB__YEAR2027_KEEP_25__); no residential trial. ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile."
+      "a": "Webshare: 10 free datacenter proxies (1 GB/month); no residential trial. ProxyEmpire: $1.97 trial with 100 MB residential and 50 MB mobile."
     },
     {
       "q": "Do both support SOCKS5?",
@@ -292,8 +292,8 @@
       "a": "Webshare is usually the easier starting point because of its entry pricing and self-service setup. Webshare is best for solo developers and small teams; ProxyEmpire is best for teams that hate losing unused bandwidth."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_26__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Webshare is cheaper if your usage is steady: 10 GB costs $27.50 against roughly $35 at ProxyEmpire's entry rate, 100 GB costs $225, its 80M+ pool is larger, and the free datacenter tier is handy for testing. ProxyEmpire is the better choice when usage swings month to month, because nothing you prepay is lost, and when you need mobile proxies, ISP-level targeting or a combined residential and mobile trial. For predictable monthly scraping, pick Webshare; for bursty work or account management, pick ProxyEmpire.",
   "wordCount": 1769
 }

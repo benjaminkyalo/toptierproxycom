@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData is the better choice for rotating traffic: $1__YEAR2027_KEEP_1__ across residential, mobile and datacenter pools, city targeting, and a free cloud anti-detect browser, with static residential bundles from $1.79 per IP. Proxys.io is the better choice for very cheap bulk IPv6, monthly rentals of dedicated IPv4, and mobile proxies with unlimited bandwidth, and its 24-hour refund window gives you an easy exit if the IPs do not suit your platform. Many buyers use one for rotation and the other for fixed identities."
+      "text": "FloppyData is the better choice for rotating traffic: $1/GB across residential, mobile and datacenter pools, city targeting, and a free cloud anti-detect browser, with static residential bundles from $1.79 per IP. Proxys.io is the better choice for very cheap bulk IPv6, monthly rentals of dedicated IPv4, and mobile proxies with unlimited bandwidth, and its 24-hour refund window gives you an easy exit if the IPs do not suit your platform. Many buyers use one for rotation and the other for fixed identities."
     },
     {
       "type": "paragraph",
-      "text": "FloppyData and Proxys.io are both budget proxy shops that sell residential, mobile, datacenter and static IPs, but they price around different units. FloppyData sells rotating traffic at a flat $1__YEAR2027_KEEP_2__ on one balance and static residential IPs in monthly bundles. Proxys.io rents static IPs by the month and sells rotating residential traffic, from $0.13 for IPv6, with unlimited bandwidth on dedicated addresses and a 24-hour refund window. This comparison helps budget buyers choose by workload."
+      "text": "FloppyData and Proxys.io are both budget proxy shops that sell residential, mobile, datacenter and static IPs, but they price around different units. FloppyData sells rotating traffic at a flat $1/GB on one balance and static residential IPs in monthly bundles. Proxys.io rents static IPs by the month and sells rotating residential traffic, from $0.13 for IPv6, with unlimited bandwidth on dedicated addresses and a 24-hour refund window. This comparison helps budget buyers choose by workload."
     },
     {
       "type": "heading",
@@ -55,28 +55,28 @@
         ],
         [
           "Entry price",
-          "$1__YEAR2027_KEEP_3__ flat",
-          "Rotating residential from $1.50__YEAR2027_KEEP_4__ IPv6 from $0.13__YEAR2027_KEEP_5__"
+          "$1/GB flat",
+          "Rotating residential from $1.50/GB; IPv6 from $0.13/IP/month"
         ],
         [
           "Cost for 10 GB",
-          "$10 ($1__YEAR2027_KEEP_6__)",
+          "$10 ($1/GB)",
           "$15 at the starting residential rate, before discounts and tax"
         ],
         [
           "Cost for 100 GB",
-          "$100 ($1__YEAR2027_KEEP_7__)",
+          "$100 ($1/GB)",
           "$150 at the starting residential rate; confirm cart quotation"
         ],
         [
           "Best published rate",
-          "$1__YEAR2027_KEEP_8__ flat on every volume",
-          "Residential starting price $1.50__YEAR2027_KEEP_9__ HEAT_RES gives 35% off eligible residential traffic"
+          "$1/GB flat on every volume",
+          "Residential starting price $1.50/GB; HEAT_RES gives 35% off eligible residential traffic"
         ],
         [
           "Billing model",
           "One prepaid balance for residential, mobile and datacenter traffic",
-          "Residential traffic: 30__YEAR2027_KEEP_10__ plans; static: per IP__YEAR2027_KEEP_11__"
+          "Residential traffic: 30/60/90-day plans; static: per IP/month"
         ],
         [
           "Unused traffic",
@@ -90,8 +90,8 @@
         ],
         [
           "Other products",
-          "Static residential (from $1.79__YEAR2027_KEEP_12__), static datacenter (from $0.79__YEAR2027_KEEP_13__), cloud anti-detect browser",
-          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_14__"
+          "Static residential (from $1.79/IP), static datacenter (from $0.79/IP), cloud anti-detect browser",
+          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G"
         ]
       ]
     },
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData sells proxies the way prepaid phone plans sell minutes: one flat $1__YEAR2027_KEEP_15__ balance that works across residential, mobile and datacenter pools. Static residential IPs start at $1.79 each in monthly bundles (20 for $49) with unlimited bandwidth. It is one of the cheapest ways into residential traffic, but it is a newer brand with less independent benchmarking than the established names."
+      "text": "FloppyData sells proxies the way prepaid phone plans sell minutes: one flat $1/GB balance that works across residential, mobile and datacenter pools. Static residential IPs start at $1.79 each in monthly bundles (20 for $49) with unlimited bandwidth. It is one of the cheapest ways into residential traffic, but it is a newer brand with less independent benchmarking than the established names."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Flat $1__YEAR2027_KEEP_16__ on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
+      "text": "Strengths: Flat $1/GB on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
     },
     {
       "type": "heading",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP__YEAR2027_KEEP_17__ included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30__YEAR2027_KEEP_18__ validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
+      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP/HTTPS/SOCKS5 included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30/60/90-day validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData charges a flat $1__YEAR2027_KEEP_19__ for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
+      "text": "FloppyData charges a flat $1/GB for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50__YEAR2027_KEEP_20__ on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79__YEAR2027_KEEP_21__ Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
+      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50/GB on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79/month. Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData and Proxys.io do not publish a clear residential pool figure, so a size comparison is not possible on published data. FloppyData lists '65M+ claimed (disputed)' and Proxys.io reports 100M+ addresses. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, FloppyData lists 148 (residential) countries and Proxys.io lists 195 residential countries, with separate mobile and static coverage. On targeting, FloppyData offers country and city, while Proxys.io offers country, region and city for residential traffic, with city__YEAR2027_KEEP_22__ selection for mobile."
+      "text": "FloppyData and Proxys.io do not publish a clear residential pool figure, so a size comparison is not possible on published data. FloppyData lists '65M+ claimed (disputed)' and Proxys.io reports 100M+ addresses. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, FloppyData lists 148 (residential) countries and Proxys.io lists 195 residential countries, with separate mobile and static coverage. On targeting, FloppyData offers country and city, while Proxys.io offers country, region and city for residential traffic, with city/carrier selection for mobile."
     },
     {
       "type": "heading",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tight budgets: FloppyData wins. The deciding factor for FloppyData: a flat $1__YEAR2027_KEEP_23__ on any volume. The limitation on the Proxys.io side: cheap per-IP rentals with unlimited bandwidth."
+      "text": "Tight budgets: FloppyData wins. The deciding factor for FloppyData: a flat $1/GB on any volume. The limitation on the Proxys.io side: cheap per-IP rentals with unlimited bandwidth."
     },
     {
       "type": "heading",
@@ -278,7 +278,7 @@
   "faq": [
     {
       "q": "Is FloppyData or Proxys.io cheaper?",
-      "a": "FloppyData starts at $1__YEAR2027_KEEP_24__ flat, and Proxys.io starts at rotating residential from $1.50__YEAR2027_KEEP_25__ IPv6 from $0.13__YEAR2027_KEEP_26__ Their best published rates are $1__YEAR2027_KEEP_27__ flat on every volume and Per-IP pricing; longer rentals are cheaper respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
+      "a": "FloppyData starts at $1/GB flat, and Proxys.io starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month. Their best published rates are $1/GB flat on every volume and Per-IP pricing; longer rentals are cheaper respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
     },
     {
       "q": "Which has more residential IPs, FloppyData or Proxys.io?",
@@ -297,8 +297,8 @@
       "a": "FloppyData is usually the easier starting point because of its entry pricing and self-service setup. FloppyData is best for small budgets and experiments; Proxys.io is best for multi-account and affiliate work that needs fixed IPs."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_29__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "FloppyData is the better choice for rotating traffic: $1__YEAR2027_KEEP_28__ across residential, mobile and datacenter pools, city targeting, and a free cloud anti-detect browser, with static residential bundles from $1.79 per IP. Proxys.io is the better choice for very cheap bulk IPv6, monthly rentals of dedicated IPv4, and mobile proxies with unlimited bandwidth, and its 24-hour refund window gives you an easy exit if the IPs do not suit your platform. Many buyers use one for rotation and the other for fixed identities.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "FloppyData is the better choice for rotating traffic: $1/GB across residential, mobile and datacenter pools, city targeting, and a free cloud anti-detect browser, with static residential bundles from $1.79 per IP. Proxys.io is the better choice for very cheap bulk IPv6, monthly rentals of dedicated IPv4, and mobile proxies with unlimited bandwidth, and its 24-hour refund window gives you an easy exit if the IPs do not suit your platform. Many buyers use one for rotation and the other for fixed identities.",
   "wordCount": 1797
 }

@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "SOAX is the better value for residential and mobile work: US traffic costs $5__YEAR2027_KEEP_1__ on Sandbox and $3__YEAR2027_KEEP_2__ on its $200 Builder plan against Bright Data's $8 list price, mobile and residential share one rate, and Tier 3 countries are much cheaper. Bright Data is the better choice when you need datacenter or ISP proxies (SOAX discontinued both), managed unblocking, a SERP API or the Scraping Browser, and carrier-level precision at enterprise scale. Remember that SOAX credits expire after 60 days."
+      "text": "SOAX is the better value for residential and mobile work: US traffic costs $5/GB on Sandbox and $3/GB on its $200 Builder plan against Bright Data's $8 list price, mobile and residential share one rate, and Tier 3 countries are much cheaper. Bright Data is the better choice when you need datacenter or ISP proxies (SOAX discontinued both), managed unblocking, a SERP API or the Scraping Browser, and carrier-level precision at enterprise scale. Remember that SOAX credits expire after 60 days."
     },
     {
       "type": "paragraph",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_3__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$5__YEAR2027_KEEP_4__ on the no-fee Sandbox plan (US, Tier 1)"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$5/GB on the no-fee Sandbox plan (US, Tier 1)"
         ],
         [
           "Cost for 10 GB",
@@ -65,13 +65,13 @@
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_5__)",
-          "$300 on Builder ($200__YEAR2027_KEEP_6__ plan, $3__YEAR2027_KEEP_7__ US)"
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
+          "$300 on Builder ($200/month plan, $3/GB US)"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_8__ on its largest public monthly plan",
-          "$1.50__YEAR2027_KEEP_9__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_10__"
+          "$2.50/GB on its largest public monthly plan",
+          "$1.50/GB US on Scale; Enterprise from $0.85/GB"
         ],
         [
           "Billing model",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_11__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_12__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_13__) and fall to around $2.50__YEAR2027_KEEP_14__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5__YEAR2027_KEEP_15__, Builder ($200__YEAR2027_KEEP_16__) $3__YEAR2027_KEEP_17__, Team ($500__YEAR2027_KEEP_18__) $2.20__YEAR2027_KEEP_19__, and Scale ($1,500__YEAR2027_KEEP_20__) $1.50__YEAR2027_KEEP_21__ cheaper countries cost less (Tier 3 from $2__YEAR2027_KEEP_22__ on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
+      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5/GB, Builder ($200/month) $3/GB, Team ($500/month) $2.20/GB, and Scale ($1,500/month) $1.50/GB; cheaper countries cost less (Tier 3 from $2/GB on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
     },
     {
       "type": "paragraph",
@@ -252,7 +252,7 @@
     },
     {
       "type": "listItem",
-      "text": "Teams targeting cheaper Tier 2__YEAR2027_KEEP_23__ countries"
+      "text": "Teams targeting cheaper Tier 2/3 countries"
     },
     {
       "type": "listItem",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Bright Data or SOAX cheaper?",
-      "a": "For small volumes SOAX is cheaper: about $50 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_24__ on its largest public monthly plan and SOAX's is $1.50__YEAR2027_KEEP_25__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_26__ Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes SOAX is cheaper: about $50 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and SOAX's is $1.50/GB US on Scale; Enterprise from $0.85/GB. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or SOAX?",
@@ -292,8 +292,8 @@
       "a": "SOAX is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; SOAX is best for mobile-first work such as app testing and social platforms."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_29__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "SOAX is the better value for residential and mobile work: US traffic costs $5__YEAR2027_KEEP_27__ on Sandbox and $3__YEAR2027_KEEP_28__ on its $200 Builder plan against Bright Data's $8 list price, mobile and residential share one rate, and Tier 3 countries are much cheaper. Bright Data is the better choice when you need datacenter or ISP proxies (SOAX discontinued both), managed unblocking, a SERP API or the Scraping Browser, and carrier-level precision at enterprise scale. Remember that SOAX credits expire after 60 days.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "SOAX is the better value for residential and mobile work: US traffic costs $5/GB on Sandbox and $3/GB on its $200 Builder plan against Bright Data's $8 list price, mobile and residential share one rate, and Tier 3 countries are much cheaper. Bright Data is the better choice when you need datacenter or ISP proxies (SOAX discontinued both), managed unblocking, a SERP API or the Scraping Browser, and carrier-level precision at enterprise scale. Remember that SOAX credits expire after 60 days.",
   "wordCount": 1838
 }

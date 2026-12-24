@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData and Infatica both sell residential, mobile, datacenter and static IPs, but they sell very different promises. FloppyData promises simplicity and price: a flat $1__YEAR2027_KEEP_1__ on one balance. Infatica promises precision and assurance: ZIP targeting on every plan, a written no-reselling policy, ISO certifications and a $4 seven-day trial. This comparison helps you decide whether the savings from FloppyData outweigh the confidence Infatica offers."
+      "text": "FloppyData and Infatica both sell residential, mobile, datacenter and static IPs, but they sell very different promises. FloppyData promises simplicity and price: a flat $1/GB on one balance. Infatica promises precision and assurance: ZIP targeting on every plan, a written no-reselling policy, ISO certifications and a $4 seven-day trial. This comparison helps you decide whether the savings from FloppyData outweigh the confidence Infatica offers."
     },
     {
       "type": "heading",
@@ -55,23 +55,23 @@
         ],
         [
           "Entry price",
-          "$1__YEAR2027_KEEP_2__ flat",
-          "$4__YEAR2027_KEEP_3__ pay-as-you-go"
+          "$1/GB flat",
+          "$4/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
-          "$10 ($1__YEAR2027_KEEP_4__)",
-          "$40 (PAYG at $4__YEAR2027_KEEP_5__)"
+          "$10 ($1/GB)",
+          "$40 (PAYG at $4/GB)"
         ],
         [
           "Cost for 100 GB",
-          "$100 ($1__YEAR2027_KEEP_6__)",
-          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_7__)"
+          "$100 ($1/GB)",
+          "$360 (100 GB plan, $3.60/GB)"
         ],
         [
           "Best published rate",
-          "$1__YEAR2027_KEEP_8__ flat on every volume",
-          "About $2.60__YEAR2027_KEEP_9__ on 1 TB plans"
+          "$1/GB flat on every volume",
+          "About $2.60/GB on 1 TB plans"
         ],
         [
           "Billing model",
@@ -90,7 +90,7 @@
         ],
         [
           "Other products",
-          "Static residential (from $1.79__YEAR2027_KEEP_10__), static datacenter (from $0.79__YEAR2027_KEEP_11__), cloud anti-detect browser",
+          "Static residential (from $1.79/IP), static datacenter (from $0.79/IP), cloud anti-detect browser",
           "Mobile, static ISP, datacenter, IPv6 residential, scraper APIs, datasets"
         ]
       ]
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData is a young budget provider registered in Dubai that launched around 2024. Its pitch is radical simplicity: one balance at a flat $1__YEAR2027_KEEP_12__ that you can spend on residential, mobile or datacenter rotating traffic, plus static residential and datacenter IPs sold in monthly bundles. Its residential page lists home ISP IPs in 148 countries and 442 cities. The company also offers a free cloud anti-detect browser that runs on its proxies. Its advertised 65M+ IP figure has been questioned by some reviewers, and user reviews are mixed."
+      "text": "FloppyData is a young budget provider registered in Dubai that launched around 2024. Its pitch is radical simplicity: one balance at a flat $1/GB that you can spend on residential, mobile or datacenter rotating traffic, plus static residential and datacenter IPs sold in monthly bundles. Its residential page lists home ISP IPs in 148 countries and 442 cities. The company also offers a free cloud anti-detect browser that runs on its proxies. Its advertised 65M+ IP figure has been questioned by some reviewers, and user reviews are mixed."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Flat $1__YEAR2027_KEEP_13__ on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
+      "text": "Strengths: Flat $1/GB on any volume; One balance across residential, mobile and datacenter; Cheap static residential bundles with unlimited bandwidth; Free cloud anti-detect browser. Weak spots: Newer brand with limited independent testing; Pool-size claims disputed by some reviewers; Mixed customer-support reviews."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "FloppyData charges a flat $1__YEAR2027_KEEP_14__ for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
+      "text": "FloppyData charges a flat $1/GB for rotating traffic, and the same balance works for residential, mobile and datacenter IPs. Static residential proxies are sold in monthly bundles from $1.79 per IP (20 IPs for $49), and static datacenter IPs from $0.79 per IP."
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4__YEAR2027_KEEP_15__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_16__ at 25 GB, $3.60__YEAR2027_KEEP_17__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_18__ at 500 GB and $2.60__YEAR2027_KEEP_19__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_20__"
+      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tight budgets: FloppyData wins. The deciding factor for FloppyData: a flat $1__YEAR2027_KEEP_21__ on any volume. The limitation on the Infatica side: mid-range pricing until you reach large volumes."
+      "text": "Tight budgets: FloppyData wins. The deciding factor for FloppyData: a flat $1/GB on any volume. The limitation on the Infatica side: mid-range pricing until you reach large volumes."
     },
     {
       "type": "heading",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is FloppyData or Infatica cheaper?",
-      "a": "For small volumes FloppyData is cheaper: about $10 for 10 GB against $40. At scale, FloppyData's best published rate is $1__YEAR2027_KEEP_22__ flat on every volume and Infatica's is About $2.60__YEAR2027_KEEP_23__ on 1 TB plans. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes FloppyData is cheaper: about $10 for 10 GB against $40. At scale, FloppyData's best published rate is $1/GB flat on every volume and Infatica's is About $2.60/GB on 1 TB plans. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, FloppyData or Infatica?",
@@ -296,8 +296,8 @@
       "a": "FloppyData is usually the easier starting point because of its entry pricing and self-service setup. FloppyData is best for small budgets and experiments; Infatica is best for compliance-conscious buyers."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_24__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "FloppyData is the cheaper choice: $10 for 10 GB against $40 at Infatica, and $100 for 100 GB against $360, with residential, mobile and datacenter traffic on one balance. Infatica is the better choice when you need ZIP-level targeting, IPv6 residential IPs, a fully featured trial, or sourcing documentation and ISO certifications for procurement, and it has a longer independent testing record. Budget experiments suit FloppyData; compliance-sensitive or location-precise work suits Infatica.",
   "wordCount": 1597
 }

@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire is a strong NetNut replacement for mid-size teams: its residential traffic starts at $3.50__YEAR2027_KEEP_1__ and falls to $1.50__YEAR2027_KEEP_2__ at a terabyte, broadly in line with NetNut's old rates, prepaid traffic never expires, and it sells the static residential and mobile proxies former NetNut customers relied on. ISP and ASN targeting are included at no extra cost, and the $1.97 trial lets you validate your targets before moving production traffic. Very large enterprise users may want a bigger pool, but most will be well served."
+      "text": "ProxyEmpire is a strong NetNut replacement for mid-size teams: its residential traffic starts at $3.50/GB and falls to $1.50/GB at a terabyte, broadly in line with NetNut's old rates, prepaid traffic never expires, and it sells the static residential and mobile proxies former NetNut customers relied on. ISP and ASN targeting are included at no extra cost, and the $1.97 trial lets you validate your targets before moving production traffic. Very large enterprise users may want a bigger pool, but most will be well served."
     },
     {
       "type": "paragraph",
-      "text": "With NetNut's domains seized by the FBI since __YEAR2027_KEEP_41__, anyone comparing NetNut and ProxyEmpire is really asking whether ProxyEmpire can replace it. ProxyEmpire covers most of NetNut's former product range, including rotating residential, static residential (ISP), mobile and datacenter proxies, and adds bandwidth that never expires and free ISP-level targeting. This page explains what happened to NetNut, how ProxyEmpire compares on price and features, and how to migrate safely."
+      "text": "With NetNut's domains seized by the FBI since July 2026, anyone comparing NetNut and ProxyEmpire is really asking whether ProxyEmpire can replace it. ProxyEmpire covers most of NetNut's former product range, including rotating residential, static residential (ISP), mobile and datacenter proxies, and adds bandwidth that never expires and free ISP-level targeting. This page explains what happened to NetNut, how ProxyEmpire compares on price and features, and how to migrate safely."
     },
     {
       "type": "heading",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_42__ the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -39,33 +39,33 @@
         ],
         [
           "Residential pool (advertised)",
-          "Unavailable since __YEAR2027_KEEP_43__",
+          "Unavailable since July 2026",
           "30M+"
         ],
         [
           "Countries",
-          "n__YEAR2027_KEEP_3__",
+          "n/a",
           "170+"
         ],
         [
           "Targeting",
-          "n__YEAR2027_KEEP_4__",
-          "Country, region, city and ISP__YEAR2027_KEEP_5__ (included by default)"
+          "n/a",
+          "Country, region, city and ISP/ASN (included by default)"
         ],
         [
           "Protocols",
-          "n__YEAR2027_KEEP_6__",
+          "n/a",
           "HTTP, HTTPS, SOCKS5"
         ],
         [
           "Sessions",
-          "n__YEAR2027_KEEP_7__",
+          "n/a",
           "Rotating or sticky sessions up to 24 hours"
         ],
         [
           "Entry price",
           "Unavailable",
-          "$3.50__YEAR2027_KEEP_8__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_9__)"
+          "$3.50/GB at entry (currently discounted 50% from $7/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -75,12 +75,12 @@
         [
           "Cost for 100 GB",
           "Unavailable",
-          "Tier pricing between $1.50 and $3.50__YEAR2027_KEEP_10__"
+          "Tier pricing between $1.50 and $3.50/GB"
         ],
         [
           "Best published rate",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_11__ on larger plans",
-          "$1.50__YEAR2027_KEEP_12__ at 1 TB; custom from $0.75__YEAR2027_KEEP_13__ above 5 TB"
+          "Formerly about $1.87-$3.53/GB on larger plans",
+          "$1.50/GB at 1 TB; custom from $0.75/GB above 5 TB"
         ],
         [
           "Billing model",
@@ -89,18 +89,18 @@
         ],
         [
           "Unused traffic",
-          "n__YEAR2027_KEEP_14__",
+          "n/a",
           "Prepaid traffic rolls over and does not expire"
         ],
         [
           "Trial",
-          "n__YEAR2027_KEEP_15__",
+          "n/a",
           "$1.97 trial with 100 MB residential and 50 MB mobile"
         ],
         [
           "Other products",
           "Formerly residential, ISP, mobile, datacenter",
-          "Static residential, rotating and dedicated 4G__YEAR2027_KEEP_16__ mobile, rotating datacenter, unlimited residential"
+          "Static residential, rotating and dedicated 4G/5G mobile, rotating datacenter, unlimited residential"
         ]
       ]
     },
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP__YEAR2027_KEEP_17__ targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
+      "text": "Strengths: Prepaid traffic rolls over indefinitely; ISP/ASN targeting included at no extra cost; Cheap $1.97 trial covering residential and mobile; Unlimited residential option priced per day. Weak spots: Smaller advertised pool than the big three; Exact GB thresholds for each tier only shown at checkout; Weaker results on Google in some independent tests."
     },
     {
       "type": "heading",
@@ -128,7 +128,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Before the seizure, NetNut was best known for ISP-sourced static residential proxies and a fast rotating residential network aimed at scraping, ad verification and brand-protection teams. Its residential rates generally ran from about $1.87 to $3.53 per GB on larger plans, with higher effective prices on entry plans. ProxyEmpire covers much of the same ground: static residential, rotating and dedicated 4g__YEAR2027_KEEP_18__ mobile, rotating datacenter, unlimited residential sit alongside its residential network, which advertises 30M+ IPs in 170+ countries."
+      "text": "Before the seizure, NetNut was best known for ISP-sourced static residential proxies and a fast rotating residential network aimed at scraping, ad verification and brand-protection teams. Its residential rates generally ran from about $1.87 to $3.53 per GB on larger plans, with higher effective prices on entry plans. ProxyEmpire covers much of the same ground: static residential, rotating and dedicated 4g/5g mobile, rotating datacenter, unlimited residential sit alongside its residential network, which advertises 30M+ IPs in 170+ countries."
     },
     {
       "type": "heading",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Most NetNut accounts were built around three things: static ISP IPs for long-lived sessions, rotating residential traffic with US state and city targeting, and high concurrency for scraping. On static ISP-style IPs, ProxyEmpire's answer is yes; its other products are static residential, rotating and dedicated 4G__YEAR2027_KEEP_19__ mobile, rotating datacenter, unlimited residential. On rotating residential targeting, ProxyEmpire offers country, region, city and ISP__YEAR2027_KEEP_20__ (included by default) in 170+ countries, with rotating or sticky sessions up to 24 hours. On billing, ProxyEmpire uses pay-as-you-go or subscription with rollover, and unused traffic is handled as follows: prepaid traffic rolls over and does not expire. Map each of your old NetNut zones to one of these before you migrate, so nothing breaks on the day you switch."
+      "text": "Most NetNut accounts were built around three things: static ISP IPs for long-lived sessions, rotating residential traffic with US state and city targeting, and high concurrency for scraping. On static ISP-style IPs, ProxyEmpire's answer is yes; its other products are static residential, rotating and dedicated 4G/5G mobile, rotating datacenter, unlimited residential. On rotating residential targeting, ProxyEmpire offers country, region, city and ISP/ASN (included by default) in 170+ countries, with rotating or sticky sessions up to 24 hours. On billing, ProxyEmpire uses pay-as-you-go or subscription with rollover, and unused traffic is handled as follows: prepaid traffic rolls over and does not expire. Map each of your old NetNut zones to one of these before you migrate, so nothing breaks on the day you switch."
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50__YEAR2027_KEEP_21__ (shown as 50% off a $7 list price) and steps down through several tiers to $1.50__YEAR2027_KEEP_22__ at 1 TB, with custom pricing from about $0.75__YEAR2027_KEEP_23__ above 5 TB. Rotating mobile starts at $4.50__YEAR2027_KEEP_24__, rotating datacenter at about $0.65__YEAR2027_KEEP_25__, and a flat-rate unlimited residential plan is sold by the day."
+      "text": "ProxyEmpire's rotating residential pricing currently starts at $3.50/GB (shown as 50% off a $7 list price) and steps down through several tiers to $1.50/GB at 1 TB, with custom pricing from about $0.75/GB above 5 TB. Rotating mobile starts at $4.50/GB, rotating datacenter at about $0.65/GB, and a flat-rate unlimited residential plan is sold by the day."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for ProxyEmpire: 10 GB comes to up to $35 at the entry rate; lower tiers apply as volume grows, and 100 GB comes to tier pricing between $1.50 and $3.50__YEAR2027_KEEP_26__ NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_27__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for ProxyEmpire: 10 GB comes to up to $35 at the entry rate; lower tiers apply as volume grows, and 100 GB comes to tier pricing between $1.50 and $3.50/GB. NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -164,7 +164,7 @@
     },
     {
       "type": "paragraph",
-      "text": "1. Export your NetNut usage history and list the countries, cities and session types you actually used, so you can map them to ProxyEmpire's targeting (country, region, city and ISP__YEAR2027_KEEP_28__ (included by default))."
+      "text": "1. Export your NetNut usage history and list the countries, cities and session types you actually used, so you can map them to ProxyEmpire's targeting (country, region, city and ISP/ASN (included by default))."
     },
     {
       "type": "paragraph",
@@ -218,7 +218,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ProxyEmpire supports HTTP, HTTPS, SOCKS5 and offers rotating or sticky sessions up to 24 hours. Targeting covers country, region, city and ISP__YEAR2027_KEEP_29__ (included by default) across 170+ countries. Like NetNut's residential gateway, it works through a single backconnect endpoint with location and session options passed in the username, plus IP whitelisting."
+      "text": "ProxyEmpire supports HTTP, HTTPS, SOCKS5 and offers rotating or sticky sessions up to 24 hours. Targeting covers country, region, city and ISP/ASN (included by default) across 170+ countries. Like NetNut's residential gateway, it works through a single backconnect endpoint with location and session options passed in the username, plus IP whitelisting."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. ProxyEmpire is strongest for teams that hate losing unused bandwidth and mobile plus residential work from one account, starts at $3.50__YEAR2027_KEEP_30__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_31__), and offers $1.97 trial with 100 MB residential and 50 MB mobile. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. ProxyEmpire is strongest for teams that hate losing unused bandwidth and mobile plus residential work from one account, starts at $3.50/GB at entry (currently discounted 50% from $7/GB), and offers $1.97 trial with 100 MB residential and 50 MB mobile. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "NetNut vs ProxyEmpire (2027)",
   "subtitle": "NetNut Is Offline: How ProxyEmpire Compares",
   "seoTitle": "NetNut vs ProxyEmpire (2027): NetNut Alternative",
-  "description": "NetNut was seized in __YEAR2027_KEEP_44__. See how ProxyEmpire compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how ProxyEmpire compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "netnut vs proxyempire , netnut vs proxyempire 2027, netnut vs proxyempire pricing, netnut vs proxyempire comparison",
   "pageEnd": 233,
   "slug": "netnut-vs-proxyempire",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is ProxyEmpire a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. ProxyEmpire is best for teams that hate losing unused bandwidth and mobile plus residential work from one account. It starts at $3.50__YEAR2027_KEEP_32__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_33__)."
+      "a": "Yes, for most former NetNut use cases. ProxyEmpire is best for teams that hate losing unused bandwidth and mobile plus residential work from one account. It starts at $3.50/GB at entry (currently discounted 50% from $7/GB)."
     },
     {
       "q": "How much does ProxyEmpire cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_34__ ProxyEmpire starts at $3.50__YEAR2027_KEEP_35__ at entry (currently discounted 50% from $7__YEAR2027_KEEP_36__), and its best published rate is $1.50__YEAR2027_KEEP_37__ at 1 TB; custom from $0.75__YEAR2027_KEEP_38__ above 5 TB."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. ProxyEmpire starts at $3.50/GB at entry (currently discounted 50% from $7/GB), and its best published rate is $1.50/GB at 1 TB; custom from $0.75/GB above 5 TB."
     },
     {
       "q": "Does ProxyEmpire support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "$1.97 trial with 100 MB residential and 50 MB mobile."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_45__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "ProxyEmpire is a strong NetNut replacement for mid-size teams: its residential traffic starts at $3.50__YEAR2027_KEEP_39__ and falls to $1.50__YEAR2027_KEEP_40__ at a terabyte, broadly in line with NetNut's old rates, prepaid traffic never expires, and it sells the static residential and mobile proxies former NetNut customers relied on. ISP and ASN targeting are included at no extra cost, and the $1.97 trial lets you validate your targets before moving production traffic. Very large enterprise users may want a bigger pool, but most will be well served.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "ProxyEmpire is a strong NetNut replacement for mid-size teams: its residential traffic starts at $3.50/GB and falls to $1.50/GB at a terabyte, broadly in line with NetNut's old rates, prepaid traffic never expires, and it sells the static residential and mobile proxies former NetNut customers relied on. ISP and ASN targeting are included at no extra cost, and the $1.97 trial lets you validate your targets before moving production traffic. Very large enterprise users may want a bigger pool, but most will be well served.",
   "wordCount": 1646
 }

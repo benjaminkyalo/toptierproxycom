@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Decodo vs NetNut used to be a close mid-market comparison. Since the FBI seized NetNut's domains in __YEAR2027_KEEP_28__, after Google linked its residential network to the Popa botnet, the question has become how to move from NetNut to a provider like Decodo. This page explains what happened, compares Decodo with NetNut's former offer, and lays out a safe migration plan for scraping and account workloads."
+      "text": "Decodo vs NetNut used to be a close mid-market comparison. Since the FBI seized NetNut's domains in July 2026, after Google linked its residential network to the Popa botnet, the question has become how to move from NetNut to a provider like Decodo. This page explains what happened, compares Decodo with NetNut's former offer, and lays out a safe migration plan for scraping and account workloads."
     },
     {
       "type": "heading",
@@ -40,47 +40,47 @@
         [
           "Residential pool (advertised)",
           "115M+",
-          "Unavailable since __YEAR2027_KEEP_29__"
+          "Unavailable since July 2026"
         ],
         [
           "Countries",
           "195+",
-          "n__YEAR2027_KEEP_1__"
+          "n/a"
         ],
         [
           "Targeting",
           "Country, state, city, ZIP and ASN",
-          "n__YEAR2027_KEEP_2__"
+          "n/a"
         ],
         [
           "Protocols",
           "HTTP, HTTPS, SOCKS5",
-          "n__YEAR2027_KEEP_3__"
+          "n/a"
         ],
         [
           "Sessions",
           "Rotating or sticky sessions with configurable duration",
-          "n__YEAR2027_KEEP_4__"
+          "n/a"
         ],
         [
           "Entry price",
-          "$4__YEAR2027_KEEP_5__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_6__ (3 GB for $11.25)",
+          "$4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25)",
           "Unavailable"
         ],
         [
           "Cost for 10 GB",
-          "$35 (10 GB plan, $3.50__YEAR2027_KEEP_7__)",
+          "$35 (10 GB plan, $3.50/GB)",
           "Unavailable (service seized)"
         ],
         [
           "Cost for 100 GB",
-          "$275 (100 GB plan, $2.75__YEAR2027_KEEP_8__)",
+          "$275 (100 GB plan, $2.75/GB)",
           "Unavailable"
         ],
         [
           "Best published rate",
-          "$2.75__YEAR2027_KEEP_9__ published; larger volumes by quote",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_10__ on larger plans"
+          "$2.75/GB published; larger volumes by quote",
+          "Formerly about $1.87-$3.53/GB on larger plans"
         ],
         [
           "Billing model",
@@ -90,12 +90,12 @@
         [
           "Unused traffic",
           "Plan traffic resets monthly; PAYG for bursty work",
-          "n__YEAR2027_KEEP_11__"
+          "n/a"
         ],
         [
           "Trial",
           "Free trial (about 100 MB) on residential",
-          "n__YEAR2027_KEEP_12__"
+          "n/a"
         ],
         [
           "Other products",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Decodo sells residential traffic at $4__YEAR2027_KEEP_13__ pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75__YEAR2027_KEEP_14__), 10 GB for $35, 25 GB at $3.25__YEAR2027_KEEP_15__, 50 GB for $150 and 100 GB for $275 ($2.75__YEAR2027_KEEP_16__). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
+      "text": "Decodo sells residential traffic at $4/GB pay-as-you-go with no commitment, or on monthly plans: 3 GB for $11.25 ($3.75/GB), 10 GB for $35, 25 GB at $3.25/GB, 50 GB for $150 and 100 GB for $275 ($2.75/GB). Top-ups are billed at your plan's rate, so you are not pushed into the next tier."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Decodo: 10 GB comes to $35 (10 GB plan, $3.50__YEAR2027_KEEP_17__), and 100 GB comes to $275 (100 GB plan, $2.75__YEAR2027_KEEP_18__). NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_19__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Decodo: 10 GB comes to $35 (10 GB plan, $3.50/GB), and 100 GB comes to $275 (100 GB plan, $2.75/GB). NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Decodo is strongest for small and mid-size scraping teams and developers who want enterprise-like quality without contracts, starts at $4__YEAR2027_KEEP_20__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_21__ (3 GB for $11.25), and offers free trial (about 100 MB) on residential. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Decodo is strongest for small and mid-size scraping teams and developers who want enterprise-like quality without contracts, starts at $4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25), and offers free trial (about 100 MB) on residential. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "Decodo vs NetNut (2027)",
   "subtitle": "NetNut Is Offline: Why Decodo Is the Obvious Replacement",
   "seoTitle": "Decodo vs NetNut (2027): NetNut Is Offline - Use Decodo?",
-  "description": "NetNut was seized in __YEAR2027_KEEP_30__. See how Decodo compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Decodo compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "decodo vs netnut , decodo vs netnut 2027, decodo vs netnut pricing, decodo vs netnut comparison",
   "pageEnd": 245,
   "slug": "decodo-vs-netnut",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is Decodo a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Decodo is best for small and mid-size scraping teams and developers who want enterprise-like quality without contracts. It starts at $4__YEAR2027_KEEP_22__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_23__ (3 GB for $11.25)."
+      "a": "Yes, for most former NetNut use cases. Decodo is best for small and mid-size scraping teams and developers who want enterprise-like quality without contracts. It starts at $4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25)."
     },
     {
       "q": "How much does Decodo cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_24__ Decodo starts at $4__YEAR2027_KEEP_25__ pay-as-you-go; plans from $3.75__YEAR2027_KEEP_26__ (3 GB for $11.25), and its best published rate is $2.75__YEAR2027_KEEP_27__ published; larger volumes by quote."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Decodo starts at $4/GB pay-as-you-go; plans from $3.75/GB (3 GB for $11.25), and its best published rate is $2.75/GB published; larger volumes by quote."
     },
     {
       "q": "Does Decodo support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "Free trial (about 100 MB) on residential."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_31__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Decodo is one of the most natural NetNut replacements: its 115M+ residential pool and near-perfect benchmark success rates match or exceed what NetNut offered, it sells ISP proxies for former static-residential users, and its published pricing ($35 for 10 GB, $275 for 100 GB) is easy to budget. City, ZIP and ASN targeting, SOCKS5 and scraping APIs cover most former NetNut use cases, and the free trial lets you test before moving production traffic.",
   "wordCount": 1575
 }

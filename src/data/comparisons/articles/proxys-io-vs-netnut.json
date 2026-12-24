@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Many NetNut customers relied on its static ISP proxies for long-lived sessions rather than its rotating pool. Since the FBI seized NetNut's domains in __YEAR2027_KEEP_35__ after Google tied its residential network to the Popa botnet, those users need a new source of fixed IPs. Proxys.io is a provider offering rotating residential traffic and monthly rentals of dedicated IPv4, premium residential IPv4, IPv6 and mobile proxies with a minimum one-month static rental. This page covers whether it can replace NetNut's static products."
+      "text": "Many NetNut customers relied on its static ISP proxies for long-lived sessions rather than its rotating pool. Since the FBI seized NetNut's domains in July 2026 after Google tied its residential network to the Popa botnet, those users need a new source of fixed IPs. Proxys.io is a provider offering rotating residential traffic and monthly rentals of dedicated IPv4, premium residential IPv4, IPv6 and mobile proxies with a minimum one-month static rental. This page covers whether it can replace NetNut's static products."
     },
     {
       "type": "heading",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_36__ the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -40,31 +40,31 @@
         [
           "Residential pool (advertised)",
           "100M+ ISP addresses (provider-reported)",
-          "Unavailable since __YEAR2027_KEEP_37__"
+          "Unavailable since July 2026"
         ],
         [
           "Countries",
           "195 residential; 14 mobile; 24 static IPv4 markets",
-          "n__YEAR2027_KEEP_1__"
+          "n/a"
         ],
         [
           "Targeting",
           "Residential: country, region and city; mobile: city and carrier",
-          "n__YEAR2027_KEEP_2__"
+          "n/a"
         ],
         [
           "Protocols",
           "HTTP, HTTPS, SOCKS5",
-          "n__YEAR2027_KEEP_3__"
+          "n/a"
         ],
         [
           "Sessions",
           "Residential rotation every 2-60 minutes; static addresses rented monthly",
-          "n__YEAR2027_KEEP_4__"
+          "n/a"
         ],
         [
           "Entry price",
-          "Rotating residential from $1.50__YEAR2027_KEEP_5__ IPv6 from $0.13__YEAR2027_KEEP_6__",
+          "Rotating residential from $1.50/GB; IPv6 from $0.13/IP/month",
           "Unavailable"
         ],
         [
@@ -79,27 +79,27 @@
         ],
         [
           "Best published rate",
-          "Residential starting price $1.50__YEAR2027_KEEP_7__ HEAT_RES gives 35% off eligible residential traffic",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_8__ on larger plans"
+          "Residential starting price $1.50/GB; HEAT_RES gives 35% off eligible residential traffic",
+          "Formerly about $1.87-$3.53/GB on larger plans"
         ],
         [
           "Billing model",
-          "Residential traffic: 30__YEAR2027_KEEP_9__ plans; static: per IP__YEAR2027_KEEP_10__",
+          "Residential traffic: 30/60/90-day plans; static: per IP/month",
           "Formerly subscription"
         ],
         [
           "Unused traffic",
           "Residential plan validity is 30, 60 or 90 days; static rental minimum one month",
-          "n__YEAR2027_KEEP_11__"
+          "n/a"
         ],
         [
           "Trial",
           "24-hour refund window; check eligibility before purchase",
-          "n__YEAR2027_KEEP_12__"
+          "n/a"
         ],
         [
           "Other products",
-          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_13__",
+          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G",
           "Formerly residential, ISP, mobile, datacenter"
         ]
       ]
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country__YEAR2027_KEEP_14__ targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city__YEAR2027_KEEP_15__ selection and roughly 2,000-5,000 addresses per country__YEAR2027_KEEP_16__ combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
+      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country/region/city targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city/carrier selection and roughly 2,000-5,000 addresses per country/carrier combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP__YEAR2027_KEEP_17__ included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30__YEAR2027_KEEP_18__ validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
+      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP/HTTPS/SOCKS5 included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30/60/90-day validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
     },
     {
       "type": "heading",
@@ -128,7 +128,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Before the seizure, NetNut was best known for ISP-sourced static residential proxies and a fast rotating residential network aimed at scraping, ad verification and brand-protection teams. Its residential rates generally ran from about $1.87 to $3.53 per GB on larger plans, with higher effective prices on entry plans. Proxys.io covers much of the same ground: shared and dedicated ipv4, ipv6, premium residential ipv4, rotating residential, mobile 4g__YEAR2027_KEEP_19__ sit alongside its residential network, which advertises Not published IPs across 195 residential countries, with 14 mobile countries and 24 static IPv4 markets."
+      "text": "Before the seizure, NetNut was best known for ISP-sourced static residential proxies and a fast rotating residential network aimed at scraping, ad verification and brand-protection teams. Its residential rates generally ran from about $1.87 to $3.53 per GB on larger plans, with higher effective prices on entry plans. Proxys.io covers much of the same ground: shared and dedicated ipv4, ipv6, premium residential ipv4, rotating residential, mobile 4g/5g sit alongside its residential network, which advertises Not published IPs across 195 residential countries, with 14 mobile countries and 24 static IPv4 markets."
     },
     {
       "type": "heading",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Most NetNut accounts were built around three things: static ISP IPs for long-lived sessions, rotating residential traffic with US state and city targeting, and high concurrency for scraping. On static ISP-style IPs, Proxys.io's answer is not as a separate product; its other products are shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_20__ On rotating residential targeting, Proxys.io offers country, region and city for residential traffic, with city__YEAR2027_KEEP_21__ selection for mobile across 195 residential countries, with 14 mobile countries and 24 static IPv4 markets, with static per-IP proxies; rotating residential and mobile. On billing, Proxys.io uses per IP per period, with per-GB residential packages, and unused traffic is handled as follows: 30__YEAR2027_KEEP_22__ traffic validity; minimum one-month static rental. Map each of your old NetNut zones to one of these before you migrate, so nothing breaks on the day you switch."
+      "text": "Most NetNut accounts were built around three things: static ISP IPs for long-lived sessions, rotating residential traffic with US state and city targeting, and high concurrency for scraping. On static ISP-style IPs, Proxys.io's answer is not as a separate product; its other products are shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G. On rotating residential targeting, Proxys.io offers country, region and city for residential traffic, with city/carrier selection for mobile across 195 residential countries, with 14 mobile countries and 24 static IPv4 markets, with static per-IP proxies; rotating residential and mobile. On billing, Proxys.io uses per IP per period, with per-GB residential packages, and unused traffic is handled as follows: 30/60/90-day traffic validity; minimum one-month static rental. Map each of your old NetNut zones to one of these before you migrate, so nothing breaks on the day you switch."
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50__YEAR2027_KEEP_23__ on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79__YEAR2027_KEEP_24__ Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
+      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50/GB on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79/month. Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Proxys.io: 10 GB comes to not published as a per-GB ladder, and 100 GB comes to not published. NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_25__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Proxys.io: 10 GB comes to not published as a per-GB ladder, and 100 GB comes to not published. NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -164,7 +164,7 @@
     },
     {
       "type": "paragraph",
-      "text": "1. Export your NetNut usage history and list the countries, cities and session types you actually used, so you can map them to Proxys.io's targeting (country, region and city for residential traffic, with city__YEAR2027_KEEP_26__ selection for mobile)."
+      "text": "1. Export your NetNut usage history and list the countries, cities and session types you actually used, so you can map them to Proxys.io's targeting (country, region and city for residential traffic, with city/carrier selection for mobile)."
     },
     {
       "type": "paragraph",
@@ -218,7 +218,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Proxys.io supports HTTP, HTTPS, SOCKS5 and offers static per-IP proxies; rotating residential and mobile. Targeting covers country, region and city for residential traffic, with city__YEAR2027_KEEP_27__ selection for mobile across Varies by product countries. Like NetNut's residential gateway, it works through a single backconnect endpoint with location and session options passed in the username, plus IP whitelisting."
+      "text": "Proxys.io supports HTTP, HTTPS, SOCKS5 and offers static per-IP proxies; rotating residential and mobile. Targeting covers country, region and city for residential traffic, with city/carrier selection for mobile across Varies by product countries. Like NetNut's residential gateway, it works through a single backconnect endpoint with location and session options passed in the username, plus IP whitelisting."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Proxys.io is strongest for multi-account and affiliate work that needs fixed IPs and bulk IPv6 tasks, starts at rotating residential from $1.50__YEAR2027_KEEP_28__ IPv6 from $0.13__YEAR2027_KEEP_29__, and offers 24-hour refund window instead of a trial. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Proxys.io is strongest for multi-account and affiliate work that needs fixed IPs and bulk IPv6 tasks, starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month, and offers 24-hour refund window instead of a trial. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "Proxys.io vs NetNut (2027)",
   "subtitle": "NetNut Is Offline: Proxys.io for Static IPs",
   "seoTitle": "Proxys.io vs NetNut (2027): NetNut Is Offline - Use Proxys.io?",
-  "description": "NetNut was seized in __YEAR2027_KEEP_38__. See how Proxys.io compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Proxys.io compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "proxys.io vs netnut , proxys.io vs netnut 2027, proxys.io vs netnut pricing, proxys.io vs netnut comparison",
   "pageEnd": 405,
   "slug": "proxys-io-vs-netnut",
@@ -315,11 +315,11 @@
     },
     {
       "q": "Is Proxys.io a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Proxys.io is best for multi-account and affiliate work that needs fixed IPs and bulk IPv6 tasks. It starts at rotating residential from $1.50__YEAR2027_KEEP_30__ IPv6 from $0.13__YEAR2027_KEEP_31__"
+      "a": "Yes, for most former NetNut use cases. Proxys.io is best for multi-account and affiliate work that needs fixed IPs and bulk IPv6 tasks. It starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month."
     },
     {
       "q": "How much does Proxys.io cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_32__ Proxys.io starts at rotating residential from $1.50__YEAR2027_KEEP_33__ IPv6 from $0.13__YEAR2027_KEEP_34__, and its best published rate is Per-IP pricing; longer rentals are cheaper."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Proxys.io starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month, and its best published rate is Per-IP pricing; longer rentals are cheaper."
     },
     {
       "q": "Does Proxys.io support SOCKS5?",
@@ -330,8 +330,8 @@
       "a": "24-hour refund window instead of a trial."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_39__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Proxys.io is a reasonable replacement for NetNut's static proxies: dedicated IPv4 and premium residential IPv4 addresses come with unlimited bandwidth, mobile proxies are available at flat monthly rates, and a 24-hour refund window lets you test cheaply. It is not a replacement for NetNut's large rotating residential pool, because Proxys.io does not publish a pool size and is not built for high-rotation scraping. Former NetNut scraping users should pair it with, or choose, a pool-based provider.",
   "wordCount": 1720
 }

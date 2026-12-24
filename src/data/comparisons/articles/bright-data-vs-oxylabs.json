@@ -9,7 +9,7 @@
     },
     {
       "type": "paragraph",
-      "text": "These two are close, and the right pick depends on your workload. Oxylabs has the larger advertised residential pool (175M+ against 150M+), a published 99.95% success rate, cheaper entry through its $30 Starter plan, and a $2.50__YEAR2027_KEEP_1__ Corporate rate. Bright Data offers deeper targeting (carrier as well as ZIP and ASN), a broader managed product line including the Scraping Browser and datasets, and frequent half-price PAYG promotions. Pick Oxylabs for raw scale and simpler entry; pick Bright Data for the widest toolset."
+      "text": "These two are close, and the right pick depends on your workload. Oxylabs has the larger advertised residential pool (175M+ against 150M+), a published 99.95% success rate, cheaper entry through its $30 Starter plan, and a $2.50/GB Corporate rate. Bright Data offers deeper targeting (carrier as well as ZIP and ASN), a broader managed product line including the Scraping Browser and datasets, and frequent half-price PAYG promotions. Pick Oxylabs for raw scale and simpler entry; pick Bright Data for the widest toolset."
     },
     {
       "type": "paragraph",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go list price (50%-off promos are frequent)",
-          "$8__YEAR2027_KEEP_3__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_4__)"
+          "$8/GB pay-as-you-go list price (50%-off promos are frequent)",
+          "$8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -65,13 +65,13 @@
         ],
         [
           "Cost for 100 GB",
-          "$499 Growth plan (141 GB included, about $3.50__YEAR2027_KEEP_5__)",
+          "$499 Growth plan (141 GB included, about $3.50/GB)",
           "Mid-tier plans priced inside the dashboard"
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_6__ on its largest public monthly plan",
-          "$2.50__YEAR2027_KEEP_7__ on the $2,500__YEAR2027_KEEP_8__ Corporate plan"
+          "$2.50/GB on its largest public monthly plan",
+          "$2.50/GB on the $2,500/month Corporate plan"
         ],
         [
           "Billing model",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8__YEAR2027_KEEP_9__ PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
+      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8/GB PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bright Data lists residential traffic at $8__YEAR2027_KEEP_10__ pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4__YEAR2027_KEEP_11__ Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50__YEAR2027_KEEP_12__) and fall to around $2.50__YEAR2027_KEEP_13__ on the largest public plan."
+      "text": "Bright Data lists residential traffic at $8/GB pay-as-you-go with no commitment, and it frequently runs 50%-off promotions that bring that to about $4/GB. Monthly plans start with the Growth tier at $499 for roughly 141 GB (about $3.50/GB) and fall to around $2.50/GB on the largest public plan."
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs charges $8__YEAR2027_KEEP_14__ pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6__YEAR2027_KEEP_15__) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50__YEAR2027_KEEP_16__ on the $2,500__YEAR2027_KEEP_17__ Corporate plan. Mobile traffic starts at $7.50__YEAR2027_KEEP_18__"
+      "text": "Oxylabs charges $8/GB pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6/GB) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50/GB on the $2,500/month Corporate plan. Mobile traffic starts at $7.50/GB."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Bright Data or Oxylabs cheaper?",
-      "a": "For small volumes Oxylabs is cheaper: about $80 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50__YEAR2027_KEEP_19__ on its largest public monthly plan and Oxylabs's is $2.50__YEAR2027_KEEP_20__ on the $2,500__YEAR2027_KEEP_21__ Corporate plan. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Oxylabs is cheaper: about $80 for 10 GB against $80. At scale, Bright Data's best published rate is $2.50/GB on its largest public monthly plan and Oxylabs's is $2.50/GB on the $2,500/month Corporate plan. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Bright Data or Oxylabs?",
@@ -292,8 +292,8 @@
       "a": "Bright Data is usually the easier starting point because of its entry pricing and self-service setup. Bright Data is best for enterprise data teams with budget for managed tooling; Oxylabs is best for large scraping pipelines with steady volume."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_23__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "These two are close, and the right pick depends on your workload. Oxylabs has the larger advertised residential pool (175M+ against 150M+), a published 99.95% success rate, cheaper entry through its $30 Starter plan, and a $2.50__YEAR2027_KEEP_22__ Corporate rate. Bright Data offers deeper targeting (carrier as well as ZIP and ASN), a broader managed product line including the Scraping Browser and datasets, and frequent half-price PAYG promotions. Pick Oxylabs for raw scale and simpler entry; pick Bright Data for the widest toolset.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "These two are close, and the right pick depends on your workload. Oxylabs has the larger advertised residential pool (175M+ against 150M+), a published 99.95% success rate, cheaper entry through its $30 Starter plan, and a $2.50/GB Corporate rate. Bright Data offers deeper targeting (carrier as well as ZIP and ASN), a broader managed product line including the Scraping Browser and datasets, and frequent half-price PAYG promotions. Pick Oxylabs for raw scale and simpler entry; pick Bright Data for the widest toolset.",
   "wordCount": 1833
 }

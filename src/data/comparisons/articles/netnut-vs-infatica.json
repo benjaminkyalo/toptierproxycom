@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Since __YEAR2027_KEEP_26__, when the FBI seized NetNut's domains after Google tied its residential network to the Popa botnet, NetNut vs Infatica has become a migration question. Infatica is one of the providers most often considered by former NetNut customers who care about sourcing, because it publishes a no-reselling policy and ISO certifications. This page explains NetNut's status, compares Infatica with NetNut's former offer, and lists the steps to switch."
+      "text": "Since July 2026, when the FBI seized NetNut's domains after Google tied its residential network to the Popa botnet, NetNut vs Infatica has become a migration question. Infatica is one of the providers most often considered by former NetNut customers who care about sourcing, because it publishes a no-reselling policy and ISO certifications. This page explains NetNut's status, compares Infatica with NetNut's former offer, and lists the steps to switch."
     },
     {
       "type": "heading",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_27__ the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -39,48 +39,48 @@
         ],
         [
           "Residential pool (advertised)",
-          "Unavailable since __YEAR2027_KEEP_28__",
+          "Unavailable since July 2026",
           "35M-40M"
         ],
         [
           "Countries",
-          "n__YEAR2027_KEEP_1__",
+          "n/a",
           "195"
         ],
         [
           "Targeting",
-          "n__YEAR2027_KEEP_2__",
+          "n/a",
           "Country, state, city and ZIP"
         ],
         [
           "Protocols",
-          "n__YEAR2027_KEEP_3__",
+          "n/a",
           "HTTP, HTTPS, SOCKS5"
         ],
         [
           "Sessions",
-          "n__YEAR2027_KEEP_4__",
+          "n/a",
           "Per-request rotation or selectable rotation times"
         ],
         [
           "Entry price",
           "Unavailable",
-          "$4__YEAR2027_KEEP_5__ pay-as-you-go"
+          "$4/GB pay-as-you-go"
         ],
         [
           "Cost for 10 GB",
           "Unavailable (service seized)",
-          "$40 (PAYG at $4__YEAR2027_KEEP_6__)"
+          "$40 (PAYG at $4/GB)"
         ],
         [
           "Cost for 100 GB",
           "Unavailable",
-          "$360 (100 GB plan, $3.60__YEAR2027_KEEP_7__)"
+          "$360 (100 GB plan, $3.60/GB)"
         ],
         [
           "Best published rate",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_8__ on larger plans",
-          "About $2.60__YEAR2027_KEEP_9__ on 1 TB plans"
+          "Formerly about $1.87-$3.53/GB on larger plans",
+          "About $2.60/GB on 1 TB plans"
         ],
         [
           "Billing model",
@@ -89,12 +89,12 @@
         ],
         [
           "Unused traffic",
-          "n__YEAR2027_KEEP_10__",
+          "n/a",
           "Subscription traffic resets monthly"
         ],
         [
           "Trial",
-          "n__YEAR2027_KEEP_11__",
+          "n/a",
           "7-day trial for $4 (residential) or $8 (mobile)"
         ],
         [
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Infatica charges $4__YEAR2027_KEEP_12__ pay-as-you-go for residential traffic. Subscriptions cost $3.84__YEAR2027_KEEP_13__ at 25 GB, $3.60__YEAR2027_KEEP_14__ at 100 GB, and fall to about $2.70__YEAR2027_KEEP_15__ at 500 GB and $2.60__YEAR2027_KEEP_16__ at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6__YEAR2027_KEEP_17__"
+      "text": "Infatica charges $4/GB pay-as-you-go for residential traffic. Subscriptions cost $3.84/GB at 25 GB, $3.60/GB at 100 GB, and fall to about $2.70/GB at 500 GB and $2.60/GB at 1 TB. Premium IPv6 residential runs at roughly 1.5x those rates, starting at $6/GB."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Infatica: 10 GB comes to $40 (PAYG at $4__YEAR2027_KEEP_18__), and 100 GB comes to $360 (100 GB plan, $3.60__YEAR2027_KEEP_19__). NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_20__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Infatica: 10 GB comes to $40 (PAYG at $4/GB), and 100 GB comes to $360 (100 GB plan, $3.60/GB). NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Infatica is strongest for compliance-conscious buyers and location-precise collection that needs ZIP targeting, starts at $4__YEAR2027_KEEP_21__ pay-as-you-go, and offers 7-day trial for $4 (residential) or $8 (mobile). Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Infatica is strongest for compliance-conscious buyers and location-precise collection that needs ZIP targeting, starts at $4/GB pay-as-you-go, and offers 7-day trial for $4 (residential) or $8 (mobile). Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "NetNut vs Infatica (2027)",
   "subtitle": "NetNut Is Offline: Is Infatica a Good Replacement?",
   "seoTitle": "NetNut vs Infatica (2027): NetNut Is Offline - Use Infatica?",
-  "description": "NetNut was seized in __YEAR2027_KEEP_29__. See how Infatica compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Infatica compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "netnut vs infatica , netnut vs infatica 2027, netnut vs infatica pricing, netnut vs infatica comparison",
   "pageEnd": 253,
   "slug": "netnut-vs-infatica",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is Infatica a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Infatica is best for compliance-conscious buyers and location-precise collection that needs ZIP targeting. It starts at $4__YEAR2027_KEEP_22__ pay-as-you-go."
+      "a": "Yes, for most former NetNut use cases. Infatica is best for compliance-conscious buyers and location-precise collection that needs ZIP targeting. It starts at $4/GB pay-as-you-go."
     },
     {
       "q": "How much does Infatica cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_23__ Infatica starts at $4__YEAR2027_KEEP_24__ pay-as-you-go, and its best published rate is About $2.60__YEAR2027_KEEP_25__ on 1 TB plans."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Infatica starts at $4/GB pay-as-you-go, and its best published rate is About $2.60/GB on 1 TB plans."
     },
     {
       "q": "Does Infatica support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "7-day trial for $4 (residential) or $8 (mobile)."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_30__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Infatica is a good NetNut replacement for compliance-conscious teams: it states that it does not resell IPs, holds ISO certifications, and its sourcing story directly addresses the concern that brought NetNut down. Practically, it offers ZIP targeting on every plan, SOCKS5, static ISP proxies for former NetNut static-residential users, and a $4 seven-day trial. Its 35M-40M pool is smaller than NetNut used to advertise, so test your key countries before moving everything.",
   "wordCount": 1499
 }

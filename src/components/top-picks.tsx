@@ -1,11 +1,11 @@
 import { useState } from "react";
-import { Link } from "@tanstack__YEAR2027_KEEP_0__";
+import { Link } from "@tanstack/react-router";
 import { Star } from "lucide-react";
-import { providers } from "@__YEAR2027_KEEP_1__";
-import { ProviderLogo } from "@__YEAR2027_KEEP_2__";
+import { providers } from "@/data/providers";
+import { ProviderLogo } from "@/components/provider-logo";
 
 const THORDATA_PICK = {
-  __YEAR2027_KEEP_49__,
+  slug: "thordata",
   name: "Thordata",
   rating: 4,
   startingPriceGB: 0.65,
@@ -16,7 +16,7 @@ const THORDATA_PICK = {
 };
 
 const PROXY_SELLER_PICK = {
-  __YEAR2027_KEEP_50__,
+  slug: "proxy-seller",
   name: "Proxy-Seller",
   rating: 4.8,
   startingPriceGB: 1.3,
@@ -27,11 +27,11 @@ const PROXY_SELLER_PICK = {
 };
 
 const LIVE_PROXIES_PICK = {
-  __YEAR2027_KEEP_51__,
+  slug: "live-proxies",
   name: "Live Proxies",
   rating: 4.4,
   startingPriceGB: 0,
-  priceLabel: "From $45__YEAR2027_KEEP_3__",
+  priceLabel: "From $45/plan",
   poolSize: "Private residential IPs",
   countries: 0,
   bestFor: "Sponsored - private residential IPs, US state targeting",
@@ -47,9 +47,9 @@ export function TopPicks() {
   return (
     <section className="bg-background border-t border-border">
       <div className="mx-auto max-w-7xl px-6 py-16">
-        <p className="text-xs font-bold tracking-widest text-primary">TOP PICKS<__YEAR2027_KEEP_4__>
-        <h2 className="mt-3 text-3xl font-bold md:text-4xl">Best Proxy Server Providers<__YEAR2027_KEEP_5__>
-        <p className="mt-3 max-w-2xl text-foreground__YEAR2027_KEEP_6__">Ranked by our Trust Score - real pricing, real testing, updated for 2027.<__YEAR2027_KEEP_7__>
+        <p className="text-xs font-bold tracking-widest text-primary">TOP PICKS</p>
+        <h2 className="mt-3 text-3xl font-bold md:text-4xl">Best Proxy Server Providers</h2>
+        <p className="mt-3 max-w-2xl text-foreground/70">Ranked by our Trust Score - real pricing, real testing, updated for 2026.</p>
 
         <div className="mt-8 space-y-4">
           {visible.map((p, i) => (
@@ -61,30 +61,30 @@ export function TopPicks() {
                 <div className="absolute -top-3 left-6 flex items-center gap-2">
                   <span className="inline-flex items-center gap-1 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">
                     <Star className="h-3 w-3 fill-current" /> EDITOR'S CHOICE
-                  <__YEAR2027_KEEP_8__>
+                  </span>
                   <span className="rounded-full bg-muted px-3 py-1 text-[10px] font-semibold text-muted-foreground">
                     Sponsored placement
-                  <__YEAR2027_KEEP_9__>
-                <__YEAR2027_KEEP_10__>
+                  </span>
+                </div>
               )}
 
               <span className="absolute -left-3 -top-3 flex h-7 w-7 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground shadow">
                 {i + 1}
-              <__YEAR2027_KEEP_11__>
+              </span>
 
               <div className="grid gap-4 sm:grid-cols-[auto_1fr_auto_auto] sm:items-center">
                 <div className="flex items-center gap-3">
                   <ProviderLogo provider={p} size="sm" className="!h-12 !w-12" />
-                  <span className="text-base font-bold text-foreground">{p.name}<__YEAR2027_KEEP_12__>
-                <__YEAR2027_KEEP_13__>
+                  <span className="text-base font-bold text-foreground">{p.name}</span>
+                </div>
 
                 <div className="hidden sm:block sm:text-center">
-                  <div className="text-sm text-muted-foreground">{p.bestFor}<__YEAR2027_KEEP_14__>
+                  <div className="text-sm text-muted-foreground">{p.bestFor}</div>
                   <div className="mt-1 text-3xl font-extrabold text-foreground md:text-4xl">
-                    {"priceLabel" in p ? String(p.priceLabel) : `From $${p.startingPriceGB}__YEAR2027_KEEP_15__`}
-                  <__YEAR2027_KEEP_16__>
-                  <div className="text-xs text-muted-foreground">{p.countries ? `${p.poolSize} - ${p.countries}+ countries` : `${p.poolSize} - US state targeting`}<__YEAR2027_KEEP_17__>
-                <__YEAR2027_KEEP_18__>
+                    {"priceLabel" in p ? String(p.priceLabel) : `From $${p.startingPriceGB}/GB`}
+                  </div>
+                  <div className="text-xs text-muted-foreground">{p.countries ? `${p.poolSize} - ${p.countries}+ countries` : `${p.poolSize} - US state targeting`}</div>
+                </div>
 
                 <div className="flex items-center justify-start sm:justify-center">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-background px-3 py-1.5 text-sm font-bold">
@@ -98,78 +98,78 @@ export function TopPicks() {
                           return (
                             <span key={si} className="relative inline-block h-4 w-4">
                               <Star className="absolute inset-0 h-4 w-4 text-muted-foreground" />
-                              <span className="absolute inset-0 w-1__YEAR2027_KEEP_19__ overflow-hidden">
+                              <span className="absolute inset-0 w-1/2 overflow-hidden">
                                 <Star className="h-4 w-4 fill-warning text-warning" />
-                              <__YEAR2027_KEEP_20__>
-                            <__YEAR2027_KEEP_21__>
+                              </span>
+                            </span>
                           );
                         }
                         return <Star key={si} className="h-4 w-4 text-muted-foreground" />;
                       })}
-                    <__YEAR2027_KEEP_22__>
+                    </span>
                     {p.rating}
-                  <__YEAR2027_KEEP_23__>
-                <__YEAR2027_KEEP_24__>
+                  </span>
+                </div>
                 <div className="flex flex-col gap-2 sm:w-44">
                   <a
                     href={
                       p.slug === "thordata"
-                        ? "__YEAR2027_KEEP_25__"
+                        ? "https://dashboard.thordata.com/register?invitation_code=FGOCHJZN"
                         : p.slug === "live-proxies"
-                          ? "__YEAR2027_KEEP_26__"
+                          ? "https://liveproxies.io/"
                           : p.slug === "proxy-seller"
-                          ? "__YEAR2027_KEEP_27__"
-                          : `__YEAR2027_KEEP_28__`
+                          ? "https://proxy-seller.com/?partner=4PB3INBLBLHU1G"
+                          : `/go/${p.slug}`
                     }
                     target="_blank"
                     rel="noopener noreferrer sponsored nofollow"
                     className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-green-500 text-sm font-bold text-white hover:bg-green-600 transition-colors"
                   >
                     Try Now
-                  <__YEAR2027_KEEP_29__>
+                  </a>
                   {p.slug === "thordata" ? (
                     <Link
-                      to="__YEAR2027_KEEP_30__"
+                      to="/thordata-review"
                       className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
                     >
                       Read Review
-                    <__YEAR2027_KEEP_31__>
+                    </Link>
                   ) : p.slug === "live-proxies" ? (
                     <Link
-                      to="__YEAR2027_KEEP_32__"
+                      to="/live-proxies-review"
                       className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
                     >
                       Read Review
-                    <__YEAR2027_KEEP_33__>
+                    </Link>
                   ) : p.slug === "proxy-seller" ? (
                     <Link
-                      to="__YEAR2027_KEEP_34__"
+                      to="/proxy-seller-review"
                       className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
                     >
                       Read Review
-                    <__YEAR2027_KEEP_35__>
+                    </Link>
                   ) : (
                     <Link
-                      to="__YEAR2027_KEEP_36__"
+                      to="/reviews/$slug"
                       params={{ slug: p.slug }}
                       className="inline-flex h-10 items-center justify-center gap-1 rounded-md bg-primary text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
                     >
                       Read Review
-                    <__YEAR2027_KEEP_37__>
+                    </Link>
                   )}
-                <__YEAR2027_KEEP_38__>
-              <__YEAR2027_KEEP_39__>
+                </div>
+              </div>
 
               <div className="mt-3 text-xs text-muted-foreground sm:hidden">
-                {p.bestFor} - From ${p.startingPriceGB}__YEAR2027_KEEP_40__ - {p.poolSize}
-              <__YEAR2027_KEEP_41__>
+                {p.bestFor} - From ${p.startingPriceGB}/GB - {p.poolSize}
+              </div>
 
               <div className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">
                 {p.proxyTypes.join(", ")}
-              <__YEAR2027_KEEP_42__>
-            <__YEAR2027_KEEP_43__>
+              </div>
+            </div>
           ))}
-        <__YEAR2027_KEEP_44__>
+        </div>
 
         {!showAll && ranked.length > 6 && (
           <div className="mt-8 flex justify-center">
@@ -178,10 +178,10 @@ export function TopPicks() {
               className="rounded-md bg-primary px-8 py-3 text-sm font-bold text-primary-foreground hover:bg-brand-blue-hover transition-colors"
             >
               Load More
-            <__YEAR2027_KEEP_45__>
-          <__YEAR2027_KEEP_46__>
+            </button>
+          </div>
         )}
-      <__YEAR2027_KEEP_47__>
-    <__YEAR2027_KEEP_48__>
+      </div>
+    </section>
   );
 }

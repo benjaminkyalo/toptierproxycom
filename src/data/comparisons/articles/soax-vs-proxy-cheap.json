@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "SOAX and Proxy-Cheap both sell residential and mobile proxies with SOCKS5 and UDP support, but they sit at different price points. Proxy-Cheap is currently advertising rotating residential traffic at $0.78__YEAR2027_KEEP_1__ with no plan and no expiry pressure. SOAX charges more, especially for US traffic on small plans, but offers city and ISP targeting on every plan, a much larger published pool, and mobile and residential on one balance. This comparison shows when SOAX's precision is worth paying for."
+      "text": "SOAX and Proxy-Cheap both sell residential and mobile proxies with SOCKS5 and UDP support, but they sit at different price points. Proxy-Cheap is currently advertising rotating residential traffic at $0.78/GB with no plan and no expiry pressure. SOAX charges more, especially for US traffic on small plans, but offers city and ISP targeting on every plan, a much larger published pool, and mobile and residential on one balance. This comparison shows when SOAX's precision is worth paying for."
     },
     {
       "type": "heading",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "$5__YEAR2027_KEEP_2__ on the no-fee Sandbox plan (US, Tier 1)",
-          "$0.78__YEAR2027_KEEP_3__ promotional price (list $2.60__YEAR2027_KEEP_4__)"
+          "$5/GB on the no-fee Sandbox plan (US, Tier 1)",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -65,13 +65,13 @@
         ],
         [
           "Cost for 100 GB",
-          "$300 on Builder ($200__YEAR2027_KEEP_5__ plan, $3__YEAR2027_KEEP_6__ US)",
+          "$300 on Builder ($200/month plan, $3/GB US)",
           "$78 at the promo rate ($260 at list)"
         ],
         [
           "Best published rate",
-          "$1.50__YEAR2027_KEEP_7__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_8__",
-          "$0.78__YEAR2027_KEEP_9__ while the promotion runs"
+          "$1.50/GB US on Scale; Enterprise from $0.85/GB",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -91,7 +91,7 @@
         [
           "Other products",
           "Residential and mobile on one balance; scraping APIs and unblocker (datacenter and ISP discontinued)",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_10__, static and rotating mobile"
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -115,7 +115,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap lives up to its name: rotating residential traffic is currently advertised at $0.78__YEAR2027_KEEP_11__ (70% off a $2.60 list price) with no subscription, and static ISP and datacenter IPs cost a dollar or two per month. The catalog is broad, covering IPv6 options few competitors offer, and payment by card, PayPal, Alipay or crypto is easy. The trade-offs are thinner targeting (country and ISP rather than city on rotating residential) and less published performance data than the bigger brands."
+      "text": "Proxy-Cheap lives up to its name: rotating residential traffic is currently advertised at $0.78/GB (70% off a $2.60 list price) with no subscription, and static ISP and datacenter IPs cost a dollar or two per month. The catalog is broad, covering IPv6 options few competitors offer, and payment by card, PayPal, Alipay or crypto is easy. The trade-offs are thinner targeting (country and ISP rather than city on rotating residential) and less published performance data than the bigger brands."
     },
     {
       "type": "paragraph",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5__YEAR2027_KEEP_12__, Builder ($200__YEAR2027_KEEP_13__) $3__YEAR2027_KEEP_14__, Team ($500__YEAR2027_KEEP_15__) $2.20__YEAR2027_KEEP_16__, and Scale ($1,500__YEAR2027_KEEP_17__) $1.50__YEAR2027_KEEP_18__ cheaper countries cost less (Tier 3 from $2__YEAR2027_KEEP_19__ on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
+      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5/GB, Builder ($200/month) $3/GB, Team ($500/month) $2.20/GB, and Scale ($1,500/month) $1.50/GB; cheaper countries cost less (Tier 3 from $2/GB on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_20__ (a promotional price against a $2.60__YEAR2027_KEEP_21__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_22__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -239,7 +239,7 @@
     },
     {
       "type": "listItem",
-      "text": "Teams targeting cheaper Tier 2__YEAR2027_KEEP_23__ countries"
+      "text": "Teams targeting cheaper Tier 2/3 countries"
     },
     {
       "type": "listItem",
@@ -277,7 +277,7 @@
   "faq": [
     {
       "q": "Is SOAX or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $50. At scale, SOAX's best published rate is $1.50__YEAR2027_KEEP_24__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_25__ and Proxy-Cheap's is $0.78__YEAR2027_KEEP_26__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $50. At scale, SOAX's best published rate is $1.50/GB US on Scale; Enterprise from $0.85/GB and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, SOAX or Proxy-Cheap?",
@@ -296,8 +296,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. SOAX is best for mobile-first work such as app testing and social platforms; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_27__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Proxy-Cheap is the clear price winner: about $7.80 for 10 GB at its promotional rate against $50 on SOAX's Sandbox for US traffic, with no monthly plan and no 60-day credit expiry. SOAX is the better choice when you need city-level or ISP targeting on rotating traffic, carrier-level mobile work for ad verification or app testing, or QUIC support, and it becomes competitive in its cheaper Tier 3 countries. For simple country-level scraping, Proxy-Cheap is the smarter buy.",
   "wordCount": 1767
 }

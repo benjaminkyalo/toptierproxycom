@@ -1,4 +1,4 @@
-import type { BlogExpansion } from ".__YEAR2027_KEEP_0__";
+import type { BlogExpansion } from "./types";
 
 export const batch: Record<string, BlogExpansion> = {
   "setting-up-proxy-with-curl": {
@@ -6,21 +6,21 @@ export const batch: Record<string, BlogExpansion> = {
     body: [
       { heading: "The short answer: one flag and one credential string", paragraphs: [
         "To send a curl request through a proxy you need exactly two things: the -x (or --proxy) flag with your gateway host and port, and a username:password pair passed either inline or with -U. Everything else in this guide is about making that connection reliable, debuggable and safe to put in production.",
-        "The canonical form looks like this: curl -x __YEAR2027_KEEP_1__ __YEAR2027_KEEP_2__ If the response shows an IP that is not your own, the proxy is working. If it hangs, returns 407, or shows your real IP, the causes are almost always one of five things covered in the troubleshooting section below.",
+        "The canonical form looks like this: curl -x http://USER:PASS@gate.provider.com:7000 https://httpbin.org/ip. If the response shows an IP that is not your own, the proxy is working. If it hangs, returns 407, or shows your real IP, the causes are almost always one of five things covered in the troubleshooting section below.",
         "We test curl-based proxy setups against every provider we review, and IPRoyal remains the easiest to get running from a cold start: pay-as-you-go credit, a gateway that accepts standard username:password auth, and no dashboard gymnastics before your first successful request."
       ]},
       { heading: "Basic HTTP and HTTPS proxy commands", paragraphs: [
-        "curl treats the proxy protocol and the target protocol separately. The -x value describes how to reach the proxy; the URL describes what you are fetching through it. A plain HTTP proxy can still tunnel HTTPS traffic via CONNECT, which is why http:__YEAR2027_KEEP_3__ in the proxy string with an https:__YEAR2027_KEEP_4__ target is normal and correct.",
+        "curl treats the proxy protocol and the target protocol separately. The -x value describes how to reach the proxy; the URL describes what you are fetching through it. A plain HTTP proxy can still tunnel HTTPS traffic via CONNECT, which is why http:// in the proxy string with an https:// target is normal and correct.",
         "Use --proxy-insecure only when your provider terminates TLS with a self-signed certificate on the proxy hop itself. It does not weaken the TLS session to the target site, but it should still be a deliberate choice rather than a reflex when something fails."
       ], list: [
-        "Rotating residential gateway: curl -x __YEAR2027_KEEP_5__ __YEAR2027_KEEP_6__",
-        "Explicit credential flag: curl -x __YEAR2027_KEEP_7__ -U user:pass __YEAR2027_KEEP_8__",
-        "SOCKS5 with remote DNS: curl -x socks5h:__YEAR2027_KEEP_9__ __YEAR2027_KEEP_10__",
-        "Verbose handshake trace: curl -v -x __YEAR2027_KEEP_11__ __YEAR2027_KEEP_12__",
-        "Timing breakdown: curl -w \"connect:%{time_connect} total:%{time_total}\\n\" -o __YEAR2027_KEEP_13__ -s -x __YEAR2027_KEEP_14__ __YEAR2027_KEEP_15__"
+        "Rotating residential gateway: curl -x http://user:pass@gate.example.com:7000 https://httpbin.org/ip",
+        "Explicit credential flag: curl -x http://gate.example.com:7000 -U user:pass https://example.com",
+        "SOCKS5 with remote DNS: curl -x socks5h://user:pass@gate.example.com:1080 https://example.com",
+        "Verbose handshake trace: curl -v -x http://user:pass@gate.example.com:7000 https://httpbin.org/ip",
+        "Timing breakdown: curl -w \"connect:%{time_connect} total:%{time_total}\\n\" -o /dev/null -s -x http://user:pass@gate:7000 https://example.com"
       ]},
       { heading: "socks5 vs socks5h: the difference that breaks scrapers", paragraphs: [
-        "With socks5:__YEAR2027_KEEP_16__, curl resolves the hostname locally and sends an IP address to the proxy. With socks5h:__YEAR2027_KEEP_17__, the hostname is sent to the proxy and resolved there. For proxy work you almost always want socks5h, because local DNS resolution leaks your real location to your resolver and can send you to a CDN edge node near you rather than near the exit IP.",
+        "With socks5://, curl resolves the hostname locally and sends an IP address to the proxy. With socks5h://, the hostname is sent to the proxy and resolved there. For proxy work you almost always want socks5h, because local DNS resolution leaks your real location to your resolver and can send you to a CDN edge node near you rather than near the exit IP.",
         "This single character explains a large share of the cases where a geo-targeted proxy returns content for the wrong country. If your German residential IP keeps returning US pricing, check the scheme before you blame the pool."
       ]},
       { heading: "Sticky sessions and rotation from the command line", paragraphs: [
@@ -28,15 +28,15 @@ export const batch: Record<string, BlogExpansion> = {
         "Providers expose stickiness through the username string rather than a separate host. Common patterns are user-session-abc123, user-sessid-abc123 or user-sticky-1 with a TTL between 1 and 30 minutes depending on the vendor. Generate the session token yourself so you can reuse it across the requests that belong to one logical flow, then discard it.",
         "Country and city targeting works the same way: user-country-de-city-berlin. Because it is all inside the username, curl needs no extra flags, which makes the pattern trivial to script."
       ], list: [
-        "One IP for a whole flow: -x __YEAR2027_KEEP_18__",
+        "One IP for a whole flow: -x http://user-session-run42:pass@gate:7000",
         "Per-request rotation: omit the session token entirely",
-        "Country pinning: -x __YEAR2027_KEEP_19__",
-        "City pinning: -x __YEAR2027_KEEP_20__",
+        "Country pinning: -x http://user-country-de:pass@gate:7000",
+        "City pinning: -x http://user-country-us-city-newyork:pass@gate:7000",
         "Never hardcode session tokens in a loop - reuse per flow, then rotate"
       ]},
       { heading: "Keeping credentials out of your shell history", paragraphs: [
-        "Inline credentials end up in ~__YEAR2027_KEEP_21__, in ps output while the command runs, and in CI logs. For anything beyond a one-off test, move them into a .netrc file or environment variables.",
-        "Create ~__YEAR2027_KEEP_22__ with a machine entry for your gateway host, chmod 600 it, then run curl --netrc -x __YEAR2027_KEEP_23__ __YEAR2027_KEEP_24__ curl reads the credentials without them ever appearing on the command line. Alternatively export http_proxy and https_proxy so every curl call in the shell uses the proxy with no flags at all - useful for quick debugging sessions, dangerous if you forget you set it.",
+        "Inline credentials end up in ~/.bash_history, in ps output while the command runs, and in CI logs. For anything beyond a one-off test, move them into a .netrc file or environment variables.",
+        "Create ~/.netrc with a machine entry for your gateway host, chmod 600 it, then run curl --netrc -x http://gate.example.com:7000 https://example.com. curl reads the credentials without them ever appearing on the command line. Alternatively export http_proxy and https_proxy so every curl call in the shell uses the proxy with no flags at all - useful for quick debugging sessions, dangerous if you forget you set it.",
         "In CI, use the platform secret store and inject at run time. Rotating a leaked proxy credential is cheap; explaining a month of unexpected bandwidth on someone else's scraping run is not."
       ]},
       { heading: "Reading curl output when something fails", paragraphs: [
@@ -63,7 +63,7 @@ export const batch: Record<string, BlogExpansion> = {
       ], list: [
         "Read PROXY_USER and PROXY_PASS from the environment, never from the script body",
         "One session token per flow, new token per flow",
-        "Retry 429__YEAR2027_KEEP_25__ up to 3 times with jitter",
+        "Retry 429/500/502/503/504 up to 3 times with jitter",
         "Log %{http_code}, %{time_total} and the resolved exit IP for every request",
         "Fail loudly on 407 rather than retrying - it is never transient"
       ]},
@@ -78,7 +78,7 @@ export const batch: Record<string, BlogExpansion> = {
       ]}
     ],
     faq: [
-      { q: "How do I use curl with a proxy that needs a username and password?", a: "Pass them inline as curl -x __YEAR2027_KEEP_26__ __YEAR2027_KEEP_27__, or keep them off the command line with -U user:pass or a chmod 600 ~__YEAR2027_KEEP_28__ file plus --netrc." },
+      { q: "How do I use curl with a proxy that needs a username and password?", a: "Pass them inline as curl -x http://user:pass@host:port https://example.com, or keep them off the command line with -U user:pass or a chmod 600 ~/.netrc file plus --netrc." },
       { q: "Why does curl still show my real IP?", a: "Usually the -x value was single-quoted so shell variables never expanded, the target matched your no_proxy list, or the request failed and curl fell back to a direct connection. Run curl -v and confirm a CONNECT line appears." },
       { q: "What is the difference between socks5 and socks5h in curl?", a: "socks5 resolves DNS locally and leaks your real location to your resolver; socks5h resolves at the proxy. Use socks5h for any geo-targeted work." },
       { q: "How do I keep the same IP across several curl requests?", a: "Add a session token to the username, for example user-session-abc123, and reuse that exact username for every request in the flow. Most providers hold the IP for 1 to 30 minutes." },
@@ -92,9 +92,9 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "12 min",
     body: [
       { heading: "Direct answer: mobile proxies, not residential", paragraphs: [
-        "For Instagram and TikTok you want mobile (4G__YEAR2027_KEEP_29__) proxies with sticky sessions, and SOAX is our top pick for both platforms in 2027 on the strength of carrier-level targeting and session control. Residential works for light read-only scraping; anything involving accounts, posting or the private APIs needs mobile.",
+        "For Instagram and TikTok you want mobile (4G/5G) proxies with sticky sessions, and SOAX is our top pick for both platforms in 2027 on the strength of carrier-level targeting and session control. Residential works for light read-only scraping; anything involving accounts, posting or the private APIs needs mobile.",
         "The reason is CGNAT. A single mobile IP is shared by thousands of real subscribers, so platforms cannot ban it without collateral damage to legitimate users. That structural fact gives mobile IPs the highest trust score of any proxy type and is why account-based automation survives on mobile and dies on datacenter.",
-        "Expect to pay for it. Mobile bandwidth runs roughly $4-9__YEAR2027_KEEP_30__ in 2027 versus $1.75-8 for residential, and per-port dedicated mobile plans run $50-150__YEAR2027_KEEP_31__ That premium is the price of not losing accounts."
+        "Expect to pay for it. Mobile bandwidth runs roughly $4-9/GB in 2027 versus $1.75-8 for residential, and per-port dedicated mobile plans run $50-150/month. That premium is the price of not losing accounts."
       ]},
       { heading: "Why datacenter and most residential IPs fail here", paragraphs: [
         "Both platforms fingerprint the network layer aggressively. Datacenter ASNs are trivially identifiable and are treated as automated traffic by default, which is why a fresh account on a datacenter IP often hits a phone verification wall within minutes of signup.",
@@ -104,10 +104,10 @@ export const batch: Record<string, BlogExpansion> = {
       { heading: "Providers ranked for social media work", paragraphs: [
         "Our ranking weighs mobile pool depth, carrier and city targeting, session stability, and how the vendor handles the higher ban risk of social platforms. Pricing figures are 2027 published rates and move with volume."
       ], list: [
-        "SOAX - best overall: deep mobile pool, carrier-level targeting across 100+ countries, granular sticky session control, roughly $4-9__YEAR2027_KEEP_32__",
+        "SOAX - best overall: deep mobile pool, carrier-level targeting across 100+ countries, granular sticky session control, roughly $4-9/GB",
         "Bright Data - best for scale and compliance: largest audited network, mobile ASN targeting, premium pricing with volume discounts",
         "IPRoyal - best budget mobile and static residential option, pay-as-you-go with no monthly minimum",
-        "Decodo - best balance for mixed workloads where social is one of several targets, around $2.20-3.50__YEAR2027_KEEP_33__ residential with mobile tiers",
+        "Decodo - best balance for mixed workloads where social is one of several targets, around $2.20-3.50/GB residential with mobile tiers",
         "Proxy-Seller - useful for dedicated per-port mobile access when you want one IP per account rather than a shared pool"
       ]},
       { heading: "Sticky sessions: the single most important setting", paragraphs: [
@@ -124,7 +124,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Randomise intervals rather than firing on a fixed cadence. Perfectly regular timing is a stronger automation signal than volume, and it is the thing most home-grown scripts get wrong."
       ], list: [
         "Warm-up: 5-7 days of scrolling and viewing before follows, likes or posts",
-        "Follows and unfollows: keep well under 100__YEAR2027_KEEP_34__ per account, spread across active hours",
+        "Follows and unfollows: keep well under 100/day per account, spread across active hours",
         "Comments and DMs: single digits per hour, never templated text",
         "Randomise all intervals with jitter; add idle gaps that mirror sleep hours in the account timezone",
         "One account per IP per device profile - never share an IP across accounts you cannot afford to lose together"
@@ -152,12 +152,12 @@ export const batch: Record<string, BlogExpansion> = {
         "Skipping warm-up and going straight to follows or posting"
       ]},
       { heading: "Budget guidance", paragraphs: [
-        "For a handful of accounts, a dedicated mobile port at $50-150__YEAR2027_KEEP_35__ per IP is usually cheaper and safer than bandwidth-billed rotation, because the stability is worth more than the metering. For scraping public data at volume, bandwidth-billed residential at $1.75-3.50__YEAR2027_KEEP_36__ is the efficient choice.",
+        "For a handful of accounts, a dedicated mobile port at $50-150/month per IP is usually cheaper and safer than bandwidth-billed rotation, because the stability is worth more than the metering. For scraping public data at volume, bandwidth-billed residential at $1.75-3.50/GB is the efficient choice.",
         "Test before you commit. Both SOAX and IPRoyal let you validate on small credit, and a 48-hour parallel test on your real targets tells you more than any published success rate, including ours."
       ]}
     ],
     faq: [
-      { q: "What is the best proxy type for Instagram and TikTok?", a: "Mobile 4G__YEAR2027_KEEP_37__ proxies with sticky sessions. CGNAT means thousands of real subscribers share each IP, so platforms cannot ban them freely, which gives mobile the highest trust of any proxy type." },
+      { q: "What is the best proxy type for Instagram and TikTok?", a: "Mobile 4G/5G proxies with sticky sessions. CGNAT means thousands of real subscribers share each IP, so platforms cannot ban them freely, which gives mobile the highest trust of any proxy type." },
       { q: "Can I use datacenter proxies for Instagram?", a: "For logged-in activity, no. Datacenter ASNs are identified instantly and typically trigger phone verification on new accounts. They are only viable for unprotected public endpoints." },
       { q: "How many accounts can I run per proxy IP?", a: "One, if the accounts matter. Sharing an IP links the accounts, so a single flag can take out the whole group. Dedicated per-port mobile plans exist precisely for one-account-per-IP setups." },
       { q: "How much do mobile proxies cost in 2027?", a: "Roughly $4 to $9 per GB on bandwidth-billed plans, or about $50 to $150 per month for a dedicated port with a stable IP." },
@@ -195,7 +195,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Finally, they are not a stealth upgrade for platforms that specifically expect mobile traffic. Social platforms read the ASN, and a hosted consumer ASN is not the same signal as a carrier ASN."
       ]},
       { heading: "Cost model and break-even math", paragraphs: [
-        "ISP is billed per IP per month with unmetered or generously metered bandwidth, which inverts the usual calculation. At $2 per IP with unmetered traffic, twenty IPs cost $40__YEAR2027_KEEP_38__ regardless of volume; the same workload on residential at $3__YEAR2027_KEEP_39__ costs $40 once you pass roughly 13 GB.",
+        "ISP is billed per IP per month with unmetered or generously metered bandwidth, which inverts the usual calculation. At $2 per IP with unmetered traffic, twenty IPs cost $40/month regardless of volume; the same workload on residential at $3/GB costs $40 once you pass roughly 13 GB.",
         "So the break-even is about bandwidth per IP. Heavy, sustained traffic through a small number of identities favours ISP. Light traffic spread across thousands of identities favours rotating residential. Most teams end up buying both and routing by workload rather than standardising on one.",
         "Watch for soft caps. Unmetered rarely means unlimited; read the fair-use clause before designing a pipeline that pushes hundreds of GB through ten IPs."
       ]},
@@ -211,7 +211,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Authentication options: username:password and IP allowlisting both supported"
       ]},
       { heading: "Setup and session handling", paragraphs: [
-        "Integration is the standard gateway pattern - __YEAR2027_KEEP_40__ - or a direct IP:port per proxy. Because the IP is static, there is no session token to manage; the stability you would engineer with sticky sessions on residential comes for free.",
+        "Integration is the standard gateway pattern - http://user:pass@host:port - or a direct IP:port per proxy. Because the IP is static, there is no session token to manage; the stability you would engineer with sticky sessions on residential comes for free.",
         "What you do need is per-identity discipline. Map one account or one workflow to one IP and keep it there. If you rotate accounts across your ISP pool at random, you recreate the exact linkage problem that static IPs were supposed to solve.",
         "Add health checks. Because you keep IPs for months, a silent block on one IP can quietly degrade a pipeline. Probe each IP against a representative target on a schedule and pull failing IPs from rotation automatically."
       ]},
@@ -249,12 +249,12 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "11 min",
     body: [
       { heading: "Verdict first", paragraphs: [
-        "For mobile proxies specifically, SOAX is the better buy for most teams: carrier-level targeting, granular sticky session control and mobile pricing in the $4-9__YEAR2027_KEEP_41__ range with lower entry commitments. Bright Data wins when you need enterprise scale, the deepest compliance documentation, contractual SLAs, or mobile alongside a full scraping-API stack.",
+        "For mobile proxies specifically, SOAX is the better buy for most teams: carrier-level targeting, granular sticky session control and mobile pricing in the $4-9/GB range with lower entry commitments. Bright Data wins when you need enterprise scale, the deepest compliance documentation, contractual SLAs, or mobile alongside a full scraping-API stack.",
         "Both are legitimate networks with documented sourcing, which already separates them from the cut-price mobile market where IP provenance is frequently unexplained. The decision is about workload shape and procurement, not trust.",
         "Rule of thumb: if mobile is the job, choose SOAX. If mobile is one line item in a large data programme that also needs SERP APIs, unblockers and audited compliance for legal review, choose Bright Data."
       ]},
       { heading: "Pool composition and targeting", paragraphs: [
-        "SOAX built its reputation on mobile and residential breadth with unusually fine targeting: country, region, city, and crucially carrier__YEAR2027_KEEP_42__ For social platforms and app-based verification, carrier targeting is the parameter that changes outcomes, because a target that expects a mobile operator ASN treats anything else as suspicious.",
+        "SOAX built its reputation on mobile and residential breadth with unusually fine targeting: country, region, city, and crucially carrier/ASN. For social platforms and app-based verification, carrier targeting is the parameter that changes outcomes, because a target that expects a mobile operator ASN treats anything else as suspicious.",
         "Bright Data operates the largest published network overall and exposes ASN targeting too, with strong coverage in major markets. Where it pulls ahead is edge-market depth and the ability to guarantee availability contractually rather than best-effort.",
         "In practice both cover the markets most teams need. The difference shows up in long-tail countries and in how easily you can pin a specific carrier in a specific city without opening a support ticket."
       ]},
@@ -264,7 +264,7 @@ export const batch: Record<string, BlogExpansion> = {
         "For long-lived single identities, consider whether you actually want mobile at all - a dedicated mobile port or an ISP proxy may serve better than bandwidth-billed rotation."
       ]},
       { heading: "Pricing and commitment", paragraphs: [
-        "SOAX mobile bandwidth sits in the $4-9__YEAR2027_KEEP_43__ band depending on tier and commitment, with plans that suit small and mid-size operations. Bright Data publishes premium rates with meaningful volume discounts, so the crossover happens at scale: at low volume SOAX is clearly cheaper, at very high committed volume Bright Data becomes competitive and brings SLAs with it.",
+        "SOAX mobile bandwidth sits in the $4-9/GB band depending on tier and commitment, with plans that suit small and mid-size operations. Bright Data publishes premium rates with meaningful volume discounts, so the crossover happens at scale: at low volume SOAX is clearly cheaper, at very high committed volume Bright Data becomes competitive and brings SLAs with it.",
         "Model cost per successful request, not per GB. A cheaper GB that fails 15% of the time on your target is more expensive than a premium GB that succeeds, once you count retries. On mobile the difference is amplified because bandwidth is expensive to begin with.",
         "Also price the failure mode. For account automation, the dominant cost is not bandwidth - it is losing accounts. Session control and IP stability are worth paying for."
       ]},
@@ -316,7 +316,7 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "12 min",
     body: [
       { heading: "The honest answer up front", paragraphs: [
-        "You cannot beat Cloudflare with a proxy alone. Cloudflare Bot Management scores the TLS handshake, HTTP__YEAR2027_KEEP_44__ frame ordering, header order, JavaScript execution and behaviour - the IP is one input among many. A clean residential IP with a Python-requests fingerprint fails as reliably as a datacenter IP with a browser fingerprint.",
+        "You cannot beat Cloudflare with a proxy alone. Cloudflare Bot Management scores the TLS handshake, HTTP/2 frame ordering, header order, JavaScript execution and behaviour - the IP is one input among many. A clean residential IP with a Python-requests fingerprint fails as reliably as a datacenter IP with a browser fingerprint.",
         "What works is matching a real browser across every layer at once: browser-grade TLS, correct header order, real JS execution, and a high-trust residential or mobile exit IP. Either you assemble that yourself, or you pay a vendor to maintain it. Bright Data's unblocking layer is the most complete managed option we test, and Oxylabs is the strongest alternative for API-shaped workloads.",
         "Two boundaries before we continue: only collect publicly accessible data, and never touch anything behind a login you are not authorised to use. hiQ v. LinkedIn supports scraping public data in the US, but terms of service and personal-data law still apply."
       ]},
@@ -325,8 +325,8 @@ export const batch: Record<string, BlogExpansion> = {
         "The important consequence: improving one layer while leaving another obviously synthetic gains you nothing. Teams often buy premium residential IPs, see no improvement, and conclude proxies do not work - when the actual tell was a JA3 hash no browser has ever produced."
       ], list: [
         "IP reputation - ASN type, subnet history, hosting vs residential vs mobile",
-        "JA3__YEAR2027_KEEP_45__ TLS fingerprint - cipher suites, extensions and their order",
-        "HTTP__YEAR2027_KEEP_46__ fingerprint - SETTINGS frame values, pseudo-header order, priority",
+        "JA3/JA4 TLS fingerprint - cipher suites, extensions and their order",
+        "HTTP/2 fingerprint - SETTINGS frame values, pseudo-header order, priority",
         "Header order and completeness - real browsers send a specific sequence",
         "JavaScript challenge - the managed challenge computes and posts a token",
         "Behaviour - timing, mouse movement, navigation patterns, cookie continuity"
@@ -370,7 +370,7 @@ export const batch: Record<string, BlogExpansion> = {
         "Client-side rendered pages often fetch clean JSON from an endpoint that carries much lighter protection than the HTML route. Watch the network tab for a minute before writing a browser automation script - it frequently saves days and cuts bandwidth by an order of magnitude."
       ]},
       { heading: "Cost model", paragraphs: [
-        "Compare cost per successful record, not per request or per GB. A stack with a 60% success rate on $3__YEAR2027_KEEP_47__ residential is more expensive than one with a 95% success rate on a $6 managed endpoint once retries, engineering time and delayed data are counted.",
+        "Compare cost per successful record, not per request or per GB. A stack with a 60% success rate on $3/GB residential is more expensive than one with a 95% success rate on a $6 managed endpoint once retries, engineering time and delayed data are counted.",
         "Full browser rendering is the biggest hidden cost: 1 GB of residential bandwidth covers roughly 5,000-10,000 lightweight HTML fetches but only 200-400 fully rendered browser sessions. Render only the pages that genuinely need it.",
         "Cache aggressively, deduplicate URLs, and skip assets you never parse. Most teams cut spend materially with those three changes before renegotiating any contract."
       ]},
@@ -389,7 +389,7 @@ export const batch: Record<string, BlogExpansion> = {
       ]}
     ],
     faq: [
-      { q: "Can a proxy alone bypass Cloudflare?", a: "No. Cloudflare scores TLS and HTTP__YEAR2027_KEEP_48__ fingerprints, header order, JavaScript execution and behaviour alongside IP reputation. A clean residential IP with a library fingerprint still fails." },
+      { q: "Can a proxy alone bypass Cloudflare?", a: "No. Cloudflare scores TLS and HTTP/2 fingerprints, header order, JavaScript execution and behaviour alongside IP reputation. A clean residential IP with a library fingerprint still fails." },
       { q: "What is the most important thing to fix first?", a: "The TLS fingerprint. Standard HTTP clients present a JA3 hash no browser produces, so header spoofing on top of it changes nothing." },
       { q: "Which proxy type works best against Cloudflare?", a: "Residential as the default, mobile for the hardest configurations because CGNAT gives those IPs the highest baseline trust. Datacenter rarely clears bot management." },
       { q: "Are managed unblockers worth the price?", a: "Usually above a few thousand requests a day, or on targets that change often. They price per successful request, typically $1 to $15 per 1,000, and remove the fingerprint maintenance burden." },
@@ -403,8 +403,8 @@ export const batch: Record<string, BlogExpansion> = {
     readTime: "12 min",
     body: [
       { heading: "Short answer and the code that proves it", paragraphs: [
-        "For rotating proxies with Python requests in 2027, Decodo is the best default: a 115M+ IP residential pool, standard gateway authentication that works with requests out of the box, and mid-tier pricing around $2.20-3.50__YEAR2027_KEEP_49__ Bright Data and Oxylabs are the picks for enterprise scale and hard targets, IPRoyal for the lowest cost of entry, Webshare for a free tier to validate your code.",
-        "Integration is three lines. You point the proxies dict at a rotating gateway and every request leaves from a different exit IP, with no rotation logic of your own: proxies = {\"http\": url, \"https\": url} where url is __YEAR2027_KEEP_50__",
+        "For rotating proxies with Python requests in 2027, Decodo is the best default: a 115M+ IP residential pool, standard gateway authentication that works with requests out of the box, and mid-tier pricing around $2.20-3.50/GB. Bright Data and Oxylabs are the picks for enterprise scale and hard targets, IPRoyal for the lowest cost of entry, Webshare for a free tier to validate your code.",
+        "Integration is three lines. You point the proxies dict at a rotating gateway and every request leaves from a different exit IP, with no rotation logic of your own: proxies = {\"http\": url, \"https\": url} where url is http://user:pass@gate.provider.com:7000.",
         "The engineering that matters is not rotation - the gateway handles that - it is sessions, retries, timeouts and error classification. That is where most Python scrapers lose their success rate."
       ]},
       { heading: "Minimal working setup", paragraphs: [
@@ -440,10 +440,10 @@ export const batch: Record<string, BlogExpansion> = {
       { heading: "Provider comparison for Python workloads", paragraphs: [
         "Every provider here works with requests via the same gateway pattern, so the differences are pool quality, price and how much unblocking they do for you."
       ], list: [
-        "Decodo - best default: 115M+ residential IPs, ~$2.20-3.50__YEAR2027_KEEP_51__, city and ASN targeting, clean docs for Python",
+        "Decodo - best default: 115M+ residential IPs, ~$2.20-3.50/GB, city and ASN targeting, clean docs for Python",
         "Bright Data - largest audited network, strongest compliance documentation, unblocker and SERP APIs alongside raw proxies",
         "Oxylabs - best when you want managed scraper APIs for hard targets instead of maintaining fingerprints in Python",
-        "IPRoyal - cheapest credible residential at roughly $1.75__YEAR2027_KEEP_52__, pay-as-you-go with no minimum",
+        "IPRoyal - cheapest credible residential at roughly $1.75/GB, pay-as-you-go with no minimum",
         "SOAX - best when part of the workload is mobile or needs carrier targeting",
         "Webshare - free tier for validating code before you spend anything"
       ]},
@@ -475,7 +475,7 @@ export const batch: Record<string, BlogExpansion> = {
       ]}
     ],
     faq: [
-      { q: "How do I use a rotating proxy with Python requests?", a: "Set session.proxies to a dict with http and https pointing at your provider gateway, formatted __YEAR2027_KEEP_53__ The gateway rotates the exit IP per request, so you write no rotation logic." },
+      { q: "How do I use a rotating proxy with Python requests?", a: "Set session.proxies to a dict with http and https pointing at your provider gateway, formatted http://user:pass@gate.host:port. The gateway rotates the exit IP per request, so you write no rotation logic." },
       { q: "Which rotating proxy service is best for Python in 2027?", a: "Decodo as the default for pool size and mid-tier pricing, Bright Data or Oxylabs for enterprise scale and hard targets, IPRoyal for the lowest entry cost, Webshare for a free tier." },
       { q: "How do I keep the same IP for several requests?", a: "Add a session token to the proxy username, such as user-session-abc123, and reuse it for every request in that flow. Providers typically hold the IP for 1 to 30 minutes." },
       { q: "Why does my scraper hang forever?", a: "A missing timeout. Always pass timeout=(connect, read), for example (5, 30), because a dead proxy hop never returns a response on its own." },

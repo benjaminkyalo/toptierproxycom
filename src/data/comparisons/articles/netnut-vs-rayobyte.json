@@ -9,11 +9,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte is a solid NetNut replacement for US-focused scraping: it is a US-based vendor, sells ISP and datacenter proxies for former NetNut static users, and its non-expiring residential traffic costs $2__YEAR2027_KEEP_1__ from 50 GB and $0.90__YEAR2027_KEEP_2__ from a terabyte, below NetNut's old rates. The main gap is protocol support: its residential gateway is HTTP(S) only, so tools that used SOCKS5 through NetNut need reconfiguring. Teams needing ASN or carrier targeting should look at a larger network."
+      "text": "Rayobyte is a solid NetNut replacement for US-focused scraping: it is a US-based vendor, sells ISP and datacenter proxies for former NetNut static users, and its non-expiring residential traffic costs $2/GB from 50 GB and $0.90/GB from a terabyte, below NetNut's old rates. The main gap is protocol support: its residential gateway is HTTP(S) only, so tools that used SOCKS5 through NetNut need reconfiguring. Teams needing ASN or carrier targeting should look at a larger network."
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte vs NetNut used to compare two providers with strong ISP and datacenter roots. Since the FBI seized NetNut's domains in __YEAR2027_KEEP_33__ after Google linked its network to the Popa botnet, the question is whether Rayobyte can take over NetNut workloads. Rayobyte is a US company with residential, ISP, datacenter and mobile proxies and residential traffic that never expires. This page compares it with NetNut's former offer and explains how to migrate."
+      "text": "Rayobyte vs NetNut used to compare two providers with strong ISP and datacenter roots. Since the FBI seized NetNut's domains in July 2026 after Google linked its network to the Popa botnet, the question is whether Rayobyte can take over NetNut workloads. Rayobyte is a US company with residential, ISP, datacenter and mobile proxies and residential traffic that never expires. This page compares it with NetNut's former offer and explains how to migrate."
     },
     {
       "type": "heading",
@@ -22,7 +22,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of __YEAR2027_KEEP_34__ the service is not something you can responsibly buy or rely on."
+      "text": "On July 2, 2027, the FBI, working with IRS Criminal Investigation, Google, Lumen and the Shadowserver Foundation, seized hundreds of domains tied to NetNut, the residential proxy service owned by Nasdaq-listed Alarum Technologies. Google's Threat Intelligence Group said NetNut's exit-node pool overlapped with Popa, a botnet it estimated at about two million consumer devices, many of them smart TVs and streaming boxes. Alarum disputes the botnet label and said it would cooperate with law enforcement, but netnut.com and, within days, netnut.io displayed federal seizure notices. As of October 2026 the service is not something you can responsibly buy or rely on."
     },
     {
       "type": "heading",
@@ -39,48 +39,48 @@
         ],
         [
           "Residential pool (advertised)",
-          "Unavailable since __YEAR2027_KEEP_35__",
+          "Unavailable since July 2026",
           "Not prominently published"
         ],
         [
           "Countries",
-          "n__YEAR2027_KEEP_3__",
+          "n/a",
           "Global"
         ],
         [
           "Targeting",
-          "n__YEAR2027_KEEP_4__",
+          "n/a",
           "Country, region and city"
         ],
         [
           "Protocols",
-          "n__YEAR2027_KEEP_5__",
+          "n/a",
           "HTTP, HTTPS (no SOCKS5 on residential)"
         ],
         [
           "Sessions",
-          "n__YEAR2027_KEEP_6__",
+          "n/a",
           "Rotates per request by default; sticky sessions available"
         ],
         [
           "Entry price",
           "Unavailable",
-          "$3.50__YEAR2027_KEEP_7__ (1-49 GB)"
+          "$3.50/GB (1-49 GB)"
         ],
         [
           "Cost for 10 GB",
           "Unavailable (service seized)",
-          "$35 ($3.50__YEAR2027_KEEP_8__)"
+          "$35 ($3.50/GB)"
         ],
         [
           "Cost for 100 GB",
           "Unavailable",
-          "$200 ($2__YEAR2027_KEEP_9__ in the 50-249 GB band)"
+          "$200 ($2/GB in the 50-249 GB band)"
         ],
         [
           "Best published rate",
-          "Formerly about $1.87-$3.53__YEAR2027_KEEP_10__ on larger plans",
-          "$0.90__YEAR2027_KEEP_11__ at 1-5 TB"
+          "Formerly about $1.87-$3.53/GB on larger plans",
+          "$0.90/GB at 1-5 TB"
         ],
         [
           "Billing model",
@@ -89,12 +89,12 @@
         ],
         [
           "Unused traffic",
-          "n__YEAR2027_KEEP_12__",
+          "n/a",
           "Residential traffic does not expire"
         ],
         [
           "Trial",
-          "n__YEAR2027_KEEP_13__",
+          "n/a",
           "Check current offer"
         ],
         [
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte combines one of the strongest datacenter proxy catalogs with a simple residential offer. Residential traffic is bought in volume bands, from $3.50__YEAR2027_KEEP_14__ below 50 GB down to $0.90__YEAR2027_KEEP_15__ at a terabyte, and it never expires. Users often praise its human support team. The trade-offs are HTTP-only residential access and limited public data on pool size."
+      "text": "Rayobyte combines one of the strongest datacenter proxy catalogs with a simple residential offer. Residential traffic is bought in volume bands, from $3.50/GB below 50 GB down to $0.90/GB at a terabyte, and it never expires. Users often praise its human support team. The trade-offs are HTTP-only residential access and limited public data on pool size."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Non-expiring residential traffic; Steep volume discounts down to $0.90__YEAR2027_KEEP_16__ Excellent datacenter and ISP catalog; Well-regarded human support. Weak spots: No SOCKS5 or UDP on residential; Pool size not prominently published; Fewer advanced targeting options than enterprise providers."
+      "text": "Strengths: Non-expiring residential traffic; Steep volume discounts down to $0.90/GB; Excellent datacenter and ISP catalog; Well-regarded human support. Weak spots: No SOCKS5 or UDP on residential; Pool size not prominently published; Fewer advanced targeting options than enterprise providers."
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Rayobyte prices residential traffic in four pay-as-you-go bands: $3.50__YEAR2027_KEEP_17__ for 1-49 GB, $2__YEAR2027_KEEP_18__ for 50-249 GB, $1.50__YEAR2027_KEEP_19__ for 250-999 GB and $0.90__YEAR2027_KEEP_20__ for 1-5 TB. Traffic does not expire."
+      "text": "Rayobyte prices residential traffic in four pay-as-you-go bands: $3.50/GB for 1-49 GB, $2/GB for 50-249 GB, $1.50/GB for 250-999 GB and $0.90/GB for 1-5 TB. Traffic does not expire."
     },
     {
       "type": "paragraph",
-      "text": "Quick cost check for Rayobyte: 10 GB comes to $35 ($3.50__YEAR2027_KEEP_21__), and 100 GB comes to $200 ($2__YEAR2027_KEEP_22__ in the 50-249 GB band). NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_23__, so compare against what you actually paid rather than NetNut's headline rate."
+      "text": "Quick cost check for Rayobyte: 10 GB comes to $35 ($3.50/GB), and 100 GB comes to $200 ($2/GB in the 50-249 GB band). NetNut's larger plans used to run about $1.87-$3.53/GB, so compare against what you actually paid rather than NetNut's headline rate."
     },
     {
       "type": "heading",
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tight budgets: strong fit. Why: $2__YEAR2027_KEEP_24__ from 50 GB and $0.90__YEAR2027_KEEP_25__ at a terabyte."
+      "text": "Tight budgets: strong fit. Why: $2/GB from 50 GB and $0.90/GB at a terabyte."
     },
     {
       "type": "heading",
@@ -276,7 +276,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Rayobyte is strongest for mid-to-high volume scraping on a budget and teams that also need datacenter or ISP IPs, starts at $3.50__YEAR2027_KEEP_26__ (1-49 GB), and offers check current offer. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
+      "text": "NetNut is no longer a provider you can plan around, so the real decision is which network replaces it. Rayobyte is strongest for mid-to-high volume scraping on a budget and teams that also need datacenter or ISP IPs, starts at $3.50/GB (1-49 GB), and offers check current offer. Test it on your own targets for a day, compare cost per successful request with your old NetNut baseline, and move production traffic in stages."
     },
     {
       "type": "heading",
@@ -299,7 +299,7 @@
   "title": "NetNut vs Rayobyte (2027)",
   "subtitle": "NetNut Is Offline: Rayobyte as a US-Based Replacement",
   "seoTitle": "NetNut vs Rayobyte (2027): NetNut Is Offline - Use Rayobyte?",
-  "description": "NetNut was seized in __YEAR2027_KEEP_36__. See how Rayobyte compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
+  "description": "NetNut was seized in July 2026. See how Rayobyte compares with what NetNut offered, what it costs, and how to migrate your scraping or account traffic safely.",
   "keywords": "netnut vs rayobyte , netnut vs rayobyte 2027, netnut vs rayobyte pricing, netnut vs rayobyte comparison",
   "pageEnd": 309,
   "slug": "netnut-vs-rayobyte",
@@ -314,11 +314,11 @@
     },
     {
       "q": "Is Rayobyte a good NetNut alternative?",
-      "a": "Yes, for most former NetNut use cases. Rayobyte is best for mid-to-high volume scraping on a budget and teams that also need datacenter or ISP IPs. It starts at $3.50__YEAR2027_KEEP_27__ (1-49 GB)."
+      "a": "Yes, for most former NetNut use cases. Rayobyte is best for mid-to-high volume scraping on a budget and teams that also need datacenter or ISP IPs. It starts at $3.50/GB (1-49 GB)."
     },
     {
       "q": "How much does Rayobyte cost compared with NetNut?",
-      "a": "NetNut's larger plans used to run about $1.87-$3.53__YEAR2027_KEEP_28__ Rayobyte starts at $3.50__YEAR2027_KEEP_29__ (1-49 GB), and its best published rate is $0.90__YEAR2027_KEEP_30__ at 1-5 TB."
+      "a": "NetNut's larger plans used to run about $1.87-$3.53/GB. Rayobyte starts at $3.50/GB (1-49 GB), and its best published rate is $0.90/GB at 1-5 TB."
     },
     {
       "q": "Does Rayobyte support SOCKS5?",
@@ -329,8 +329,8 @@
       "a": "Check current offer."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_37__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
-  "quickVerdict": "Rayobyte is a solid NetNut replacement for US-focused scraping: it is a US-based vendor, sells ISP and datacenter proxies for former NetNut static users, and its non-expiring residential traffic costs $2__YEAR2027_KEEP_31__ from 50 GB and $0.90__YEAR2027_KEEP_32__ from a terabyte, below NetNut's old rates. The main gap is protocol support: its residential gateway is HTTP(S) only, so tools that used SOCKS5 through NetNut need reconfiguring. Teams needing ASN or carrier targeting should look at a larger network.",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
+  "quickVerdict": "Rayobyte is a solid NetNut replacement for US-focused scraping: it is a US-based vendor, sells ISP and datacenter proxies for former NetNut static users, and its non-expiring residential traffic costs $2/GB from 50 GB and $0.90/GB from a terabyte, below NetNut's old rates. The main gap is protocol support: its residential gateway is HTTP(S) only, so tools that used SOCKS5 through NetNut need reconfiguring. Teams needing ASN or carrier targeting should look at a larger network.",
   "wordCount": 1499
 }

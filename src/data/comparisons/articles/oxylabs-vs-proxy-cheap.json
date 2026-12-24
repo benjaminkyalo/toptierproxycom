@@ -13,7 +13,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs and Proxy-Cheap represent the two extremes of the residential proxy market. Oxylabs is a premium enterprise vendor with a 175M+ pool, published 99.95% success rates and scraper APIs. Proxy-Cheap is a budget shop currently advertising rotating residential traffic at $0.78__YEAR2027_KEEP_1__ with no plan. The price gap is roughly tenfold at small volumes, so the real question is what you lose by going cheap and which workloads justify paying for Oxylabs."
+      "text": "Oxylabs and Proxy-Cheap represent the two extremes of the residential proxy market. Oxylabs is a premium enterprise vendor with a 175M+ pool, published 99.95% success rates and scraper APIs. Proxy-Cheap is a budget shop currently advertising rotating residential traffic at $0.78/GB with no plan. The price gap is roughly tenfold at small volumes, so the real question is what you lose by going cheap and which workloads justify paying for Oxylabs."
     },
     {
       "type": "heading",
@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "$8__YEAR2027_KEEP_2__ pay-as-you-go; Starter plan $30 for 5 GB ($6__YEAR2027_KEEP_3__)",
-          "$0.78__YEAR2027_KEEP_4__ promotional price (list $2.60__YEAR2027_KEEP_5__)"
+          "$8/GB pay-as-you-go; Starter plan $30 for 5 GB ($6/GB)",
+          "$0.78/GB promotional price (list $2.60/GB)"
         ],
         [
           "Cost for 10 GB",
@@ -70,8 +70,8 @@
         ],
         [
           "Best published rate",
-          "$2.50__YEAR2027_KEEP_6__ on the $2,500__YEAR2027_KEEP_7__ Corporate plan",
-          "$0.78__YEAR2027_KEEP_8__ while the promotion runs"
+          "$2.50/GB on the $2,500/month Corporate plan",
+          "$0.78/GB while the promotion runs"
         ],
         [
           "Billing model",
@@ -91,7 +91,7 @@
         [
           "Other products",
           "Datacenter, dedicated datacenter, ISP, mobile, Web Scraper API, Web Unblocker, headless browser",
-          "Static residential (IPv4 and IPv6), datacenter IPv4__YEAR2027_KEEP_9__, static and rotating mobile"
+          "Static residential (IPv4 and IPv6), datacenter IPv4/IPv6, static and rotating mobile"
         ]
       ]
     },
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8__YEAR2027_KEEP_10__ PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
+      "text": "Strengths: One of the two largest residential pools available; Published 99.95% residential success rate; Strong scraper APIs that bill per result; Formal ethical-sourcing documentation for procurement. Weak spots: Expensive at low volume ($8/GB PAYG); Best rates need large monthly commitments; Residential trial goes through sales rather than self-service."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Oxylabs charges $8__YEAR2027_KEEP_11__ pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6__YEAR2027_KEEP_12__) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50__YEAR2027_KEEP_13__ on the $2,500__YEAR2027_KEEP_14__ Corporate plan. Mobile traffic starts at $7.50__YEAR2027_KEEP_15__"
+      "text": "Oxylabs charges $8/GB pay-as-you-go for residential traffic. Monthly plans start with Starter at $30 for 5 GB ($6/GB) and a Basic tier around $100 for 20 GB, and the rate falls to $2.50/GB on the $2,500/month Corporate plan. Mobile traffic starts at $7.50/GB."
     },
     {
       "type": "paragraph",
-      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78__YEAR2027_KEEP_16__ (a promotional price against a $2.60__YEAR2027_KEEP_17__ list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99__YEAR2027_KEEP_18__"
+      "text": "Proxy-Cheap's rotating residential proxies are pay-as-you-go, currently listed from $0.78/GB (a promotional price against a $2.60/GB list rate). Static residential ISP proxies start around $2.44 per IP per month, datacenter IPv4 at about $1.49, datacenter IPv6 from $0.15, and rotating mobile at $5.99/GB."
     },
     {
       "type": "paragraph",
@@ -273,7 +273,7 @@
   "faq": [
     {
       "q": "Is Oxylabs or Proxy-Cheap cheaper?",
-      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50__YEAR2027_KEEP_19__ on the $2,500__YEAR2027_KEEP_20__ Corporate plan and Proxy-Cheap's is $0.78__YEAR2027_KEEP_21__ while the promotion runs. Check both pricing pages before buying, because promotions change often."
+      "a": "For small volumes Proxy-Cheap is cheaper: about $7.80 for 10 GB against $80. At scale, Oxylabs's best published rate is $2.50/GB on the $2,500/month Corporate plan and Proxy-Cheap's is $0.78/GB while the promotion runs. Check both pricing pages before buying, because promotions change often."
     },
     {
       "q": "Which has more residential IPs, Oxylabs or Proxy-Cheap?",
@@ -292,8 +292,8 @@
       "a": "Proxy-Cheap is usually the easier starting point because of its entry pricing and self-service setup. Oxylabs is best for large scraping pipelines with steady volume; Proxy-Cheap is best for price-sensitive scraping at moderate difficulty."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_22__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "Proxy-Cheap is the better choice for low-cost scraping on easy and moderate targets where country or ISP targeting is enough: 10 GB costs about $7.80 at its promotional rate against $80 at Oxylabs pay-as-you-go. Oxylabs is the better choice when targets are hardened, when you need city or ZIP precision, when failed requests are expensive, or when procurement requires formal sourcing documentation and an SLA. Many teams use a cheap network for easy pages and a premium one for the hard ones.",
   "wordCount": 1730
 }

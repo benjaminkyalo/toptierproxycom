@@ -55,8 +55,8 @@
         ],
         [
           "Entry price",
-          "Rotating residential from $1.50__YEAR2027_KEEP_1__ IPv6 from $0.13__YEAR2027_KEEP_2__",
-          "$5__YEAR2027_KEEP_3__ on the no-fee Sandbox plan (US, Tier 1)"
+          "Rotating residential from $1.50/GB; IPv6 from $0.13/IP/month",
+          "$5/GB on the no-fee Sandbox plan (US, Tier 1)"
         ],
         [
           "Cost for 10 GB",
@@ -66,16 +66,16 @@
         [
           "Cost for 100 GB",
           "$150 at the starting residential rate; confirm cart quotation",
-          "$300 on Builder ($200__YEAR2027_KEEP_4__ plan, $3__YEAR2027_KEEP_5__ US)"
+          "$300 on Builder ($200/month plan, $3/GB US)"
         ],
         [
           "Best published rate",
-          "Residential starting price $1.50__YEAR2027_KEEP_6__ HEAT_RES gives 35% off eligible residential traffic",
-          "$1.50__YEAR2027_KEEP_7__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_8__"
+          "Residential starting price $1.50/GB; HEAT_RES gives 35% off eligible residential traffic",
+          "$1.50/GB US on Scale; Enterprise from $0.85/GB"
         ],
         [
           "Billing model",
-          "Residential traffic: 30__YEAR2027_KEEP_9__ plans; static: per IP__YEAR2027_KEEP_10__",
+          "Residential traffic: 30/60/90-day plans; static: per IP/month",
           "Prepaid credits; rate depends on plan and exit-country tier"
         ],
         [
@@ -90,7 +90,7 @@
         ],
         [
           "Other products",
-          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G__YEAR2027_KEEP_11__",
+          "Shared and dedicated IPv4, IPv6, premium residential IPv4, rotating residential, mobile 4G/5G",
           "Residential and mobile on one balance; scraping APIs and unblocker (datacenter and ISP discontinued)"
         ]
       ]
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country__YEAR2027_KEEP_12__ targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city__YEAR2027_KEEP_13__ selection and roughly 2,000-5,000 addresses per country__YEAR2027_KEEP_14__ combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
+      "text": "PROXYS.IO offers both rented static addresses and a rotating residential network. The provider reports more than 100 million ISP addresses across 195 countries, country/region/city targeting, up to 100 saved parameter sets and rotation every 2-60 minutes. Its mobile service covers 14 countries with city/carrier selection and roughly 2,000-5,000 addresses per country/carrier combination. Static IPv4 covers 24 markets. These are supplied specifications, not independently measured availability. HTTP, HTTPS and SOCKS5 are included on every plan."
     },
     {
       "type": "paragraph",
-      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP__YEAR2027_KEEP_15__ included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30__YEAR2027_KEEP_16__ validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
+      "text": "Strengths: Low-entry per-address products; a provider-reported 100M+ residential network; country, region and city targeting; HTTP/HTTPS/SOCKS5 included; a 24-hour refund window. Weak spots: Rotating mobile traffic pricing must be checked in the cart; residential plans have 30/60/90-day validity; published pool totals do not guarantee reachable IPs; independent target-specific performance has not been established here."
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50__YEAR2027_KEEP_17__ on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79__YEAR2027_KEEP_18__ Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
+      "text": "PROXYS.IO separates traffic-based plans from per-address rentals. Rotating residential starts at $1.50/GB on 30, 60 or 90-day plans, without an IP or session cap. Static monthly starting prices are IPv6 $0.13, dynamic $0.27, shared IPv4 $0.67 (up to three users), foreign individual IPv4 $1.47, Windows-fingerprint IPv4 $1.87 and premium static residential IPv4 $3.60. Dedicated mobile IPv4 with unlimited traffic on a private channel starts at $56.79/month. Rotating mobile traffic is priced by the cart slider; no single starting per-GB rate has been confirmed. HEAT_RES provides 35% off eligible residential pay-per-traffic plans. Minimum static rental is one month and the refund window is 24 hours."
     },
     {
       "type": "paragraph",
-      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5__YEAR2027_KEEP_19__, Builder ($200__YEAR2027_KEEP_20__) $3__YEAR2027_KEEP_21__, Team ($500__YEAR2027_KEEP_22__) $2.20__YEAR2027_KEEP_23__, and Scale ($1,500__YEAR2027_KEEP_24__) $1.50__YEAR2027_KEEP_25__ cheaper countries cost less (Tier 3 from $2__YEAR2027_KEEP_26__ on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
+      "text": "SOAX bills prepaid credits. For US (Tier 1) traffic, the no-fee Sandbox plan costs $5/GB, Builder ($200/month) $3/GB, Team ($500/month) $2.20/GB, and Scale ($1,500/month) $1.50/GB; cheaper countries cost less (Tier 3 from $2/GB on Sandbox). Credits expire 60 days after purchase, and SOAX counts traffic in both directions."
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and SOAX lists '155M residential + 33M mobile'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and SOAX lists 195. On targeting, Proxys.io offers country, region and city for residential traffic, with city__YEAR2027_KEEP_27__ selection for mobile, while SOAX offers country, region, city and ISP; ASN and ZIP on Scale plans."
+      "text": "PROXYS.IO reports a residential pool of 100M+ ISP addresses; this has not been independently audited. Proxys.io reports 100M+ addresses and SOAX lists '155M residential + 33M mobile'. In practice, what matters is how many unique IPs you get in the countries you target, which you can measure in a short trial by sending a few thousand requests and counting distinct exit addresses. For coverage, Proxys.io lists 195 residential countries, with separate mobile and static coverage countries and SOAX lists 195. On targeting, Proxys.io offers country, region and city for residential traffic, with city/carrier selection for mobile, while SOAX offers country, region, city and ISP; ASN and ZIP on Scale plans."
     },
     {
       "type": "heading",
@@ -256,7 +256,7 @@
     },
     {
       "type": "listItem",
-      "text": "Teams targeting cheaper Tier 2__YEAR2027_KEEP_28__ countries"
+      "text": "Teams targeting cheaper Tier 2/3 countries"
     },
     {
       "type": "listItem",
@@ -278,7 +278,7 @@
   "faq": [
     {
       "q": "Is Proxys.io or SOAX cheaper?",
-      "a": "Proxys.io starts at rotating residential from $1.50__YEAR2027_KEEP_29__ IPv6 from $0.13__YEAR2027_KEEP_30__, and SOAX starts at $5__YEAR2027_KEEP_31__ on the no-fee Sandbox plan (US, Tier 1). Their best published rates are Per-IP pricing; longer rentals are cheaper and $1.50__YEAR2027_KEEP_32__ US on Scale; Enterprise from $0.85__YEAR2027_KEEP_33__ respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
+      "a": "Proxys.io starts at rotating residential from $1.50/GB; IPv6 from $0.13/IP/month, and SOAX starts at $5/GB on the no-fee Sandbox plan (US, Tier 1). Their best published rates are Per-IP pricing; longer rentals are cheaper and $1.50/GB US on Scale; Enterprise from $0.85/GB respectively. Exact mid-volume prices are not published for both, so get a checkout quote for your real volume."
     },
     {
       "q": "Which has more residential IPs, Proxys.io or SOAX?",
@@ -297,8 +297,8 @@
       "a": "SOAX is usually the easier starting point because of its entry pricing and self-service setup. Proxys.io is best for multi-account and affiliate work that needs fixed IPs; SOAX is best for mobile-first work such as app testing and social platforms."
     }
   ],
-  "methodology": "Imported from the supplied __YEAR2027_KEEP_34__ comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
-  "dateModified": "__YEAR2027_KEEP_0__",
+  "methodology": "Imported from the supplied October 2026 comparison brief. Prices and advertised specifications are not new hands-on benchmarks; confirm current prices, promotions, availability and terms on each provider’s site. Prices are in US dollars before VAT and coupons unless stated. Advertised pool totals have not been independently audited.",
+  "dateModified": "2026-10-17",
   "quickVerdict": "SOAX is the better choice for rotating residential and mobile traffic at scale, ad verification and multi-country campaigns, thanks to its large network, ISP-level targeting and unusual protocol support. Proxys.io is the better choice for fixed identities on long-lived accounts and for heavy-bandwidth mobile use, where its flat-rate mobile proxies avoid per-GB charges entirely, and its 24-hour refund window lowers risk. Remember that SOAX credits expire 60 days after purchase.",
   "wordCount": 1869
 }
